@@ -1,0 +1,43 @@
+{
+  "name": "DC Hub",
+  "description": "Data center and energy intelligence over remote MCP: grid power availability, energy prices, interconnection queues, fiber and site analysis, plus the Data Center Power Index (DCPI), a daily score of grid power availability across 300+ markets. An API key is optional.",
+  "url": "https://github.com/azmartone67/dchub-mcp-server",
+  "category": "Other",
+  "tags": [
+    "data-center",
+    "energy",
+    "grid",
+    "dcpi",
+    "remote",
+    "http"
+  ],
+  "installation": [
+    {
+      "command": "https://dchub.cloud/mcp",
+      "package": "https://dchub.cloud/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Jonathan Martone",
+    "github": "azmartone67"
+  },
+  "license": "MIT",
+  "documentation": "https://dchub.cloud/connect",
+  "examples": [
+    "Remote endpoint: https://dchub.cloud/mcp",
+    "Get market DCPI rank for a metro",
+    "Search facilities and interconnection queues"
+  ],
+  "requirements": {
+    "other": "HTTPS MCP client; DCHUB_API_KEY is optional"
+  },
+  "features": [
+    "Data Center Power Index (DCPI) across 300+ markets",
+    "Tools for grid, energy prices, interconnection queues, fiber and site selection",
+    "Remote Streamable HTTP, no local install required",
+    "API key is optional"
+  ],
+  "status": "stable",
+  "last_updated": "2026-11-15"
+}
