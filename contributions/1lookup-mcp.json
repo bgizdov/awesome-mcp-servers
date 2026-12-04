@@ -1,0 +1,33 @@
+{
+  "name": "1Lookup MCP",
+  "description": "Hosted remote MCP server to validate phone numbers (line type, carrier, DNC status, risk score), verify email addresses (deliverable, disposable, role-based) and look up IP addresses. Add one URL and sign in with OAuth 2.1, no API key to paste.",
+  "url": "https://www.1lookup.io/products/mcp",
+  "category": "API",
+  "tags": ["phone-validation", "email-verification", "ip-lookup", "remote", "oauth"],
+  "installation": [
+    {
+      "command": "https://app.1lookup.io/api/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "1Lookup"
+  },
+  "documentation": "https://www.1lookup.io/mcp/claude",
+  "examples": [
+    "Claude setup guide: https://www.1lookup.io/mcp/claude",
+    "Cursor setup guide: https://www.1lookup.io/mcp/cursor"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with streamable HTTP and OAuth 2.1 support; 1Lookup account"
+  },
+  "features": [
+    "validate_phone: line type, carrier, DNC status and risk score",
+    "verify_email: deliverable, disposable and role-based checks",
+    "ip_lookup: IP address lookup",
+    "bulk_verify: up to 50 records per call",
+    "get_account: account details"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-04"
+}
