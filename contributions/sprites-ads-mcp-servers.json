@@ -1,0 +1,26 @@
+{
+  "name": "Sprites Ads MCP Servers",
+  "description": "Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, from Sprites, an AI marketing agent. Every change is proposed as an approval card and only runs after you approve it.",
+  "url": "https://github.com/sprites-ai/ads-mcp-servers",
+  "category": "Other",
+  "tags": ["ads", "marketing", "google-ads", "meta-ads", "seo", "remote"],
+  "installation": [
+    {
+      "command": "npx -y github:sprites-ai/ads-mcp-servers",
+      "package": "sprites-ai/ads-mcp-servers",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "Sprites",
+    "github": "sprites-ai"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/sprites-ai/ads-mcp-servers#readme",
+  "features": [
+    "Hosted streamable HTTP endpoint with OAuth 2.1: https://mcp.sprites.ai/mcp",
+    "Reads live performance across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads",
+    "Approval-first: nothing changes until you approve"
+  ],
+  "status": "stable"
+}
