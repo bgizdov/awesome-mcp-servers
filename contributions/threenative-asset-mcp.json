@@ -1,0 +1,20 @@
+{
+  "name": "threenative-asset-mcp",
+  "description": "Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and to convert owned Unreal/Fab and Unity packs to GLB. Experimental.",
+  "url": "https://github.com/ThreeNativeHQ/threenative-asset-mcp",
+  "category": "Utilities",
+  "tags": ["3d", "game-assets", "gltf", "textures", "audio", "stdio"],
+  "installation": [
+    {
+      "command": "npx -y threenative-asset-mcp",
+      "package": "threenative-asset-mcp",
+      "type": "npm"
+    }
+  ],
+  "author": {"name": "ThreeNativeHQ", "github": "ThreeNativeHQ"},
+  "license": "MIT",
+  "documentation": "https://github.com/ThreeNativeHQ/threenative-asset-mcp#readme",
+  "requirements": {"node": ">=20.19", "other": "FFmpeg and FFprobe on PATH for the audio tools; Unity imports use Blender 4.5 LTS, which the server downloads on first use."},
+  "features": ["Search and guarded downloads from asset providers such as Poly Haven, ambientCG, Sketchfab and Kenney", "Converts owned Unreal/Fab packs and Unity Asset Store packages to GLB"],
+  "status": "alpha"
+}
