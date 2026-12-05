@@ -1,0 +1,30 @@
+{
+  "name": "Kunavo MCP",
+  "description": "Chat and image, video, and music generation through Kunavo, with task polling, balance, and per-key usage tools; generation requires prepaid credit.",
+  "url": "https://github.com/cooldk/kunavo-mcp",
+  "category": "AI/ML",
+  "tags": [
+    "chat",
+    "image-generation",
+    "video-generation",
+    "music-generation",
+    "usage"
+  ],
+  "installation": [
+    {
+      "command": "npx -y kunavo-mcp@0.1.0",
+      "package": "kunavo-mcp",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "cooldk",
+    "github": "cooldk"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/cooldk/kunavo-mcp#readme",
+  "requirements": {
+    "node": ">=20.3.0",
+    "other": "Kunavo API key for the local stdio server; prepaid Kunavo credit for generation."
+  }
+}
