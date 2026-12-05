@@ -1,0 +1,50 @@
+{
+  "name": "OursMeme Perpetual DEX MCP",
+  "description": "Remote MCP servers for BNB Chain perpetual futures (BTC, ETH, and 24/7 Pyth Gold) with dual 0-Fee and 0.02% OI-balanced Low-Fee market modes, plus a dedicated 50-tool Binance Agentic Wallet server for scoped-session execution without exposing raw private keys.",
+  "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+  "category": "Other",
+  "tags": [
+    "defi",
+    "bnb-chain",
+    "perpetuals",
+    "crypto",
+    "gold",
+    "pyth",
+    "remote",
+    "http"
+  ],
+  "installation": [
+    {
+      "command": "https://devapi.ours.meme/api/mcp",
+      "package": "https://devapi.ours.meme/api/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "https://devapi.ours.meme/api/baw/mcp",
+      "package": "https://devapi.ours.meme/api/baw/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "OursMeme",
+    "github": "muranwirebaugh-cmyk"
+  },
+  "license": "MIT",
+  "documentation": "https://ours.meme/agent.md?lang=en",
+  "examples": [
+    "General remote MCP (48 tools): https://devapi.ours.meme/api/mcp",
+    "Binance Agentic Wallet remote MCP (50 tools): https://devapi.ours.meme/api/baw/mcp",
+    "Agent Skills repo: https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
+  ],
+  "requirements": {
+    "other": "Remote Streamable HTTP MCP client; optional Binance Agentic Wallet scoped session for authenticated trade execution"
+  },
+  "features": [
+    "Live Pyth oracle prices and market stats for BTC, ETH, and 24/7 Gold perps on BNB Chain",
+    "Dual market modes: 0-Fee Mode and 0.02% OI-balanced Low-Fee Mode",
+    "Gasless order preview, risk checks, and position queries over remote Streamable HTTP",
+    "Dedicated 50-tool Binance Agentic Wallet MCP server with scoped sessions and no private key exposure"
+  ],
+  "status": "beta",
+  "last_updated": "2026-12-05"
+}
