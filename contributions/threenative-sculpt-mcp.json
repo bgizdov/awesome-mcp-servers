@@ -1,0 +1,19 @@
+{
+  "name": "threenative-sculpt-mcp",
+  "description": "Local stdio MCP server with twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source.",
+  "url": "https://github.com/ThreeNativeHQ/threenative-sculpt-mcp",
+  "category": "Web Development",
+  "tags": ["threejs", "3d", "procedural", "image-to-3d", "stdio"],
+  "installation": [
+    {
+      "command": "npx -y threenative-sculpt-mcp",
+      "package": "threenative-sculpt-mcp",
+      "type": "npm"
+    }
+  ],
+  "author": {"name": "ThreeNativeHQ", "github": "ThreeNativeHQ"},
+  "license": "Apache-2.0",
+  "documentation": "https://github.com/ThreeNativeHQ/threenative-sculpt-mcp#readme",
+  "features": ["Validates plans, object sculpt specs and capture comparisons", "Pass gates return advance, retry or stop; uncertainty never advances"],
+  "status": "alpha"
+}
