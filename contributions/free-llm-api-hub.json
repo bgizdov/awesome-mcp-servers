@@ -1,0 +1,43 @@
+{
+  "name": "Free LLM API Hub",
+  "description": "Read-only stdio MCP server over a dated, sourced dataset of LLM API providers with a free tier or trial credits: search providers, check whether one is free and how recently it was verified, and get an OpenAI client config. No API key needed.",
+  "url": "https://github.com/pacocartones/free-llm-api-hub",
+  "category": "AI/ML",
+  "tags": [
+    "llm",
+    "free-tier",
+    "openai-compatible",
+    "dataset",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "npx -y free-llm-api-hub-mcp@0.2.1",
+      "package": "free-llm-api-hub-mcp",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "pacocartones",
+    "github": "pacocartones"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/pacocartones/free-llm-api-hub/blob/main/packages/mcp/README.md",
+  "examples": [
+    "Which LLM APIs have a free tier without a credit card?",
+    "Is Groq free, and when was that last checked?",
+    "Give me an OpenAI client config for a provider"
+  ],
+  "requirements": {
+    "node": ">=22.14",
+    "other": "Fetches the public JSON dataset over HTTPS once on first use; a local copy can be passed with --data"
+  },
+  "features": [
+    "Search 95 free-tier and trial-credit LLM API providers",
+    "Is-it-free answers that keep unconfirmed fields as not confirmed",
+    "Freshness grade for each entry",
+    "OpenAI client config for compatible providers"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-06"
+}
