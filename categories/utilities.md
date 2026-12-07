@@ -1,6 +1,6 @@
 # 🔧 Utilities MCP Servers
 
-147 servers, sorted by stars
+148 servers, sorted by stars
 
 - [**Awesome-MCP-ZH**](https://github.com/yzfly/Awesome-MCP-ZH) 🏠 (⭐ 4.2k, 🍴 241, 🐛 3) - MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients `claude` `claude-mcp` `deepseek` `deepseek-mcp` `mcp` `git clone https://github.com/yzfly/Awesome-MCP-ZH`
 - [**awesome-web3-mcp-servers**](https://github.com/demcp/awesome-web3-mcp-servers) 🏠 (⭐ 568, 🍴 71, 🐛 1) - DeMCP is the first Decentralized MCP network, offering SSE proxies for MCP services and mainstream LLMs, tackling trust and security with TEE and blockchain. `mcp` `ai` `llm` `rust` `git clone https://github.com/demcp/awesome-web3-mcp-servers`
@@ -141,13 +141,14 @@
 - [**saurav61091/mcp-openapi: Turn any OpenAPI 3.x spec into MCP tools for Claude**](https://github.com/saurav61091/mcp-openapi) 🏠 📇 - zero config, instant API access. `api` `http` `git` `github` `auth`
 - [**simple-mcp**](https://github.com/cirego/simple-mcp) 🦀 🏠 - A Simple MCP Server for personal experimentation `rust` `mcp` `server` `cargo install --git https://github.com/cirego/simple-mcp`
 - [**skeet-build/skeet-local**](https://github.com/skeet-build/skeet-local) 🏠 - Facilitates seamless integration and configuration of Skeet MCP tools for database and search operations. `database` `local` `http` `ml` `git`
+- [**whois-mcp**](https://github.com/ASJordi/whois-mcp) ☕ 🏠 - MCP Server for whois lookups `http` `git` `github` `java` `claude` `git clone https://github.com/ASJordi/whois-mcp`
 - [**sqlite-anet-mcp**](https://github.com/marekkucak/sqlite-anet-mcp) 🦀 🏠 - SQLite-Anet-MCP Server A blazing-fast, Rust-powered SQLite server for AI agents—speak JSON-RPC, store insights, and manage your database like a pro.  `rust` `mcp` `server` `database` `ai` `cargo install --git https://github.com/marekkucak/sqlite-anet-mcp`
+- [**threenative-asset-mcp**](https://github.com/ThreeNativeHQ/threenative-asset-mcp) 🏠 - Local stdio MCP server to search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio, and to convert owned Unreal/Fab and Unity packs to GLB. Experimental. `3d` `game-assets` `gltf` `textures` `audio` `npx -y threenative-asset-mcp`
 - [**truto-mcp-stdio**](https://github.com/trutohq/truto-mcp-stdio) 🐹 🏠 - A CLI program that acts as a Stdio proxy for HTTP Streamable MCP servers. It reads newline-delimited JSON-RPC messages from stdin, forwards them to a specified MCP server endpoint via POST requests, and writes the responses to stdout. `http` `json` `git` `github` `go` `go install trutohq/truto-mcp-stdio@latest`
 - [**Twinic-server**](https://github.com/twinic/Twinic-server) 🏠 - configure mcp servers directly from prompt `http` `git` `github` `mcp` `server` `git clone https://github.com/twinic/Twinic-server`
 - [**uAI-solana/useful-ai-mcp**](https://github.com/uAI-solana/useful-ai-mcp) 🏠 📇 - Fully dynamic MCP server exposing 200+ shared utility tools for AI agents. Tool list updates automatically based on real usage data. Dispatch tasks in plain English, get structured output. No auth required. https://api.usefulai.fun/mcp `api` `auth` `http` `ai` `git`
 - [**va99/napier**](https://github.com/va99/napier) 🏠 📇 - Napier facilitates the installation of MCP servers through prompt-based commands, streamlining the setup process for npm and PyPi hosted servers. `api` `http` `ml` `git` `github`
 - [**veithly/ipfs-uploader**](https://github.com/veithly/ipfs-uploader) 🏠 - A TypeScript-based MCP server for uploading images to IPFS, featuring a simple notes system with text note creation and summarization tools. `http` `git` `github`
-- [**whois-mcp**](https://github.com/ASJordi/whois-mcp) ☕ 🏠 - MCP Server for whois lookups `http` `git` `github` `java` `claude` `git clone https://github.com/ASJordi/whois-mcp`
 - [**zed-brave-search-context-server**](https://github.com/reecelikesramen/zed-brave-search-context-server) 🦀 🏠 - Adds the Brave Search MCP server to Zed's assistant panel. `rust` `mcp` `server` `cargo install --git https://github.com/reecelikesramen/zed-brave-search-context-server`
 
 ---
