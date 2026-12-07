@@ -1,0 +1,44 @@
+{
+  "name": "Ironheights MCP",
+  "description": "Pre-install security checks for AI agent skills and MCP tools, served by the Ironheights CLI over stdio. check_skill scans a local skill folder or a ClawHub skill and returns a grade, an allow/blocked verdict and findings (rule, severity, file, line, fix); tool_manifest_check pins each MCP tool's name, description and schema and flags drift. Local and rule-based; a clean result is not a guarantee.",
+  "url": "https://github.com/Frank-Masciopinto/ironheights",
+  "category": "DevOps",
+  "tags": [
+    "security",
+    "agent-skills",
+    "prompt-injection",
+    "supply-chain",
+    "static-analysis",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "npx -y ironheights mcp",
+      "package": "ironheights",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "Francesco Masciopinto",
+    "github": "Frank-Masciopinto"
+  },
+  "license": "Apache-2.0",
+  "documentation": "https://github.com/Frank-Masciopinto/ironheights/blob/main/docs/mcp.md",
+  "examples": [
+    "check_skill on ./skills/some-skill before enabling it",
+    "check_skill on a ClawHub skill slug before install",
+    "tool_manifest_check to detect changed MCP tool descriptions (rug pulls)"
+  ],
+  "requirements": {
+    "node": ">=20.0.0",
+    "other": "Any MCP client that supports stdio servers"
+  },
+  "features": [
+    "Allow/blocked verdict with file/line findings and fixes",
+    "MCP tool description pinning and drift detection",
+    "Runs locally; default scans send no skill content anywhere",
+    "Same engine as the ironheights CLI (Claude Code, Codex, Cursor, OpenClaw skills)"
+  ],
+  "status": "beta",
+  "last_updated": "2026-12-07"
+}
