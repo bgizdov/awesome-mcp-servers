@@ -1,0 +1,55 @@
+# ✅ Testing MCP Servers
+
+47 servers, sorted by stars
+
+- [**mcp-server**](https://github.com/browserstack/mcp-server) 📘 🏠 (⭐ 89, 🍴 25, 🐛 14) - BrowserStack's Official MCP Server `typescript` `accessibility` `automation` `browserstack` `mcp-server` `npm install browserstack/mcp-server`
+- [**VibeShift**](https://github.com/Ilikepizza2/QA-MCP) 🐍 🏠 (⭐ 57, 🍴 5, 🐛 3) - [MCP Server] The Security Agent for AI assisted coding `python` `debugging` `debugging-tool` `mcp` `mcp-server` `git clone https://github.com/Ilikepizza2/QA-MCP`
+- [**mcp-openmsx**](https://github.com/nataliapc/mcp-openmsx) 🏠 (⭐ 36, 🍴 2) - A Model Context Protocol (MCP) server for automating openMSX emulator instances. This server provides comprehensive tools for MSX software development, testing, and automation through standardized MCP protocols. `tex` `mcp` `server` `testing` `git clone https://github.com/nataliapc/mcp-openmsx`
+- [**mcp-servers-schemas**](https://github.com/oslook/mcp-servers-schemas) 🏠 (⭐ 14, 🍴 1) - This document provides a list of different MCP servers. For each server, we provide a schema definition that includes the latest basic information and tool definitions. `mcp-schema` `mcp-server-store` `mcp-servers` `mcp-servers-directory` `mcp-servers-schemas` `git clone https://github.com/oslook/mcp-servers-schemas`
+- [**ex-mcp-test**](https://github.com/y86/ex-mcp-test) 🏠 (⭐ 9, 🍴 2) - Test implementation of mcp server in Elixir `elixir` `mcp` `server` `git clone https://github.com/y86/ex-mcp-test`
+- [**echo-mcp-server-for-testing**](https://github.com/piebro/echo-mcp-server-for-testing) 🐍 🏠 (⭐ 2, 🍴 2) - A simple echo MCP (Model Context Protocol) Server for testing MCP Clients. `python` `mcp` `mcp-server` `testing` `server` `pip install git+https://github.com/piebro/echo-mcp-server-for-testing`
+- [**mcp-client-for-testing**](https://github.com/piebro/mcp-client-for-testing) 🐍 🏠 (⭐ 2) - A simple MCP (Model Context Protocol) client for testing MCP Server `python` `mcp` `mcp-client` `testing` `server` `pip install git+https://github.com/piebro/mcp-client-for-testing`
+- [**gh-mcp-tests**](https://github.com/martinnormark/gh-mcp-tests) 🏠 (⭐ 1, 🐛 3) - Testing sub-issue creation with the gh mcp server `mcp` `server` `testing` `git clone https://github.com/martinnormark/gh-mcp-tests`
+- [**civicnet-mcp-tools**](https://github.com/Publik-Works/civicnet-mcp-tools) 🏠 (⭐ 1) - CivicNet MCP Tools are a modular set of administrative and developer utilities that make it easy for any community, organization, or contributor to manage, audit, test, and extend their local MCP (Model Context Protocol) server and node. `mcp` `server` `node` `git clone https://github.com/Publik-Works/civicnet-mcp-tools`
+- [**autonomous-testing/wopee-mcp**](https://www.npmjs.com/package/wopee-mcp) - AI testing agents for web apps — dispatch test runs, analysis crawls, and AI agent tests, fetch artifacts and project status. `web` `http` `ai`
+- [**claude-mcp-test**](https://github.com/devacse/claude-mcp-test) 🏠 - Test repository created via claude-desktop with github MCP server `mcp` `server` `git clone https://github.com/devacse/claude-mcp-test`
+- [**github-mcp-test**](https://github.com/ariofarmani/github-mcp-test) 🏠 - Test repository for GitHub MCP server functionality `mcp` `server` `git clone https://github.com/ariofarmani/github-mcp-test`
+- [**mcp_repo_170d1d13**](https://github.com/sanskarmk/mcp_repo_170d1d13) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo_170d1d13`
+- [**mcp_repo_4a01eabf**](https://github.com/sanskarmk/mcp_repo_4a01eabf) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo_4a01eabf`
+- [**mcp_repo_9610b307**](https://github.com/sanskarmk/mcp_repo_9610b307) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo_9610b307`
+- [**mcp_repo_9ebf5242**](https://github.com/sanskarmk/mcp_repo_9ebf5242) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo_9ebf5242`
+- [**mcp_repo_a2700009**](https://github.com/sanskarmk/mcp_repo_a2700009) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo_a2700009`
+- [**mcp_repo_c11db53a**](https://github.com/sanskarmk/mcp_repo_c11db53a) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo_c11db53a`
+- [**mcp_repo-386eee04**](https://github.com/sanskarmk/mcp_repo-386eee04) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo-386eee04`
+- [**mcp_repo9756c6c7-ee07-4f3a-ada4-f6e2705daa02**](https://github.com/sanskarmk/mcp_repo9756c6c7-ee07-4f3a-ada4-f6e2705daa02) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repo9756c6c7-ee07-4f3a-ada4-f6e2705daa02`
+- [**mcp_repob7b7df37-94c2-48e4-8721-6cc695c23d4c**](https://github.com/sanskarmk/mcp_repob7b7df37-94c2-48e4-8721-6cc695c23d4c) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repob7b7df37-94c2-48e4-8721-6cc695c23d4c`
+- [**mcp_repod27deec8-0d1e-446e-b4d2-f2860d808f71**](https://github.com/sanskarmk/mcp_repod27deec8-0d1e-446e-b4d2-f2860d808f71) 🏠 - This is a test repository created by test script of MCP Server for GitHub `mcp` `server` `git clone https://github.com/sanskarmk/mcp_repod27deec8-0d1e-446e-b4d2-f2860d808f71`
+- [**MCP_test**](https://github.com/KleinJonasUVT/MCP_test) 🏠 - Testing the functionalities of the MCP server of Github with Claude. Everything shown in here (besides this description) is made via natural text in Claude desktop! `mcp` `server` `testing` `git clone https://github.com/KleinJonasUVT/MCP_test`
+- [**MCP_test**](https://github.com/jerry3315765/MCP_test) 🏠 - Test repository for MCP server `css` `mcp` `server` `git clone https://github.com/jerry3315765/MCP_test`
+- [**MCP-Repo**](https://github.com/JYf12/MCP-Repo) 🏠 - Repository for testing MCP GitHub server capabilities `mcp` `server` `testing` `git clone https://github.com/JYf12/MCP-Repo`
+- [**mcp-sample**](https://github.com/pxdsgnco/mcp-sample) 🏠 - Test repository created using Claude Desktop and MCP server integration `mcp` `server` `git clone https://github.com/pxdsgnco/mcp-sample`
+- [**mcp-server-test**](https://github.com/qikexin/mcp-server-test) 🏠 - MCP服务器测试仓库 `mcp` `git clone https://github.com/qikexin/mcp-server-test`
+- [**mcp-server-test**](https://github.com/ashvinto/mcp-server-test) 🏠 - A test repository for MCP server-related experiments and demonstrations. `mcp` `server` `git clone https://github.com/ashvinto/mcp-server-test`
+- [**mcp-server-test**](https://github.com/sor999/mcp-server-test) 🏠 - MCP Server Test Repository `mcp` `server` `git clone https://github.com/sor999/mcp-server-test`
+- [**mcp-server-weather-test**](https://github.com/tamujin/mcp-server-weather-test) 🏠 - mcp-server-weather-test `mcp` `server` `git clone https://github.com/tamujin/mcp-server-weather-test`
+- [**mcp-test**](https://github.com/tomo-cps/mcp-test) 🏠 - GitHub MCP Server implementation and testing repository `mcp` `server` `testing` `git clone https://github.com/tomo-cps/mcp-test`
+- [**mcp-test-repo**](https://github.com/klarkenolofsson/mcp-test-repo) 🏠 - Ett testrepository skapat via GitHub MCP-server `mcp` `server` `git clone https://github.com/klarkenolofsson/mcp-test-repo`
+- [**mcp-test-repo**](https://github.com/hamnhugs/mcp-test-repo) 🏠 - Test repository for GitHub MCP server validation `mcp` `server` `git clone https://github.com/hamnhugs/mcp-test-repo`
+- [**MCP-TEST-REPO**](https://github.com/oghenetejiriorukpegmail/MCP-TEST-REPO) 🏠 - A test repository created using the GitHub MCP server `mcp` `server` `git clone https://github.com/oghenetejiriorukpegmail/MCP-TEST-REPO`
+- [**mcp-test-repo-1**](https://github.com/OneofGods/mcp-test-repo-1) 🏠 - Test repository for MCP GitLab server validation `mcp` `server` `git clone https://github.com/OneofGods/mcp-test-repo-1`
+- [**mcp-testing**](https://github.com/AstroMined/mcp-testing) 🏠 - Repository for testing MCP Server tools and functionality `mcp` `server` `testing` `git clone https://github.com/AstroMined/mcp-testing`
+- [**MCPTest**](https://github.com/almas7202/MCPTest) 🏠 - This repository complements or interacts with the github-mcp-server project. `mcp` `server` `git clone https://github.com/almas7202/MCPTest`
+- [**PentestAgentMCP**](https://github.com/ibrahimsaleem/PentestAgentMCP) 🏠 - Repository for creating an automatic pentesting agent using MCP servers. `mcp` `server` `testing` `git clone https://github.com/ibrahimsaleem/PentestAgentMCP`
+- [**rog0x/mcp-log-tools**](https://github.com/rog0x/mcp-log-tools) 🏠 - Log parsing, pattern detection, error extraction, log statistics, and anomaly detection. `http` `git` `github`
+- [**rog0x/mcp-perf-tools**](https://github.com/rog0x/mcp-perf-tools) 🏠 - Benchmarking, profiling, memory analysis, CPU analysis, and load testing. `http` `git` `github`
+- [**rog0x/mcp-testing-tools**](https://github.com/rog0x/mcp-testing-tools) 🏠 - Unit test generation, coverage analysis, test planning, fixture generation, and mutation testing suggestions. `http` `git` `github`
+- [**test_MCPServer**](https://github.com/Cavumnigrum/test_MCPServer) 🏠 - Test MCP server that can do several things `mcp` `server` `git clone https://github.com/Cavumnigrum/test_MCPServer`
+- [**test-mcp**](https://github.com/christinemasters/test-mcp) 🏠 - Test mcp server `mcp` `server` `git clone https://github.com/christinemasters/test-mcp`
+- [**test-mcp-repo**](https://github.com/Prof-pengyin/test-mcp-repo) 🏠 - A test repository created using the GitHub MCP server `mcp` `server` `git clone https://github.com/Prof-pengyin/test-mcp-repo`
+- [**test-mcp-server**](https://github.com/ganesh-mindbridges/test-mcp-server) 🏠 - Test repository for MCP server functionality `mcp` `server` `git clone https://github.com/ganesh-mindbridges/test-mcp-server`
+- [**Typewise/mcp-chaos-rig**](https://github.com/Typewise/mcp-chaos-rig) 🏠 - A local MCP server that breaks on demand. Test your client against auth failures, disappearing tools, flaky responses, and token expiry, all from a web UI. `web` `local` `auth` `http` `ai`
+- [**Welcome-MCP-Server-Testing**](https://github.com/Munirg2003/Welcome-MCP-Server-Testing) 🏠 - A test repository for MCP server functionality `mcp` `server` `git clone https://github.com/Munirg2003/Welcome-MCP-Server-Testing`
+
+---
+
+[← Back to main list](../README.md)
