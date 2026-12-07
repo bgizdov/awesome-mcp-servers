@@ -6,9 +6,9 @@
   "tags": ["ads", "marketing", "google-ads", "meta-ads", "seo", "remote"],
   "installation": [
     {
-      "command": "npx -y github:sprites-ai/ads-mcp-servers",
-      "package": "sprites-ai/ads-mcp-servers",
-      "type": "npm"
+      "command": "https://mcp.sprites.ai/mcp",
+      "package": "https://mcp.sprites.ai/mcp",
+      "type": "remote"
     }
   ],
   "author": {
