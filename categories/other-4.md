@@ -1,6 +1,6 @@
 # 📦 Other MCP Servers
 
-5476 servers, sorted by stars · page 4 of 4 (4642–5476)
+5477 servers, sorted by stars · page 4 of 4 (4642–5477)
 
 [← Previous](other-3.md)
 
@@ -56,6 +56,7 @@
 - [**spre-sre/lumino-mcp-server**](https://github.com/spre-sre/lumino-mcp-server) 🏠 - SRE observability for Kubernetes and OpenShift: Tekton pipeline debugging, log analysis, root cause analysis and predictive monitoring. `http` `kubernetes` `git` `github` `monitoring`
 - [**Spring_MCP_Server**](https://github.com/deepanshu-rawat6/Spring_MCP_Server) ☕ 🏠 - A basic implementation of MCP server using Spring Boot `http` `ai` `git` `github` `java` `git clone https://github.com/deepanshu-rawat6/Spring_MCP_Server`
 - [**spritecook/spritecook-mcp**](https://github.com/spritecook/spritecook-mcp) 🏠 - Generates pixel art sprites and animations for game developers, turning text prompts into game-ready characters, items, and sprite sheet animations. `http` `git` `github`
+- [**Sprites Ads MCP Servers**](https://github.com/sprites-ai/ads-mcp-servers) 🏠 ☁️ - Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, from Sprites, an AI marketing agent. Every change is proposed as an approval card and only runs after you approve it. `ads` `marketing` `google-ads` `meta-ads` `seo` `https://mcp.sprites.ai/mcp`
 - [**spyrae/claude-concilium 🍎 🪟 🐧**](https://github.com/spyrae/claude-concilium) 🏠 - Multi-agent consultation for Claude Code: MCP servers wrapping Codex, Gemini and Qwen CLIs for parallel code review and problem-solving with fallback chains. `http` `ai` `git` `github`
 - [**SQLite**](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite) - Database interaction and business intelligence capabilities. `database` `http` `sqlite` `ai` `git`
 - [**SQLite**](https://github.com/panasenco/mcp-sqlite) 🏠 - MCP server for SQLite files. Supports Datasette-compatible metadata! `file` `http` `sqlite` `git` `github`

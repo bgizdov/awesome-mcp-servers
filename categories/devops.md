@@ -1,6 +1,6 @@
 # ⚙️ DevOps MCP Servers
 
-251 servers, sorted by stars
+252 servers, sorted by stars
 
 - [**mcp-go**](https://github.com/mark3labs/mcp-go) 🐹 🏠 (⭐ 7.1k, 🍴 722, 🐛 142) - A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools. `go` `mcp` `ml` `llm` `go install mark3labs/mcp-go@latest`
 - [**mcp**](https://github.com/awslabs/mcp) 🐍 🏠 (⭐ 6.2k, 🍴 828, 🐛 181) - AWS MCP Servers — helping you get the most out of AWS, wherever you use MCP. `python` `aws` `mcp` `mcp-client` `mcp-clients` `pip install git+https://github.com/awslabs/mcp`
@@ -194,29 +194,30 @@
 - [**application-insights-mcp**](https://github.com/furoTmark/application-insights-mcp) 🏠 - Azure Application Insights MCP Server `mcp` `server` `azure` `git clone https://github.com/furoTmark/application-insights-mcp`
 - [**aws-avp-mcp**](https://github.com/manaty226/aws-avp-mcp) 🏠 - An MCP server which connects with Amazon Verified Permissions. `mcp` `server` `git clone https://github.com/manaty226/aws-avp-mcp`
 - [**dcr-mcp**](https://github.com/cybersiddhu/dcr-mcp) 🐹 🏠 - DCR MCP Server - An MCP server implementation using mcp-go `go` `mcp` `server` `go install cybersiddhu/dcr-mcp@latest`
+- [**google-calendar-mcp-server**](https://github.com/asakaicode/google-calendar-mcp-server) 🏠 - GoogleカレンダーのためのMCPサーバーです。 `mcp` `go` `git clone https://github.com/asakaicode/google-calendar-mcp-server`
+- [**mcp**](https://github.com/dchf12/mcp) 🐹 🏠 - mcp server example (Go-based) `go` `mcp` `server` `go install dchf12/mcp@latest`
+- [**mcp-acronym-lookup**](https://github.com/UnitVectorY-Labs/mcp-acronym-lookup) 🐹 🏠 - A lightweight, configuration-driven MCP server that ingests a CSV of acronyms and initialisms to expose a lookup tool for their full meanings and descriptions. `go` `mcp-server` `mcp` `server` `go install UnitVectorY-Labs/mcp-acronym-lookup@latest`
+- [**mcp-calculator-server**](https://github.com/yinebebt/mcp-calculator-server) 🐹 🏠 - A Model Context Protocol (MCP) server that provides calculator functionality for MCP clients. `go` `mcp-calculator-server` `mcp-client` `mcp-go` `mcp-server` `go install yinebebt/mcp-calculator-server@latest`
 - [**crypto-price-tracker-mcp**](https://github.com/RoystonDAlmeida/crypto-price-tracker-mcp) 🐍 🏠 📇 - This repository contains files for Crypto Price Tracker MCP Server using Coingecko API. `python` `docker` `google-sheets-api` `mcp-server` `mcp` `pip install git+https://github.com/RoystonDAlmeida/crypto-price-tracker-mcp`
 - [**github-mcp-go**](https://github.com/geropl/github-mcp-go) 🐹 🏠 - Model Context Protocol (MCP) server for GitHub based on mcp-go `go` `mcp` `server` `go install geropl/github-mcp-go@latest`
 - [**go_mcp_server_github_api**](https://github.com/hightemp/go_mcp_server_github_api) 🐹 🏠 📇 - MCP server for working with GitHub repository via API. `go` `github` `github-api` `github-repository` `golang` `go install hightemp/go_mcp_server_github_api@latest`
 - [**go_mcp_server_searxng**](https://github.com/hightemp/go_mcp_server_searxng) 🐹 🏠 - A Model Context Protocol (MCP) server for integrating with SearXNG metasearch engine. `go` `golang` `mcp` `mcp-server` `searxng` `go install hightemp/go_mcp_server_searxng@latest`
 - [**go-mcp**](https://github.com/virgoC0der/go-mcp) 🐹 🏠 - Make your own MCP servers with Golang `go` `mcp` `server` `go install virgoC0der/go-mcp@latest`
-- [**google-calendar-mcp-server**](https://github.com/asakaicode/google-calendar-mcp-server) 🏠 - GoogleカレンダーのためのMCPサーバーです。 `mcp` `go` `git clone https://github.com/asakaicode/google-calendar-mcp-server`
-- [**mcp**](https://github.com/dchf12/mcp) 🐹 🏠 - mcp server example (Go-based) `go` `mcp` `server` `go install dchf12/mcp@latest`
-- [**mcp-acronym-lookup**](https://github.com/UnitVectorY-Labs/mcp-acronym-lookup) 🐹 🏠 - A lightweight, configuration-driven MCP server that ingests a CSV of acronyms and initialisms to expose a lookup tool for their full meanings and descriptions. `go` `mcp-server` `mcp` `server` `go install UnitVectorY-Labs/mcp-acronym-lookup@latest`
-- [**mcp-calculator-server**](https://github.com/yinebebt/mcp-calculator-server) 🐹 🏠 - A Model Context Protocol (MCP) server that provides calculator functionality for MCP clients. `go` `mcp-calculator-server` `mcp-client` `mcp-go` `mcp-server` `go install yinebebt/mcp-calculator-server@latest`
+- [**go-sui-mcp**](https://github.com/hawkli-1994/go-sui-mcp) 🐹 🏠 📇 - A Go-based management control plane server for Sui blockchain, providing REST APIs to interact with local Sui client commands. `go` `golang` `mcp` `mcp-server` `sui` `go install hawkli-1994/go-sui-mcp@latest`
 - [**linkerd2-mcp**](https://github.com/eli-nomasec/linkerd2-mcp) 🐹 🏠 📇 - An MCP server over the Linkerd2 Proxy API `go` `mcp` `server` `api` `go install eli-nomasec/linkerd2-mcp@latest`
+- [**mcp-dutch-postal-codes**](https://github.com/dstotijn/mcp-dutch-postal-codes) 🐹 🏠 - MCP server for querying Dutch postal codes `go` `mcp` `server` `go install dstotijn/mcp-dutch-postal-codes@latest`
 - [**mcp**](https://github.com/celsoRodrigues/mcp) 🐹 🏠 - mcp server (Go-based) `go` `mcp` `server` `go install celsoRodrigues/mcp@latest`
-- [**mcp-atlassian-server**](https://github.com/bdwyertech/mcp-atlassian-server) 🐹 🏠 - Go port of sooperset/mcp-atlassian `go` `mcp` `go install bdwyertech/mcp-atlassian-server@latest`
+- [**mcp-dev-on-azure-lab**](https://github.com/huqianghui/mcp-dev-on-azure-lab) 🏠 - how to develop mcp server and debugging from local to azure `jupyter notebook` `mcp` `server` `azure` `git clone https://github.com/huqianghui/mcp-dev-on-azure-lab`
 - [**gophermcp**](https://github.com/njern/gophermcp) 🐹 🏠 - An MCP server to help LLM:s write better Go code `go` `mcp` `server` `llm` `go install njern/gophermcp@latest`
 - [**google-workspace-mcp**](https://github.com/orvice/google-workspace-mcp) 🐹 🏠 - mcp server for google workspace `go` `mcp` `server` `go install orvice/google-workspace-mcp@latest`
 - [**harvester-mcp-server**](https://github.com/starbops/harvester-mcp-server) 🐹 🏠 - Model Context Protocol (MCP) server for Harvester HCI `go` `golang` `harvester-hci` `kubernetes` `mcp` `go install starbops/harvester-mcp-server@latest`
 - [**hello-gomcp**](https://github.com/bioerrorlog/hello-gomcp) 🐹 🏠 - The minimal Golang MCP server implementation with mcp-go. `go` `mcp` `server` `go install bioerrorlog/hello-gomcp@latest`
+- [**Ironheights MCP**](https://github.com/Frank-Masciopinto/ironheights) 🏠 - Pre-install security checks for AI agent skills and MCP tools, served by the Ironheights CLI over stdio. check_skill scans a local skill folder or a ClawHub skill and returns a grade, an allow/blocked verdict and findings (rule, severity, file, line, fix); tool_manifest_check pins each MCP tool's name, description and schema and flags drift. Local and rule-based; a clean result is not a guarantee. `security` `agent-skills` `prompt-injection` `supply-chain` `static-analysis` `npx -y ironheights mcp`
 - [**kmcp**](https://github.com/yshngg/kmcp) 🏠 - 🚀 A MCP Server for Kubernetes. `kubernetes` `mcp` `server` `git clone https://github.com/yshngg/kmcp`
 - [**mcp**](https://github.com/vishymakthal/mcp) 🐹 🏠 - Golang MCP Server `go` `mcp` `server` `go install vishymakthal/mcp@latest`
 - [**mcp_server**](https://github.com/HyperLiar/mcp_server) 🏠 - Go mcp server `mcp` `server` `go` `git clone https://github.com/HyperLiar/mcp_server`
 - [**mcp_servers**](https://github.com/derisk-ai/mcp_servers) 🏠 - DevOps MCP Servers `mcp` `server` `git clone https://github.com/derisk-ai/mcp_servers`
-- [**mcp-dutch-postal-codes**](https://github.com/dstotijn/mcp-dutch-postal-codes) 🐹 🏠 - MCP server for querying Dutch postal codes `go` `mcp` `server` `go install dstotijn/mcp-dutch-postal-codes@latest`
-- [**go-sui-mcp**](https://github.com/hawkli-1994/go-sui-mcp) 🐹 🏠 📇 - A Go-based management control plane server for Sui blockchain, providing REST APIs to interact with local Sui client commands. `go` `golang` `mcp` `mcp-server` `sui` `go install hawkli-1994/go-sui-mcp@latest`
-- [**mcp-dev-on-azure-lab**](https://github.com/huqianghui/mcp-dev-on-azure-lab) 🏠 - how to develop mcp server and debugging from local to azure `jupyter notebook` `mcp` `server` `azure` `git clone https://github.com/huqianghui/mcp-dev-on-azure-lab`
+- [**mcp-atlassian-server**](https://github.com/bdwyertech/mcp-atlassian-server) 🐹 🏠 - Go port of sooperset/mcp-atlassian `go` `mcp` `go install bdwyertech/mcp-atlassian-server@latest`
 - [**bitcoin-mcp**](https://github.com/moncho/bitcoin-mcp) 🐹 🏠 - A Bitcoin MCP Server `go` `mcp` `server` `go install moncho/bitcoin-mcp@latest`
 - [**bnm-mcp**](https://github.com/hongster/bnm-mcp) 🐹 🏠 📇 - This is a MCP (Model Context Provider) server for BNM (Bank Negara Malaysia) OpenAPI. It only covers a subset of the BNM API. `go` `mcp` `server` `api` `go install hongster/bnm-mcp@latest`
 - [**docker-container-mcp**](https://github.com/emresahna/docker-container-mcp) 🐹 🏠 - An MCP (Model Context Protocol) server to create docker containers. `go` `mcp` `server` `ai` `docker` `go install emresahna/docker-container-mcp@latest`
