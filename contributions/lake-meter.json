@@ -1,0 +1,43 @@
+{
+  "name": "lake-meter",
+  "description": "Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tokens or a share of the 5-hour subscription window), the next tool call becomes a permission prompt. Also prices each step of a plan and recommends a cheaper model per step. Local stdio MCP server with estimate_plan and meter_status. Free, local, no telemetry.",
+  "url": "https://github.com/getlake/lake-meter",
+  "category": "Monitoring",
+  "tags": [
+    "cost",
+    "budget",
+    "claude-code",
+    "hooks",
+    "monitoring",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "npx lake-meter init",
+      "package": "lake-meter",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "Lake",
+    "github": "getlake"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/getlake/lake-meter#readme",
+  "examples": [
+    "npx lake-meter@latest cap 10 sets a $10 per-run cap",
+    "npx -y lake-meter@latest mcp starts the MCP server for Cursor or other MCP clients"
+  ],
+  "requirements": {
+    "node": ">=18.17",
+    "other": "Claude Code for caps and receipts; other MCP clients get the plan estimate"
+  },
+  "features": [
+    "Per-run cap that turns the next tool call into a permission prompt",
+    "Dollar, token or 5-hour-window caps",
+    "End-of-run receipt split by model and subagents",
+    "Per-step model recommendation and cost estimate in plan mode"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-07"
+}
