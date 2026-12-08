@@ -1,0 +1,43 @@
+{
+  "name": "IMBA Wallet Agent MCP",
+  "description": "MIT-licensed MCP servers for Ed25519 prepaid spend-only AI agent commerce (virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards) with zero crypto-withdrawal endpoints. Includes a free keyless read-only hosted docs MCP endpoint at imbawallet.com/mcp/docs and prepaid spend endpoint at imbawallet.com/mcp/spend.",
+  "url": "https://github.com/IMBAwallet/agent-mcp",
+  "category": "API",
+  "tags": [
+    "payments",
+    "virtual-cards",
+    "esim",
+    "gift-cards",
+    "ed25519",
+    "remote",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "https://imbawallet.com/mcp/docs",
+      "type": "remote"
+    },
+    {
+      "command": "npx -y @imba_wallet/agent-mcp-docs@0.1.5",
+      "type": "npx"
+    }
+  ],
+  "author": {
+    "name": "IMBA Wallet"
+  },
+  "documentation": "https://api-docs.imbawallet.com/agent",
+  "examples": [
+    "Hosted keyless read-only docs MCP: https://imbawallet.com/mcp/docs",
+    "OpenAPI 3.0.3 spec: https://imbawallet.com/openapi/agent.json",
+    "Agent Skill: npx skills add IMBAwallet/agent-mcp --skill imba-agent"
+  ],
+  "requirements": {
+    "other": "No API key needed for docs server (https://imbawallet.com/mcp/docs); Ed25519 key pair and prepaid agent balance required for spend server (https://imbawallet.com/mcp/spend)"
+  },
+  "features": [
+    "Keyless read-only documentation & catalog discovery over Streamable HTTP or stdio",
+    "Prepaid spend-only virtual Visa/Mastercard card issuance (zero crypto-withdrawal endpoints)",
+    "150+ country travel eSIM plans & ~20,000 digital gift cards via Ed25519 signed requests",
+    "Ships Claude Code plugin (.claude-plugin/marketplace.json) and portable SKILL.md"
+  ]
+}
