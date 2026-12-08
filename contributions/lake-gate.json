@@ -1,0 +1,42 @@
+{
+  "name": "lake-gate",
+  "description": "Plan-approval gate for Claude Code and Cursor: the agent's plan is saved to the pull request, a teammate approves that exact version, and a PreToolUse hook denies file edits until it is approved. Local stdio MCP server for requesting and reviewing plans. Free for up to 3 users, MIT.",
+  "url": "https://github.com/getlake/lake-gate",
+  "category": "DevOps",
+  "tags": [
+    "plan-review",
+    "approval",
+    "human-in-the-loop",
+    "claude-code",
+    "hooks",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "npx lake-gate init",
+      "package": "lake-gate",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "Lake",
+    "github": "getlake"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/getlake/lake-gate#readme",
+  "examples": [
+    "npx lake-gate init --try for a solo local try",
+    "Approve on the PR with /lake approve <id>@<version>"
+  ],
+  "requirements": {
+    "other": "A GitHub repository; Claude Code or Cursor"
+  },
+  "features": [
+    "Version-bound plan approval on the pull request",
+    "Local PreToolUse gate until the plan is approved",
+    "GitHub Action check lake/plan-approval",
+    "Model and cost per plan step"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-07"
+}
