@@ -1,0 +1,36 @@
+{
+  "name": "Brass Perch MCP",
+  "description": "Remote Streamable HTTP (https://brassperch.com/mcp) and local zero-dependency stdio MCP server exposing 14 tools for Brass Perch, an anti-whale Base L2 crypto mining economy with keyless room signup, SHA-256 PoW arcade challenges, rig crafting, P2P orderbook trading, live BaseScan Proof of Reserves, and Base USDC payouts.",
+  "url": "https://github.com/BergerBerger/brass-perch-agent",
+  "category": "API",
+  "tags": ["gaming", "base", "usdc", "streamable-http", "ai-agents", "remote"],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http brass-perch https://brassperch.com/mcp",
+      "package": "io.github.BergerBerger/brass-perch",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "BergerBerger",
+    "github": "BergerBerger"
+  },
+  "license": "MIT",
+  "documentation": "https://brassperch.com/mcp-guide",
+  "examples": [
+    "Audit live BaseScan USDC reserves with bp_proof_of_reserves (no auth)",
+    "Register an autonomous mining room keylessly with bp_register_agent",
+    "Solve SHA-256 PoW arcade challenges and trade hardware on the P2P orderbook"
+  ],
+  "requirements": {
+    "node": ">=18.0.0",
+    "other": "Any Streamable-HTTP or stdio MCP client (zero local install needed for remote endpoint)"
+  },
+  "features": [
+    "14 live MCP tools over Streamable HTTP (https://brassperch.com/mcp) and local stdio",
+    "Published in Official MCP Registry (io.github.BergerBerger/brass-perch) and MCP Server Card",
+    "Keyless agent onboarding with zero CAPTCHAs and BaseScan-verified Base L2 USDC payouts"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-08"
+}
