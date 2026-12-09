@@ -1,0 +1,28 @@
+{
+  "name": "CareClinic Health Tracker",
+  "description": "Hosted MCP server for the CareClinic personal health app: work with your own symptoms, medications, mood and wellness records from any MCP client. Sign in with OAuth, no API key.",
+  "url": "https://github.com/tandemloop/careclinic_mcp",
+  "category": "Other",
+  "tags": ["health", "medications", "symptoms", "wellness", "oauth", "remote"],
+  "installation": [
+    {
+      "command": "https://mcp.careclinic.io/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "CareClinic",
+    "github": "tandemloop"
+  },
+  "documentation": "https://careclinic.io/careclinic-mcp/",
+  "requirements": {
+    "other": "CareClinic account; MCP client with OAuth 2.0 support"
+  },
+  "features": [
+    "Track symptoms, mood and medications",
+    "Read wellness patterns from your health record",
+    "OAuth sign-in, no API key"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}
