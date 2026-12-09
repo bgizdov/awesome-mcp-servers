@@ -1,9 +1,14 @@
 # 📦 Other MCP Servers
 
-5477 servers, sorted by stars · page 3 of 4 (3077–4641)
+5479 servers, sorted by stars · page 3 of 4 (3074–4640)
 
 [← Previous](other-2.md) · [Next →](other-4.md)
 
+- [**Longbridge MCP: Official Longbridge brokerage MCP**](https://github.com/longbridge/longbridge-mcp) 🏠 ☁️ 📇 - 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. Remote streamable-HTTP endpoint at https://openapi.longbridge.com/mcp. OAuth 2.1 (RFC 9728). `api` `remote` `auth` `oauth` `http`
+- [**longevity-genie/biothings-mcp**](https://github.com/longevity-genie/biothings-mcp) 🏠 📇 - Query the BioThings API for genes, genetic variants, drugs and taxonomic information. `api` `http` `git` `github`
+- [**longevity-genie/gget-mcp**](https://github.com/longevity-genie/gget-mcp) 🏠 - Bioinformatics toolkit for genomics queries and analysis, wrapping the gget library. `http` `git` `github`
+- [**longevity-genie/opengenes-mcp 🎖**](https://github.com/longevity-genie/opengenes-mcp) 🏠 - Query the OpenGenes database for aging and longevity research. `database` `http` `git` `github`
+- [**longevity-genie/synergy-age-mcp 🎖**](https://github.com/longevity-genie/synergy-age-mcp) 🏠 - Query the SynergyAge database of synergistic and antagonistic genetic interactions in longevity. `database` `http` `git` `github`
 - [**longportapp/longport-mcp**](https://github.com/longportapp/longport-mcp) 🏠 📇 - Real-time stock market data, analysis and trading via the LongPort OpenAPI. `api` `http` `git` `github`
 - [**lorenzo-cambiaghi/LynxMCP 🍎 🪟 🐧**](https://github.com/lorenzo-cambiaghi/LynxMCP) 🏠 - Local semantic code search with AST-aware chunking, hybrid BM25 and dense retrieval, and a code knowledge graph over codebases, docs sites and PDFs. `local` `http` `ai` `git` `github`
 - [**Lory97/tag-per-track-mcp 🎖 🍎 🪟 🐧**](https://github.com/Lory97/tag-per-track-mcp) 🏠 - Analyze audio files for A&R: genre, mood and instrument tags, lyrics, AI-origin detection, artist stats and demo-folder triage with scoring. `file` `http` `ai` `git` `github`
@@ -1568,9 +1573,6 @@ Tools for creating and editing marketing content, working with web meta data, pr
 - [**smith-and-web/obsidian-mcp-server 🍎 🪟 🐧**](https://github.com/smith-and-web/obsidian-mcp-server) 🏠 ☁️ - Remote Obsidian vault management over SSE: notes, directories, frontmatter, tags, search and link operations, deployable with Docker. `web` `remote` `http` `docker` `git`
 - [**smklog/parcel-shipping-rates-mcp 🎖**](https://github.com/smklog/parcel-shipping-rates-mcp) 🏠 - Live USPS, UPS, FedEx and DHL rates for parcels shipped from the US, from a plain item description, plus checkout links, checkout status and tracking. `http` `ai` `git` `github`
 - [**smplkit/mcp**](https://github.com/smplkit/mcp) 🏠 - Schedule HTTP jobs (cron, one-off or on-demand) with retries and run history. `http` `ai` `git` `github`
-- [**smq9sn5jck-coder/causallayer-mcp: Deterministic AI-liability attribution. Issues signed, Bitcoin-anchored CausalCertificateV1 receipts that compute vendor/deployer/user fault shares for AI incidents**](https://github.com/smq9sn5jck-coder/causallayer-mcp) 🏠 - closed-form math, no LLM in the scoring path. Free demo at https://mcp.faultkey.com/mcp. `http` `ai` `llm` `git` `github`
-- [**smythmyke/govtoolspro-mcp-server**](https://github.com/smythmyke/govtoolspro-mcp-server) 🏠 - Tools for US federal contractors: go/no-go bid scoring, incumbent research, teaming-partner search, recompete prediction and SAM.gov solicitations. `http` `ai` `git` `github`
-- [**smythmyke/markitup-mcp-server**](https://github.com/smythmyke/markitup-mcp-server) 🏠 - MarkItUp image annotation and marketing visuals: generate visuals from screenshots with templates, regenerate, outpaint and remove backgrounds. `http` `ai` `git` `github`
 
 [← Previous](other-2.md) · [Next →](other-4.md)
 

@@ -1,6 +1,6 @@
 # 📊 Monitoring MCP Servers
 
-141 servers, sorted by stars
+142 servers, sorted by stars
 
 - [**dynatrace-mcp**](https://github.com/dynatrace-oss/dynatrace-mcp) 📘 🏠 (⭐ 129, 🍴 36, 🐛 17) - MCP server for Dynatrace Observability `typescript` `claude` `cline` `copilot` `dynatrace` `npm install dynatrace-oss/dynatrace-mcp`
 - [**jvm-diagnostics-mcp**](https://github.com/brunoborges/jvm-diagnostics-mcp) ☕ 🏠 (⭐ 69, 🍴 8) - Java-based `local` `http` `git` `github` `java` `git clone https://github.com/brunoborges/jvm-diagnostics-mcp`
@@ -91,6 +91,7 @@
 - [**kame6493-del/mcp-diagnostics**](https://github.com/kame6493-del/mcp-diagnostics) 🏠 - Website and server diagnostics MCP server for DNS, SSL, HTTP headers, security audits, WHOIS, and tech-stack detection. `web` `http` `git` `github`
 - [**kascada/logmcp 🏎 🐧**](https://github.com/kascada/logmcp) 🏠 - Read-only access to whitelisted log files on a Linux server: search and read logs without shell access, with token auth and syslog auditing. `file` `auth` `http` `ai` `git`
 - [**Kilobat CLI**](https://github.com/seifip/kilobat-cli) 🏠 - GPL-3.0-only macOS network diagnostics CLI with a local stdio MCP server. The separate desktop app is proprietary. `macos` `network` `diagnostics` `stdio`
+- [**lake-meter**](https://github.com/getlake/lake-meter) 🏠 - Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tokens or a share of the 5-hour subscription window), the next tool call becomes a permission prompt. Also prices each step of a plan and recommends a cheaper model per step. Local stdio MCP server with estimate_plan and meter_status. Free, local, no telemetry. `cost` `budget` `claude-code` `hooks` `monitoring` `npx lake-meter init`
 - [**lodordev/mcp-tautulli**](https://github.com/lodordev/mcp-tautulli) 🏠 - Read-only Tautulli (Plex monitoring) access: activity, history, library and user stats, transcode analysis and resolution breakdowns. `http` `ai` `git` `github` `monitoring`
 - [**log-10x/log10x-mcp 🎖**](https://github.com/log-10x/log10x-mcp) 🏠 - Rank log patterns by volume and cost, then compact (Splunk, self-managed Elasticsearch), tier down or offload the excess over each cap. Runs locally; no log data reaches log10x. `local` `http` `ai` `git` `github`
 - [**log-logn/langfuse-mcp-java**](https://github.com/Log-LogN/langfuse-mcp-java) 🏠 - Query Langfuse traces and observations, debug exceptions, analyze sessions, scores and datasets, and manage prompts. `http` `ai` `git` `github`

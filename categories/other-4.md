@@ -1,9 +1,12 @@
 # 📦 Other MCP Servers
 
-5477 servers, sorted by stars · page 4 of 4 (4642–5477)
+5479 servers, sorted by stars · page 4 of 4 (4641–5479)
 
 [← Previous](other-3.md)
 
+- [**smq9sn5jck-coder/causallayer-mcp: Deterministic AI-liability attribution. Issues signed, Bitcoin-anchored CausalCertificateV1 receipts that compute vendor/deployer/user fault shares for AI incidents**](https://github.com/smq9sn5jck-coder/causallayer-mcp) 🏠 - closed-form math, no LLM in the scoring path. Free demo at https://mcp.faultkey.com/mcp. `http` `ai` `llm` `git` `github`
+- [**smythmyke/govtoolspro-mcp-server**](https://github.com/smythmyke/govtoolspro-mcp-server) 🏠 - Tools for US federal contractors: go/no-go bid scoring, incumbent research, teaming-partner search, recompete prediction and SAM.gov solicitations. `http` `ai` `git` `github`
+- [**smythmyke/markitup-mcp-server**](https://github.com/smythmyke/markitup-mcp-server) 🏠 - MarkItUp image annotation and marketing visuals: generate visuals from screenshots with templates, regenerate, outpaint and remove backgrounds. `http` `ai` `git` `github`
 - [**smythmyke/patent-search-mcp-server**](https://github.com/smythmyke/patent-search-mcp-server) 🏠 - Patent research and prior-art search: dossiers, USPTO prosecution histories, office action analysis, Boolean queries, citation graphs and CPC lookup. `http` `ai` `git` `github`
 - [**SnapBlock/hai-browser 🍎 🐧**](https://github.com/SnapBlock/hai-browser) 🏠 - Let coding agents drive VS Code's Integrated Browser alongside you: snapshots, mouse and keyboard, forms, tabs, screenshots, console and network logs, a visible agent cursor, and click-to-source for React (Vite, Next.js). `http` `ai` `git` `github`
 - [**snapshot-site/snapshot-site-mcp**](https://github.com/snapshot-site/snapshot-site-mcp) 🏠 - Capture any URL as PNG, JPEG, WebP, PDF or HTML, diff page versions to catch visual regressions, and get AI page summaries. `web` `http` `ai` `ml` `git`
