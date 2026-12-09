@@ -1,0 +1,42 @@
+{
+  "name": "Car Listing Check",
+  "description": "Keyless remote MCP server that checks vehicle listing content you supply (title, description, structured fields, photo count or URLs) for completeness and presentation and returns a 0-100 score, an A-F grade and prioritised fixes.",
+  "url": "https://github.com/TRW123123/car-listing-check-mcp",
+  "category": "Other",
+  "tags": [
+    "automotive",
+    "car-listings",
+    "checklist",
+    "remote-mcp"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http car-listing-check https://mcp.aicarvideo.com/mcp",
+      "package": "https://mcp.aicarvideo.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "AI Car Video (Safak Tepecik)",
+    "github": "TRW123123"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/TRW123123/car-listing-check-mcp#readme",
+  "examples": [
+    "Hosted endpoint: https://mcp.aicarvideo.com/mcp (Streamable HTTP, no account or API key)",
+    "check_car_listing {\"title\":\"Volkswagen Golf 1.5 TSI Automatic\",\"photo_count\":4} -> score 61, grade C, first fix: missing structured core data",
+    "get_car_listing_checklist {\"market\":\"uk\",\"vehicle_condition\":\"used\"} -> core fields, recommended photo order, title pattern"
+  ],
+  "requirements": {
+    "other": "An MCP client with remote Streamable HTTP support; no API key"
+  },
+  "features": [
+    "Two read-only tools: check_car_listing and get_car_listing_checklist",
+    "Per-check results with concrete fixes and up to five prioritised fixes",
+    "Market guidance for de, us, uk and generic, new or used vehicles",
+    "No outbound requests: photo URLs are never fetched, inputs are not stored",
+    "Published in the official MCP Registry as com.aicarvideo/car-listing-check"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-08"
+}
