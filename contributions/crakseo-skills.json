@@ -1,0 +1,30 @@
+{
+  "name": "CrakSEO MCP Skills",
+  "description": "Open agent skills that connect agents to CrakSEO hosted SEO MCP servers: keyword research, live Google SERP, rank tracking, backlinks, site audits, local SEO, Search Console and AI search visibility. One skill per MCP server.",
+  "url": "https://github.com/CrakSEO/skills",
+  "category": "Web Development",
+  "tags": ["seo", "skills", "serp", "keyword-research", "backlinks", "remote"],
+  "installation": [
+    {
+      "command": "npx skills add CrakSEO/skills",
+      "type": "npx"
+    },
+    {
+      "command": "https://crakseo.com/mcp/seo",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "CrakSEO",
+    "github": "CrakSEO"
+  },
+  "license": "MIT",
+  "documentation": "https://docs.crakseo.com/seo-mcp/connect",
+  "features": [
+    "Umbrella SEO MCP plus focused servers (SERP, keywords, backlinks, rank tracking, audit, local SEO)",
+    "Google Search Console and URL indexing servers",
+    "One skill per MCP server"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}
