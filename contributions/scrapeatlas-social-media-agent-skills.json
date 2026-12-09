@@ -1,0 +1,20 @@
+{
+  "name": "ScrapeAtlas Social Media Agent Skills",
+  "description": "Social media research skills for AI agents, backed by the hosted ScrapeAtlas MCP server (https://api.scrapeatlas.com/mcp, Streamable HTTP). Covers outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening across public data from 60 platforms, with 435 documented endpoints.",
+  "url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+  "category": "API",
+  "tags": ["social-media", "research", "agent-skills", "claude-code", "mcp"],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http --scope user scrapeatlas https://api.scrapeatlas.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "ScrapeAtlas",
+    "github": "ScrapeAtlas"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/ScrapeAtlas/social-media-agent-skills#readme",
+  "status": "stable"
+}
