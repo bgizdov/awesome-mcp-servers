@@ -1,6 +1,6 @@
 # 📦 Other MCP Servers
 
-5477 servers, sorted by stars · page 1 of 4 (1–1540)
+5479 servers, sorted by stars · page 1 of 4 (1–1538)
 
 [Next →](other-2.md)
 
@@ -1357,7 +1357,9 @@
 - [**Capital-W-Holdings/us-property-parcel-real-estate-debt**](https://github.com/Capital-W-Holdings/us-property-parcel-real-estate-debt) 🏠 📇 - US real estate debt: commercial loan maturities, HUD contract expiries and LIHTC compliance endings, plus Massachusetts and New York parcels and sales. `api` `http` `ai` `git` `github`
 - [**CapMonsterCloud/capmonster-mcp-captcha-solver**](https://github.com/CapMonsterCloud/capmonster-mcp-captcha-solver) 🏠 📇 - Identify CAPTCHA types and parameters, create solving tasks and retrieve results via the CapMonster Cloud API, with access to its docs. `api` `http` `ai` `git` `github`
 - [**cappt-team/mcp-server-nodejs**](https://github.com/cappt-team/mcp-server-nodejs) 🏠 - Facilitates the generation of outlines and presentations using Cappt with NodeJS. `http` `git` `github`
+- [**Car Listing Check**](https://github.com/TRW123123/car-listing-check-mcp) 🏠 - Keyless remote MCP server that checks vehicle listing content you supply (title, description, structured fields, photo count or URLs) for completeness and presentation and returns a 0-100 score, an A-F grade and prioritised fixes. `automotive` `car-listings` `checklist` `remote-mcp` `claude mcp add --transport http car-listing-check https://mcp.aicarvideo.com/mcp`
 - [**Caravaca-Labs/pagetranslate-mcp 🎖 🍎 🪟 🐧**](https://github.com/Caravaca-Labs/pagetranslate-mcp) 🏠 - Translate local PDF, scanned PDF, DOCX and EPUB files into 70+ languages with PageTranslate and get the same kind of file back with its layout kept; uploading returns the exact price before anything is charged. `file` `local` `http` `ai` `git`
+- [**CareClinic Health Tracker**](https://github.com/tandemloop/careclinic_mcp) 🏠 ☁️ - Hosted MCP server for the CareClinic personal health app: work with your own symptoms, medications, mood and wellness records from any MCP client. Sign in with OAuth, no API key. `health` `medications` `symptoms` `wellness` `oauth` `https://mcp.careclinic.io/mcp`
 - [**Career Site Jobs**](https://apify.com/fantastic-jobs/career-site-job-listing-api/api/mcp) - A MCP server to retrieve up-to-date jobs from company career sites. `api` `http`
 - [**cargoffer/bolsadecarga-mcp**](https://github.com/cargoffer/bolsa_de_carga-mcp) 🏠 - Freight marketplace/load board MCP server. Tools for managing addresses, truckers, vehicles, deliveries, and auctions. Enables AI agents to interact with freight loads, bids, and logistics operations. `http` `ai` `git` `github`
 - [**cargoffer/ecmr-mcp**](https://github.com/cargoffer/ecmr-mcp) 🏠 - Electronic Consignment Note (eCMR) MCP server. Tools for managing drivers, vehicles, addresses, digital signatures, eCMR creation, QR codes, and PDF generation. `http` `git` `github`
@@ -1541,10 +1543,6 @@
 - [**cpp-builder-mcp-server**](https://github.com/peterparker57/cpp-builder-mcp-server) 🏠 - MCP server providing C++ DLL compilation and analysis capabilities `mcp` `server` `git clone https://github.com/peterparker57/cpp-builder-mcp-server`
 - [**cq27-dev/rag-rat 🍎 🪟 🐧**](https://github.com/cq27-dev/rag-rat) 🏠 - Local repo intelligence: hybrid BM25/vector search, a tree-sitter code graph, queryable git and GitHub history, and persistent source-anchored memories. `local` `http` `ai` `git` `github`
 - [**cqfn/aibolit-mcp-server**](https://github.com/cqfn/aibolit-mcp-server) 🏠 - Identifies refactoring hotspots to help agents improve code. `http` `ai` `git` `github`
-- [**cqtrinv/trinvmcp**](https://github.com/cqtrinv/trinvmcp) 🏠 - Explore French communes and cadastral parcels by name and surface area. `http` `git` `github`
-- [**craigmbrown/blindoracle-mcp**](https://github.com/craigmbrown/blindoracle-mcp) 🏠 - Pay-per-call agent services (trust badges, security audits, cited research, dispute adjudication) settled in USDC over x402 on Base, each with a publicly verifiable settlement proof. `http` `ai` `git` `github`
-- [**Crawlbase MCP**](https://github.com/crawlbase/crawlbase-mcp) 🏠 - Enables AI agents to access real-time web data with HTML, markdown, and screenshot support. SDKs: Node.js, Python, Java, PHP, .NET. `web` `http` `ai` `ml` `git`
-- [**Crawleo/Crawleo-MCP**](https://github.com/Crawleo/Crawleo-MCP) 🏠 📇 - Real-time web search and crawling via the Crawleo Search and Crawl API. `api` `web` `http` `git` `github`
 
 [Next →](other-2.md)
 

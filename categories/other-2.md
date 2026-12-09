@@ -1,9 +1,13 @@
 # 📦 Other MCP Servers
 
-5477 servers, sorted by stars · page 2 of 4 (1541–3076)
+5479 servers, sorted by stars · page 2 of 4 (1539–3073)
 
 [← Previous](other.md) · [Next →](other-3.md)
 
+- [**cqtrinv/trinvmcp**](https://github.com/cqtrinv/trinvmcp) 🏠 - Explore French communes and cadastral parcels by name and surface area. `http` `git` `github`
+- [**craigmbrown/blindoracle-mcp**](https://github.com/craigmbrown/blindoracle-mcp) 🏠 - Pay-per-call agent services (trust badges, security audits, cited research, dispute adjudication) settled in USDC over x402 on Base, each with a publicly verifiable settlement proof. `http` `ai` `git` `github`
+- [**Crawlbase MCP**](https://github.com/crawlbase/crawlbase-mcp) 🏠 - Enables AI agents to access real-time web data with HTML, markdown, and screenshot support. SDKs: Node.js, Python, Java, PHP, .NET. `web` `http` `ai` `ml` `git`
+- [**Crawleo/Crawleo-MCP**](https://github.com/Crawleo/Crawleo-MCP) 🏠 📇 - Real-time web search and crawling via the Crawleo Search and Crawl API. `api` `web` `http` `git` `github`
 - [**crawler-mcp-server**](https://github.com/m1ggle/crawler-mcp-server) 🏠 - crawler-mcp-server `mcp` `server` `git clone https://github.com/m1ggle/crawler-mcp-server`
 - [**Crawlora-org/crawlora-mcp**](https://github.com/Crawlora-org/crawlora-mcp) 🏠 - Structured public web data as clean JSON across search, maps, commerce, social and finance. `web` `http` `json` `ai` `git`
 - [**CreativeClawCo/creative-claw-marketplace**](https://github.com/CreativeClawCo/creative-claw-marketplace) 🏠 - Access media models such as Flux 2 Pro, Nano Banana Pro, GPT Image 2, Veo 3.1, Sora 2, Kling and ElevenLabs for image, video, speech, 3D and branded graphics. `http` `ai` `git` `github`
@@ -1537,11 +1541,6 @@ retrieve detailed results. `http` `ai` `git` `github`
 - [**loglux/authmcp-gateway glama 🍎 🪟 🐧**](https://github.com/loglux/authmcp-gateway) 🏠 - Auth proxy for MCP servers: OAuth2 with DCR, JWT, RBAC, rate limiting, multi-server aggregation and a monitoring dashboard. `auth` `oauth` `http` `ai` `git`
 - [**logly/mureo**](https://github.com/logly/mureo) 🏠 - Local-first framework for operating Google Ads, Meta Ads and Search Console, grounded in a local STRATEGY.md file. `file` `local` `http` `ai` `git`
 - [**Longado/ontopoc**](https://github.com/Longado/ontopoc) 🏠 - Ontology engineering from business tables and documents: an LLM drafts objects and relations, code checks them against the rows, a human confirms; exports OWL/SHACL Turtle. 32 tools. `http` `ai` `llm` `git` `github`
-- [**Longbridge MCP: Official Longbridge brokerage MCP**](https://github.com/longbridge/longbridge-mcp) 🏠 ☁️ 📇 - 145 tools for US/HK real-time quotes, options, trading, fundamentals, IPO, alerts, DCA & portfolio. Remote streamable-HTTP endpoint at https://openapi.longbridge.com/mcp. OAuth 2.1 (RFC 9728). `api` `remote` `auth` `oauth` `http`
-- [**longevity-genie/biothings-mcp**](https://github.com/longevity-genie/biothings-mcp) 🏠 📇 - Query the BioThings API for genes, genetic variants, drugs and taxonomic information. `api` `http` `git` `github`
-- [**longevity-genie/gget-mcp**](https://github.com/longevity-genie/gget-mcp) 🏠 - Bioinformatics toolkit for genomics queries and analysis, wrapping the gget library. `http` `git` `github`
-- [**longevity-genie/opengenes-mcp 🎖**](https://github.com/longevity-genie/opengenes-mcp) 🏠 - Query the OpenGenes database for aging and longevity research. `database` `http` `git` `github`
-- [**longevity-genie/synergy-age-mcp 🎖**](https://github.com/longevity-genie/synergy-age-mcp) 🏠 - Query the SynergyAge database of synergistic and antagonistic genetic interactions in longevity. `database` `http` `git` `github`
 
 [← Previous](other.md) · [Next →](other-3.md)
 
