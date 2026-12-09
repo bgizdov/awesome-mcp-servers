@@ -1,0 +1,30 @@
+{
+  "name": "Robot Speed",
+  "description": "SEO MCP server for agents: audit any website's SEO, get quick scores and keyword ideas, generate client reports and manage content. Free tools work without an account.",
+  "url": "https://github.com/robot-speed/mcp",
+  "category": "Web Development",
+  "tags": ["seo", "audit", "keywords", "content", "remote"],
+  "installation": [
+    {
+      "command": "https://www.robot-speed.com/api/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "https://www.robot-speed.com/api/mcp/free",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Robot Speed",
+    "github": "robot-speed"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/robot-speed/mcp#readme",
+  "features": [
+    "Site SEO audit across 8 categories",
+    "Quick SEO score and keyword suggestions",
+    "Client reports and content management"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}

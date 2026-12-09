@@ -1,0 +1,35 @@
+{
+  "name": "Kleap",
+  "description": "CLI and MCP server that lets agents build, edit and publish live websites, with hosting, database, auth and domains included. A site is only reported online once it is verified to be serving.",
+  "url": "https://github.com/kleaphq/cli",
+  "category": "Web Development",
+  "tags": ["website-builder", "hosting", "publishing", "cli", "remote"],
+  "installation": [
+    {
+      "command": "npx -y kleap-cli",
+      "package": "kleap-cli",
+      "type": "npm"
+    },
+    {
+      "command": "https://kleap.co/api/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Kleap",
+    "github": "kleaphq"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/kleaphq/cli#readme",
+  "requirements": {
+    "node": ">=18.0.0",
+    "other": "Kleap account"
+  },
+  "features": [
+    "Create, edit and publish websites from an agent",
+    "Hosting, database, auth and domains included",
+    "Verified-live publish check"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}
