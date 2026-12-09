@@ -1,0 +1,27 @@
+{
+  "name": "FalcoScan",
+  "description": "Remote MCP server for researching AI products and markets: find tools across 29 markets, compare competitors, and check which AI products have shut down or been acquired.",
+  "url": "https://falcoscan.com",
+  "category": "API",
+  "tags": ["ai-tools", "market-research", "competitors", "remote", "http"],
+  "installation": [
+    {
+      "command": "https://falcoscan.com/api/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "FalcoScan"
+  },
+  "documentation": "https://falcoscan.com",
+  "requirements": {
+    "other": "FalcoScan API key"
+  },
+  "features": [
+    "Search AI products by market",
+    "Compare competitors",
+    "Track shut-down and acquired AI products"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}
