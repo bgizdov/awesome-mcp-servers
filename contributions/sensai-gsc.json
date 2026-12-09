@@ -1,0 +1,20 @@
+{
+  "name": "SensAI GSC",
+  "description": "Local MCP server and CLI for read-only access to Google Search Console: properties, search performance, sitemaps and URL inspection.",
+  "url": "https://github.com/sensai-academy/sensai-gsc",
+  "category": "API",
+  "tags": ["google-search-console", "gsc", "seo", "mcp", "cli", "read-only"],
+  "author": {
+    "name": "SensAI",
+    "github": "sensai-academy"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/sensai-academy/sensai-gsc#readme",
+  "features": [
+    "Local stdio MCP server and CLI, Node 18 or newer",
+    "Read-only scope (webmasters.readonly)",
+    "Tools: list_properties, query_performance, export_performance, list_sitemaps, get_sitemap, inspect_url",
+    "Works with Claude Code, Codex, Cursor and Claude Desktop"
+  ],
+  "status": "beta"
+}
