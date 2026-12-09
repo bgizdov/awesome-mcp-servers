@@ -1,0 +1,29 @@
+{
+  "name": "CorpusIQ",
+  "description": "Remote MCP server over 40+ business systems (Stripe, Google Analytics 4, Shopify, QuickBooks, HubSpot, Klaviyo, Google Search Console, Google Ads), 53 read-only tools. Cross-system questions are answered in one call, with citations to the source records.",
+  "url": "https://github.com/CorpusIQ/corpusiq-docs",
+  "category": "API",
+  "tags": ["business", "analytics", "stripe", "shopify", "quickbooks", "google-analytics", "remote", "http"],
+  "installation": [
+    {
+      "command": "https://mcp2.corpusiq.io/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "CorpusIQ",
+    "github": "CorpusIQ"
+  },
+  "documentation": "https://docs.corpusiq.io/connectors/ai-mcp-server-for-business-data",
+  "requirements": {
+    "other": "CorpusIQ account; OAuth 2.1 or account token"
+  },
+  "features": [
+    "One read-only endpoint across 40+ business systems",
+    "Cross-system questions answered in a single call",
+    "Answers cite the source records",
+    "Per-source authorization by the account owner"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}
