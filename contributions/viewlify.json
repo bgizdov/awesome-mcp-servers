@@ -1,0 +1,39 @@
+{
+  "name": "Viewlify",
+  "description": "Hosted remote MCP server for public TikTok data: find the TikTok videos that beat their creator's usual views and by how much (the outlier multiple), plus rising videos, hashtags and sounds by niche. Three public tools answer without a key with a 5-result preview; a free API key unlocks search across the full video database. Read-only.",
+  "url": "https://github.com/benjaminb10/viewlify-mcp",
+  "category": "API",
+  "tags": ["tiktok", "social-media", "analytics", "remote", "streamable-http"],
+  "installation": [
+    {
+      "command": "https://viewlify.app/api/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http viewlify https://viewlify.app/api/mcp --header \"Authorization: Bearer vf_live_YOUR_KEY\"",
+      "type": "claude-code"
+    }
+  ],
+  "author": {
+    "name": "Viewlify",
+    "github": "benjaminb10"
+  },
+  "license": "MIT",
+  "documentation": "https://viewlify.app/tiktok-data-api",
+  "examples": [
+    "Setup guide: https://viewlify.app/tiktok-data-api",
+    "Claude Code plugin: /plugin marketplace add benjaminb10/viewlify-mcp"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; optional Viewlify API key (free plan included) sent as Authorization: Bearer"
+  },
+  "features": [
+    "get_outliers: TikTok videos that beat their creator's usual views, with the multiple",
+    "get_trending: rising TikTok videos by niche",
+    "get_trending_hashtags: rising hashtags by niche",
+    "search_trending_videos: search the full TikTok video database (API key)",
+    "get_balance and top_up: pay-as-you-go API credit"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-09"
+}
