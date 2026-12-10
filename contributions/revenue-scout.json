@@ -1,0 +1,33 @@
+{
+  "name": "Revenue Scout",
+  "description": "Hosted MCP connector for finding public buying signals and reviewing source-linked sales leads from a Revenue Scout workspace. Connects through OAuth.",
+  "url": "https://github.com/akii-technologies/revenue-scout-plugins",
+  "category": "API",
+  "tags": [
+    "sales",
+    "prospecting",
+    "social-listening",
+    "oauth",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "https://revenuescout.ai/api/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Revenue Scout (Akii Technologies)",
+    "github": "akii-technologies"
+  },
+  "documentation": "https://revenuescout.ai/product/agents",
+  "requirements": {
+    "other": "Revenue Scout account and an MCP client that supports Streamable HTTP and OAuth"
+  },
+  "features": [
+    "Find public posts that show buying intent",
+    "Review source links for saved leads",
+    "Retrieve prepared reply drafts from the workspace"
+  ],
+  "last_updated": "2026-12-10"
+}
