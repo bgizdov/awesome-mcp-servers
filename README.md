@@ -3,28 +3,28 @@
 > A comprehensive, automatically curated collection of awesome MCP (Model Context Protocol) servers
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Total Servers](https://img.shields.io/badge/servers-10681-blue)
+![Total Servers](https://img.shields.io/badge/servers-10682-blue)
 ![Categories](https://img.shields.io/badge/categories-13-green)
-![GitHub Repos](https://img.shields.io/badge/github_repos-10575-purple)
+![GitHub Repos](https://img.shields.io/badge/github_repos-10576-purple)
 ![Total Stars](https://img.shields.io/badge/total_stars-408.5k-yellow)
 ![Last Updated](https://img.shields.io/badge/updated-2026--12--11-orange)
 
 This list is automatically generated and updated to provide a comprehensive, unified resource for the MCP community.
-Featuring **10575** GitHub repositories with **408.5k** total stars across **51** programming languages.
+Featuring **10576** GitHub repositories with **408.5k** total stars across **51** programming languages.
 
 ## 📊 Statistics
 
-- **Total Servers**: 10681
+- **Total Servers**: 10682
 - **Categories**: 13
-- **GitHub Repositories**: 10575
+- **GitHub Repositories**: 10576
 - **Total Stars**: 408.5k
 - **Programming Languages**: API Blueprint, AppleScript, Astro, Batchfile, Bicep, C, C#, C++, CSS, Clojure, ColdFusion, D, Dart, Dockerfile, EJS, Elixir, F#, GDScript, Go, HTML, Haskell, Java, JavaScript, Jupyter Notebook, Kotlin, Makefile, Nix, Open Policy Agent, PHP, PLpgSQL, Pascal, Php, PowerShell, Python, Rich Text Format, Roff, Ruby, Rust, Scala, Shell, Smalltalk, Smarty, Swift, TeX, TypeScript, V, VBScript, Vue, YAML, YARA, Zig
 - **Most Popular**: context7 (⭐ 29.1k)
-- **Last Updated**: 2026-12-11T18:36:18.102Z
+- **Last Updated**: 2026-12-11T18:41:14.731Z
 
 ## 📋 Categories
 
-- [🤖 AI/ML](categories/ai-ml.md) (2049) · pages [1](categories/ai-ml.md) [2](categories/ai-ml-2.md)
+- [🤖 AI/ML](categories/ai-ml.md) (2050) · pages [1](categories/ai-ml.md) [2](categories/ai-ml-2.md)
 - [🌐 Web Development](categories/web-development.md) (1874) · pages [1](categories/web-development.md) [2](categories/web-development-2.md)
 - [🗄️ Database](categories/database.md) (175)
 - [🔌 API](categories/api.md) (185)
@@ -65,4 +65,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-*This awesome list was automatically generated and last updated on 2026-12-11T18:36:18.102Z.*
+*This awesome list was automatically generated and last updated on 2026-12-11T18:41:14.731Z.*
