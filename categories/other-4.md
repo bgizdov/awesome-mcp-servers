@@ -1,6 +1,6 @@
 # 📦 Other MCP Servers
 
-5479 servers, sorted by stars · page 4 of 4 (4641–5479)
+5480 servers, sorted by stars · page 4 of 4 (4641–5480)
 
 [← Previous](other-3.md)
 
@@ -449,6 +449,7 @@
 - [**uk-science-museum-group-mcp**](https://github.com/opensourcedev90s/uk-science-museum-group-mcp) 🐍 🏠 📇 - MCP Server for the UK Science Museum Group `api` `http` `llm` `git` `github` `pip install git+https://github.com/opensourcedev90s/uk-science-museum-group-mcp`
 - [**ukkit/memcord 🐧 🍎**](https://github.com/ukkit/memcord) 🏠 - Organize and search chat history with AI-generated summaries and secure memory. `http` `ai` `git` `github`
 - [**UladzKha/samuraizer-cli**](https://github.com/UladzKha/samuraizer-cli) 🏠 - Local meeting pipeline: Whisper transcription plus Ollama summaries, action items and decisions. Reference implementation of the memnex spec. `local` `http` `ai` `git` `github`
+- [**Ultra**](https://github.com/ultramcp/ultra-plugins) 🏠 ☁️ - Remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards, all within that person's workspace permissions. `knowledge-base` `team-knowledge` `skills` `remote` `http` `https://www.ultramcp.com/mcp`
 - [**Umair/stalemap 🍎 🪟 🐧**](https://github.com/Umair/stalemap) 🏠 📇 - Tells coding agents which npm dependencies changed after their training cutoff, and what changed: ranked notes in AGENTS.md/CLAUDE.md, a post-edit guard that explains type errors caused by changed APIs, and a searchchanges tool over type diffs, release notes and upgrade guides. npx stalemap setup --agent <claude|cursor|codex|opencode> `api` `http` `ai` `git` `github`
 - [**UModeler/picoberry-mcp 🎖**](https://github.com/UModeler/picoberry-mcp) 🏠 📇 - Generate 3D models and images from text or reference images, then remesh, retexture, auto-rig, animate and export GLB/FBX/OBJ via the PicoBerry API. `api` `http` `ai` `git` `github`
 - [**umum-ai/claude-codex-bridge**](https://github.com/umum-ai/claude-codex-bridge) 🏠 - Run Codex agents from Claude Code through MCP and Channels, with live progress notifications, mid-task steering and session continuation. `http` `ai` `git` `github`
