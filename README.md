@@ -1877,106 +1877,108 @@ Up to 45 servers of each category, sorted by stars.
 
 The 100 most starred servers across all categories.
 
-1. [**context7**](https://github.com/upstash/context7) ⭐ 29.1k
-2. [**github-mcp-server**](https://github.com/github/github-mcp-server) ⭐ 22.3k
-3. [**playwright-mcp**](https://github.com/microsoft/playwright-mcp) ⭐ 19.1k
-4. [**fastmcp**](https://github.com/jlowin/fastmcp) ⭐ 17.3k
-5. [**blender-mcp**](https://github.com/ahujasid/blender-mcp) ⭐ 13.1k
-6. [**Figma-Context-MCP**](https://github.com/GLips/Figma-Context-MCP) ⭐ 10.5k
-7. [**mcp-for-beginners**](https://github.com/microsoft/mcp-for-beginners) ⭐ 10.3k
-8. [**fastapi_mcp**](https://github.com/tadata-org/fastapi_mcp) ⭐ 10.1k
-9. [**mcp-use**](https://github.com/mcp-use/mcp-use) ⭐ 7.3k
-10. [**mcp-agent**](https://github.com/lastmile-ai/mcp-agent) ⭐ 7.2k
-11. [**mcp-go**](https://github.com/mark3labs/mcp-go) ⭐ 7.1k
-12. [**browser-tools-mcp**](https://github.com/AgentDeskAI/browser-tools-mcp) ⭐ 6.4k
-13. [**mcp**](https://github.com/awslabs/mcp) ⭐ 6.2k
-14. [**git-mcp**](https://github.com/idosal/git-mcp) ⭐ 6k
-15. [**GhidraMCP**](https://github.com/LaurieWired/GhidraMCP) ⭐ 5.8k
-16. [**awesome-mcp-clients**](https://github.com/punkpeye/awesome-mcp-clients) ⭐ 5.6k
-17. [**cursor-talk-to-figma-mcp**](https://github.com/sonnylazuardi/cursor-talk-to-figma-mcp) ⭐ 5.2k
-18. [**whatsapp-mcp**](https://github.com/lharries/whatsapp-mcp) ⭐ 4.8k
-19. [**mcp-playwright**](https://github.com/executeautomation/mcp-playwright) ⭐ 4.7k
-20. [**firecrawl-mcp-server**](https://github.com/mendableai/firecrawl-mcp-server) ⭐ 4.4k
-21. [**DesktopCommanderMCP**](https://github.com/wonderwhy-er/DesktopCommanderMCP) ⭐ 4.4k
-22. [**Awesome-MCP-ZH**](https://github.com/yzfly/Awesome-MCP-ZH) ⭐ 4.2k
-23. [**mcp**](https://github.com/browsermcp/mcp) ⭐ 4.1k
-24. [**magic-mcp**](https://github.com/21st-dev/magic-mcp) ⭐ 3.5k
-25. [**ida-pro-mcp**](https://github.com/mrexodia/ida-pro-mcp) ⭐ 3.5k
-26. [**claude-context**](https://github.com/zilliztech/claude-context) ⭐ 3.4k
-27. [**mcpo**](https://github.com/open-webui/mcpo) ⭐ 3.2k
-28. [**notion-mcp-server**](https://github.com/makenotion/notion-mcp-server) ⭐ 3.1k
-29. [**unity-mcp**](https://github.com/justinpbarnett/unity-mcp) ⭐ 3.1k
-30. [**mcp-atlassian**](https://github.com/sooperset/mcp-atlassian) ⭐ 3k
-31. [**mcp-server-cloudflare**](https://github.com/cloudflare/mcp-server-cloudflare) ⭐ 2.9k
-32. [**MCP-Chinese-Getting-Started-Guide**](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) ⭐ 2.8k
-33. [**langchain-mcp-adapters**](https://github.com/langchain-ai/langchain-mcp-adapters) ⭐ 2.7k
-34. [**n8n-nodes-mcp**](https://github.com/nerding-io/n8n-nodes-mcp) ⭐ 2.7k
-35. [**mcp-server-chart**](https://github.com/antvis/mcp-server-chart) ⭐ 2.7k
-36. [**Windows-MCP**](https://github.com/CursorTouch/Windows-MCP) ⭐ 2.6k
-37. [**mcp-server-browserbase**](https://github.com/browserbase/mcp-server-browserbase) ⭐ 2.5k
-38. [**XcodeBuildMCP**](https://github.com/cameroncooke/XcodeBuildMCP) ⭐ 2.5k
-39. [**fastmcp**](https://github.com/punkpeye/fastmcp) ⭐ 2.5k
-40. [**apple-mcp**](https://github.com/Dhravya/apple-mcp) ⭐ 2.4k
-41. [**mcp-context-forge**](https://github.com/IBM/mcp-context-forge) ⭐ 2.4k
-42. [**excel-mcp-server**](https://github.com/haris-musa/excel-mcp-server) ⭐ 2.2k
-43. [**exa-mcp-server**](https://github.com/exa-labs/exa-mcp-server) ⭐ 2.2k
-44. [**markdownify-mcp**](https://github.com/zcaceres/mcp-markdownify-server) ⭐ 2.1k
-45. [**supabase-mcp**](https://github.com/supabase-community/mcp-supabase) ⭐ 2k
-46. [**chatmcp**](https://github.com/daodao97/chatmcp) ⭐ 2k
-47. [**mobile-mcp**](https://github.com/mobile-next/mobile-mcp) ⭐ 2k
-48. [**mcp-obsidian**](https://github.com/MarkusPfundstein/mcp-obsidian) ⭐ 1.9k
-49. [**MCP-SuperAssistant**](https://github.com/srbhptl39/MCP-SuperAssistant) ⭐ 1.8k
-50. [**mcp-cli**](https://github.com/chrishayuk/mcp-cli) ⭐ 1.7k
-51. [**arxiv-mcp-server**](https://github.com/blazickjp/arxiv-mcp-server) ⭐ 1.6k
-52. [**mcp**](https://github.com/microsoft/mcp) ⭐ 1.6k
-53. [**mcp-proxy**](https://github.com/sparfenyuk/mcp-proxy) ⭐ 1.6k
-54. [**open-mcp-client**](https://github.com/CopilotKit/open-mcp-client) ⭐ 1.6k
-55. [**interactive-feedback-mcp**](https://github.com/noopstudios/interactive-feedback-mcp) ⭐ 1.6k
-56. [**modelcontextprotocol**](https://github.com/ppl-ai/modelcontextprotocol) ⭐ 1.6k
-57. [**codemcp**](https://github.com/ezyang/codemcp) ⭐ 1.5k
-58. [**mcp-grafana**](https://github.com/grafana/mcp-grafana) ⭐ 1.5k
-59. [**mcp-installer**](https://github.com/anaisbetts/mcp-installer) ⭐ 1.4k
-60. [**mcphost**](https://github.com/mark3labs/mcphost) ⭐ 1.3k
-61. [**n8n-mcp-server**](https://github.com/leonardsellem/n8n-mcp-server) ⭐ 1.3k
-62. [**brightdata-mcp**](https://github.com/brightdata-com/brightdata-mcp) ⭐ 1.2k
-63. [**mcptools**](https://github.com/f/mcptools) ⭐ 1.2k
-64. [**mcphub**](https://github.com/samanhappy/mcphub) ⭐ 1.2k
-65. [**damn-vulnerable-MCP-server**](https://github.com/harishsg993010/damn-vulnerable-MCP-server) ⭐ 1.2k
-66. [**mcp-golang**](https://github.com/metoro-io/mcp-golang) ⭐ 1.1k
-67. [**postgres-mcp**](https://github.com/crystaldba/postgres-mcp) ⭐ 1.1k
-68. [**mcp-language-server**](https://github.com/isaacphi/mcp-language-server) ⭐ 1.1k
-69. [**mcp-scan**](https://github.com/invariantlabs-ai/mcp-scan) ⭐ 1.1k
-70. [**mcp-server-kubernetes**](https://github.com/Flux159/mcp-server-kubernetes) ⭐ 1k
-71. [**mcp-server-chatsum**](https://github.com/chatmcp/mcp-server-chatsum) ⭐ 1k
-72. [**ios-simulator-mcp**](https://github.com/joshuayoes/ios-simulator-mcp) ⭐ 988
-73. [**deepwiki-mcp**](https://github.com/regenrek/deepwiki-mcp) ⭐ 983
-74. [**fast-mcp**](https://github.com/yjacquin/fast-mcp) ⭐ 979
-75. [**ElevenLabs**](https://github.com/elevenlabs/elevenlabs-mcp) ⭐ 966
-76. [**elevenlabs-mcp**](https://github.com/elevenlabs/elevenlabs-mcp-server) ⭐ 966
-77. [**mcp-unity**](https://github.com/CoderGamester/mcp-unity) ⭐ 948
-78. [**Office-PowerPoint-MCP-Server**](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) ⭐ 944
-79. [**mcp-remote**](https://github.com/geelen/mcp-remote) ⭐ 942
-80. [**MiniMax-MCP**](https://github.com/MiniMax-AI/MiniMax-MCP) ⭐ 932
-81. [**mcp-jetbrains**](https://github.com/JetBrains/mcp-jetbrains) ⭐ 921
-82. [**ollama-mcp-bridge**](https://github.com/patruff/ollama-mcp-bridge) ⭐ 918
-83. [**terraform-mcp-server**](https://github.com/hashicorp/terraform-mcp-server) ⭐ 908
-84. [**mcp-server-qdrant**](https://github.com/qdrant/mcp-server-qdrant) ⭐ 903
-85. [**unreal-mcp**](https://github.com/chongdashu/unreal-mcp) ⭐ 901
-86. [**fetcher-mcp**](https://github.com/jae-jae/fetcher-mcp) ⭐ 849
-87. [**MCP-Bridge**](https://github.com/SecretiveShell/MCP-Bridge) ⭐ 848
-88. [**mcp-framework**](https://github.com/QuantGeekDev/mcp-framework) ⭐ 846
-89. [**godot-mcp**](https://github.com/Coding-Solo/godot-mcp) ⭐ 844
-90. [**mysql_mcp_server**](https://github.com/designcomputer/mysql_mcp_server) ⭐ 835
-91. [**CloudBase**](https://github.com/TencentCloudBase/CloudBase-AI-ToolKit) ⭐ 829
-92. [**awesome-mcp-list**](https://github.com/MobinX/awesome-mcp-list) ⭐ 826
-93. [**mcp-notion-server**](https://github.com/suekou/mcp-notion-server) ⭐ 817
-94. [**mcp-browser-use**](https://github.com/Saik0s/mcp-browser-use) ⭐ 810
-95. [**RedNote-MCP**](https://github.com/iFurySt/RedNote-MCP) ⭐ 805
-96. [**iMCP**](https://github.com/loopwork-ai/iMCP) ⭐ 802
-97. [**openapi-mcp-server**](https://github.com/snaggle-ai/openapi-mcp-server) ⭐ 800
-98. [**supabase-mcp-server**](https://github.com/alexander-zuev/supabase-mcp-server) ⭐ 786
-99. [**hyper-mcp**](https://github.com/tuananh/hyper-mcp) ⭐ 784
-100. [**awesome-devops-mcp-servers**](https://github.com/rohitg00/awesome-devops-mcp-servers) ⭐ 766
+| # | Server | Stars |
+|--:|---|--:|
+| 1 | [**context7**](https://github.com/upstash/context7) | ⭐ 29.1k |
+| 2 | [**github-mcp-server**](https://github.com/github/github-mcp-server) | ⭐ 22.3k |
+| 3 | [**playwright-mcp**](https://github.com/microsoft/playwright-mcp) | ⭐ 19.1k |
+| 4 | [**fastmcp**](https://github.com/jlowin/fastmcp) | ⭐ 17.3k |
+| 5 | [**blender-mcp**](https://github.com/ahujasid/blender-mcp) | ⭐ 13.1k |
+| 6 | [**Figma-Context-MCP**](https://github.com/GLips/Figma-Context-MCP) | ⭐ 10.5k |
+| 7 | [**mcp-for-beginners**](https://github.com/microsoft/mcp-for-beginners) | ⭐ 10.3k |
+| 8 | [**fastapi_mcp**](https://github.com/tadata-org/fastapi_mcp) | ⭐ 10.1k |
+| 9 | [**mcp-use**](https://github.com/mcp-use/mcp-use) | ⭐ 7.3k |
+| 10 | [**mcp-agent**](https://github.com/lastmile-ai/mcp-agent) | ⭐ 7.2k |
+| 11 | [**mcp-go**](https://github.com/mark3labs/mcp-go) | ⭐ 7.1k |
+| 12 | [**browser-tools-mcp**](https://github.com/AgentDeskAI/browser-tools-mcp) | ⭐ 6.4k |
+| 13 | [**mcp**](https://github.com/awslabs/mcp) | ⭐ 6.2k |
+| 14 | [**git-mcp**](https://github.com/idosal/git-mcp) | ⭐ 6k |
+| 15 | [**GhidraMCP**](https://github.com/LaurieWired/GhidraMCP) | ⭐ 5.8k |
+| 16 | [**awesome-mcp-clients**](https://github.com/punkpeye/awesome-mcp-clients) | ⭐ 5.6k |
+| 17 | [**cursor-talk-to-figma-mcp**](https://github.com/sonnylazuardi/cursor-talk-to-figma-mcp) | ⭐ 5.2k |
+| 18 | [**whatsapp-mcp**](https://github.com/lharries/whatsapp-mcp) | ⭐ 4.8k |
+| 19 | [**mcp-playwright**](https://github.com/executeautomation/mcp-playwright) | ⭐ 4.7k |
+| 20 | [**firecrawl-mcp-server**](https://github.com/mendableai/firecrawl-mcp-server) | ⭐ 4.4k |
+| 21 | [**DesktopCommanderMCP**](https://github.com/wonderwhy-er/DesktopCommanderMCP) | ⭐ 4.4k |
+| 22 | [**Awesome-MCP-ZH**](https://github.com/yzfly/Awesome-MCP-ZH) | ⭐ 4.2k |
+| 23 | [**mcp**](https://github.com/browsermcp/mcp) | ⭐ 4.1k |
+| 24 | [**magic-mcp**](https://github.com/21st-dev/magic-mcp) | ⭐ 3.5k |
+| 25 | [**ida-pro-mcp**](https://github.com/mrexodia/ida-pro-mcp) | ⭐ 3.5k |
+| 26 | [**claude-context**](https://github.com/zilliztech/claude-context) | ⭐ 3.4k |
+| 27 | [**mcpo**](https://github.com/open-webui/mcpo) | ⭐ 3.2k |
+| 28 | [**notion-mcp-server**](https://github.com/makenotion/notion-mcp-server) | ⭐ 3.1k |
+| 29 | [**unity-mcp**](https://github.com/justinpbarnett/unity-mcp) | ⭐ 3.1k |
+| 30 | [**mcp-atlassian**](https://github.com/sooperset/mcp-atlassian) | ⭐ 3k |
+| 31 | [**mcp-server-cloudflare**](https://github.com/cloudflare/mcp-server-cloudflare) | ⭐ 2.9k |
+| 32 | [**MCP-Chinese-Getting-Started-Guide**](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | ⭐ 2.8k |
+| 33 | [**langchain-mcp-adapters**](https://github.com/langchain-ai/langchain-mcp-adapters) | ⭐ 2.7k |
+| 34 | [**n8n-nodes-mcp**](https://github.com/nerding-io/n8n-nodes-mcp) | ⭐ 2.7k |
+| 35 | [**mcp-server-chart**](https://github.com/antvis/mcp-server-chart) | ⭐ 2.7k |
+| 36 | [**Windows-MCP**](https://github.com/CursorTouch/Windows-MCP) | ⭐ 2.6k |
+| 37 | [**mcp-server-browserbase**](https://github.com/browserbase/mcp-server-browserbase) | ⭐ 2.5k |
+| 38 | [**XcodeBuildMCP**](https://github.com/cameroncooke/XcodeBuildMCP) | ⭐ 2.5k |
+| 39 | [**fastmcp**](https://github.com/punkpeye/fastmcp) | ⭐ 2.5k |
+| 40 | [**apple-mcp**](https://github.com/Dhravya/apple-mcp) | ⭐ 2.4k |
+| 41 | [**mcp-context-forge**](https://github.com/IBM/mcp-context-forge) | ⭐ 2.4k |
+| 42 | [**excel-mcp-server**](https://github.com/haris-musa/excel-mcp-server) | ⭐ 2.2k |
+| 43 | [**exa-mcp-server**](https://github.com/exa-labs/exa-mcp-server) | ⭐ 2.2k |
+| 44 | [**markdownify-mcp**](https://github.com/zcaceres/mcp-markdownify-server) | ⭐ 2.1k |
+| 45 | [**supabase-mcp**](https://github.com/supabase-community/mcp-supabase) | ⭐ 2k |
+| 46 | [**chatmcp**](https://github.com/daodao97/chatmcp) | ⭐ 2k |
+| 47 | [**mobile-mcp**](https://github.com/mobile-next/mobile-mcp) | ⭐ 2k |
+| 48 | [**mcp-obsidian**](https://github.com/MarkusPfundstein/mcp-obsidian) | ⭐ 1.9k |
+| 49 | [**MCP-SuperAssistant**](https://github.com/srbhptl39/MCP-SuperAssistant) | ⭐ 1.8k |
+| 50 | [**mcp-cli**](https://github.com/chrishayuk/mcp-cli) | ⭐ 1.7k |
+| 51 | [**arxiv-mcp-server**](https://github.com/blazickjp/arxiv-mcp-server) | ⭐ 1.6k |
+| 52 | [**mcp**](https://github.com/microsoft/mcp) | ⭐ 1.6k |
+| 53 | [**mcp-proxy**](https://github.com/sparfenyuk/mcp-proxy) | ⭐ 1.6k |
+| 54 | [**open-mcp-client**](https://github.com/CopilotKit/open-mcp-client) | ⭐ 1.6k |
+| 55 | [**interactive-feedback-mcp**](https://github.com/noopstudios/interactive-feedback-mcp) | ⭐ 1.6k |
+| 56 | [**modelcontextprotocol**](https://github.com/ppl-ai/modelcontextprotocol) | ⭐ 1.6k |
+| 57 | [**codemcp**](https://github.com/ezyang/codemcp) | ⭐ 1.5k |
+| 58 | [**mcp-grafana**](https://github.com/grafana/mcp-grafana) | ⭐ 1.5k |
+| 59 | [**mcp-installer**](https://github.com/anaisbetts/mcp-installer) | ⭐ 1.4k |
+| 60 | [**mcphost**](https://github.com/mark3labs/mcphost) | ⭐ 1.3k |
+| 61 | [**n8n-mcp-server**](https://github.com/leonardsellem/n8n-mcp-server) | ⭐ 1.3k |
+| 62 | [**brightdata-mcp**](https://github.com/brightdata-com/brightdata-mcp) | ⭐ 1.2k |
+| 63 | [**mcptools**](https://github.com/f/mcptools) | ⭐ 1.2k |
+| 64 | [**mcphub**](https://github.com/samanhappy/mcphub) | ⭐ 1.2k |
+| 65 | [**damn-vulnerable-MCP-server**](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | ⭐ 1.2k |
+| 66 | [**mcp-golang**](https://github.com/metoro-io/mcp-golang) | ⭐ 1.1k |
+| 67 | [**postgres-mcp**](https://github.com/crystaldba/postgres-mcp) | ⭐ 1.1k |
+| 68 | [**mcp-language-server**](https://github.com/isaacphi/mcp-language-server) | ⭐ 1.1k |
+| 69 | [**mcp-scan**](https://github.com/invariantlabs-ai/mcp-scan) | ⭐ 1.1k |
+| 70 | [**mcp-server-kubernetes**](https://github.com/Flux159/mcp-server-kubernetes) | ⭐ 1k |
+| 71 | [**mcp-server-chatsum**](https://github.com/chatmcp/mcp-server-chatsum) | ⭐ 1k |
+| 72 | [**ios-simulator-mcp**](https://github.com/joshuayoes/ios-simulator-mcp) | ⭐ 988 |
+| 73 | [**deepwiki-mcp**](https://github.com/regenrek/deepwiki-mcp) | ⭐ 983 |
+| 74 | [**fast-mcp**](https://github.com/yjacquin/fast-mcp) | ⭐ 979 |
+| 75 | [**ElevenLabs**](https://github.com/elevenlabs/elevenlabs-mcp) | ⭐ 966 |
+| 76 | [**elevenlabs-mcp**](https://github.com/elevenlabs/elevenlabs-mcp-server) | ⭐ 966 |
+| 77 | [**mcp-unity**](https://github.com/CoderGamester/mcp-unity) | ⭐ 948 |
+| 78 | [**Office-PowerPoint-MCP-Server**](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) | ⭐ 944 |
+| 79 | [**mcp-remote**](https://github.com/geelen/mcp-remote) | ⭐ 942 |
+| 80 | [**MiniMax-MCP**](https://github.com/MiniMax-AI/MiniMax-MCP) | ⭐ 932 |
+| 81 | [**mcp-jetbrains**](https://github.com/JetBrains/mcp-jetbrains) | ⭐ 921 |
+| 82 | [**ollama-mcp-bridge**](https://github.com/patruff/ollama-mcp-bridge) | ⭐ 918 |
+| 83 | [**terraform-mcp-server**](https://github.com/hashicorp/terraform-mcp-server) | ⭐ 908 |
+| 84 | [**mcp-server-qdrant**](https://github.com/qdrant/mcp-server-qdrant) | ⭐ 903 |
+| 85 | [**unreal-mcp**](https://github.com/chongdashu/unreal-mcp) | ⭐ 901 |
+| 86 | [**fetcher-mcp**](https://github.com/jae-jae/fetcher-mcp) | ⭐ 849 |
+| 87 | [**MCP-Bridge**](https://github.com/SecretiveShell/MCP-Bridge) | ⭐ 848 |
+| 88 | [**mcp-framework**](https://github.com/QuantGeekDev/mcp-framework) | ⭐ 846 |
+| 89 | [**godot-mcp**](https://github.com/Coding-Solo/godot-mcp) | ⭐ 844 |
+| 90 | [**mysql_mcp_server**](https://github.com/designcomputer/mysql_mcp_server) | ⭐ 835 |
+| 91 | [**CloudBase**](https://github.com/TencentCloudBase/CloudBase-AI-ToolKit) | ⭐ 829 |
+| 92 | [**awesome-mcp-list**](https://github.com/MobinX/awesome-mcp-list) | ⭐ 826 |
+| 93 | [**mcp-notion-server**](https://github.com/suekou/mcp-notion-server) | ⭐ 817 |
+| 94 | [**mcp-browser-use**](https://github.com/Saik0s/mcp-browser-use) | ⭐ 810 |
+| 95 | [**RedNote-MCP**](https://github.com/iFurySt/RedNote-MCP) | ⭐ 805 |
+| 96 | [**iMCP**](https://github.com/loopwork-ai/iMCP) | ⭐ 802 |
+| 97 | [**openapi-mcp-server**](https://github.com/snaggle-ai/openapi-mcp-server) | ⭐ 800 |
+| 98 | [**supabase-mcp-server**](https://github.com/alexander-zuev/supabase-mcp-server) | ⭐ 786 |
+| 99 | [**hyper-mcp**](https://github.com/tuananh/hyper-mcp) | ⭐ 784 |
+| 100 | [**awesome-devops-mcp-servers**](https://github.com/rohitg00/awesome-devops-mcp-servers) | ⭐ 766 |
 
 ## 🤝 Contributing
 
@@ -1995,4 +1997,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-*This awesome list was automatically generated and last updated on 2026-12-11T20:07:27.972Z.*
+*This awesome list was automatically generated and last updated on 2026-12-11T20:08:38.971Z.*
