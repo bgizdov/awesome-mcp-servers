@@ -1,0 +1,37 @@
+{
+  "name": "Ultra",
+  "description": "Remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards, all within that person's workspace permissions.",
+  "url": "https://github.com/ultramcp/ultra-plugins",
+  "category": "Other",
+  "tags": [
+    "knowledge-base",
+    "team-knowledge",
+    "skills",
+    "remote",
+    "http",
+    "oauth"
+  ],
+  "installation": [
+    {
+      "command": "https://www.ultramcp.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Ultra",
+    "github": "ultramcp"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/ultramcp/ultra-plugins#readme",
+  "requirements": {
+    "other": "Free Ultra account; per-user OAuth sign-in"
+  },
+  "features": [
+    "Search and update the team's knowledge base",
+    "Find and run shared skills",
+    "Create or find work cards",
+    "Access follows each person's workspace permissions"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-10"
+}
