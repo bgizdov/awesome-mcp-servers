@@ -1,0 +1,23 @@
+{
+  "name": "YPipe",
+  "description": "Local-first AI platform by iunera that runs small local models and chains MCP tools, with bundled runtimes for one-click MCP couplings, RAG over private documents and SQL, and workflows that can be published as MCP tools. Runs as a desktop app, web UI or headless server.",
+  "url": "https://github.com/iunera/ypipe",
+  "category": "AI/ML",
+  "tags": ["rag", "knowledge-graph", "local-llm", "pii-redaction", "self-hosted"],
+  "installation": [
+    {
+      "command": "jbang --fresh ypipe@iunera/ypipe",
+      "type": "source"
+    }
+  ],
+  "author": {
+    "name": "iunera",
+    "github": "iunera"
+  },
+  "documentation": "https://ypipe.com/",
+  "requirements": {
+    "other": "JBang, or a desktop installer from GitHub Releases"
+  },
+  "status": "stable",
+  "last_updated": "2026-12-11"
+}
