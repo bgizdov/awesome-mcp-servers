@@ -1,6 +1,6 @@
 # 🤖 AI/ML MCP Servers
 
-2049 servers, sorted by stars · page 2 of 2 (1369–2049)
+2050 servers, sorted by stars · page 2 of 2 (1369–2050)
 
 [← Previous](ai-ml.md)
 
@@ -405,6 +405,7 @@
 - [**xiaok/etherscan-mcp**](https://github.com/xiaok/etherscan-mcp) 🏠 📇 - Facilitates seamless interaction with Etherscan's API through a dynamic MCP server. `api` `http` `ml` `git` `github`
 - [**yfinance-mcp**](https://github.com/flipthedog/yfinance-mcp) 🏠 - A Python MCP Server for yfinance `mcp` `server` `python` `git clone https://github.com/flipthedog/yfinance-mcp`
 - [**youtube-mcp-server**](https://github.com/adamanz/youtube-mcp-server) 🐍 🏠 - An MCP server that enables uploading videos to YouTube through Claude Desktop or any MCP-compatible client `python` `mcp` `server` `pip install git+https://github.com/adamanz/youtube-mcp-server`
+- [**YPipe**](https://github.com/iunera/ypipe) 🏠 - Local-first AI platform by iunera that runs small local models and chains MCP tools, with bundled runtimes for one-click MCP couplings, RAG over private documents and SQL, and workflows that can be published as MCP tools. Runs as a desktop app, web UI or headless server. `rag` `knowledge-graph` `local-llm` `pii-redaction` `self-hosted` `jbang --fresh ypipe@iunera/ypipe`
 - [**zerobounce-mcp-server**](https://github.com/avivshafir/zerobounce-mcp-server) 🐍 🏠 - zerobounce-mcp-server `python` `mcp` `server` `pip install git+https://github.com/avivshafir/zerobounce-mcp-server`
 - [**wordhippo-mcp-server**](https://github.com/clareliguori/wordhippo-mcp-server) 🐍 🏠 - Thesaurus MCP server that scrapes WordHippo `python` `mcp` `server` `pip install git+https://github.com/clareliguori/wordhippo-mcp-server`
 - [**zerubroberts_safetyculture-mcp-server**](https://github.com/MCP-Mirror/zerubroberts_safetyculture-mcp-server) 🐍 🏠 - Mirror of https://github.com/zerubroberts/safetyculture-mcp-server `python` `mcp` `server` `http` `pip install git+https://github.com/MCP-Mirror/zerubroberts_safetyculture-mcp-server`

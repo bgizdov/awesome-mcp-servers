@@ -1,6 +1,6 @@
 # 🤖 AI/ML MCP Servers
 
-2049 servers, sorted by stars · page 1 of 2 (1–1368)
+2050 servers, sorted by stars · page 1 of 2 (1–1368)
 
 [Next →](ai-ml-2.md)
 
