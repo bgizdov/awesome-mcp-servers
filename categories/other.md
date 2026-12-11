@@ -1,6 +1,6 @@
 # 📦 Other MCP Servers
 
-5479 servers, sorted by stars · page 1 of 4 (1–1538)
+5480 servers, sorted by stars · page 1 of 4 (1–1538)
 
 [Next →](other-2.md)
 
