@@ -1,11 +1,12 @@
 # 📁 File Management MCP Servers
 
-92 servers, sorted by stars
+94 servers, sorted by stars
 
 - [**mcp-filesystem-server**](https://github.com/mark3labs/mcp-filesystem-server) 🐹 🏠 (⭐ 504, 🍴 72, 🐛 16) - Go server implementing Model Context Protocol (MCP) for filesystem operations. `file` `local` `http` `git` `github` `go install mark3labs/mcp-filesystem-server@latest`
 - [**mcp-everything-search**](https://github.com/mamertofabian/mcp-everything-search) 🐍 🏠 (⭐ 236, 🍴 27, 🐛 12) - Python-based `file` `http` `git` `github` `python` `pip install git+https://github.com/mamertofabian/mcp-everything-search`
 - [**Windows-MCP-Server-Installation-Verification-Guide**](https://github.com/trevorwilkerson/Windows-MCP-Server-Installation-Verification-Guide) 🏠 (⭐ 20, 🍴 5, 🐛 1) - Windows MCP server setup differs from Mac by requiring absolute file paths and explicit node.exe references instead of npx commands. The installation requires verifying npm and installing packages globally to the AppData\Roaming\npm\node_modules directory. Running servers needs complete paths for both node.exe and the server's index.js file. `mcp` `server` `node` `git clone https://github.com/trevorwilkerson/Windows-MCP-Server-Installation-Verification-Guide`
 - [**MCPJavaFileSystem**](https://github.com/stephanj/MCPJavaFileSystem) ☕ 🏠 (⭐ 20, 🍴 8, 🐛 1) - Java-based `web` `file` `local` `http` `llm` `git clone https://github.com/stephanj/MCPJavaFileSystem`
+- [**filesystem-mcp-server**](https://github.com/cyanheads/filesystem-mcp-server) 📘 🏠 (⭐ 18, 🍴 15, 🐛 3) - A Model Context Protocol (MCP) server for platform-agnostic file capabilities, including advanced search/replace and directory tree traversal `file` `http` `ai` `git` `github` `npm install cyanheads/filesystem-mcp-server`
 - [**mcp-storage-server**](https://github.com/storacha/mcp-storage-server) 📘 🏠 (⭐ 12, 🍴 6, 🐛 12) - Storacha MCP storage server - self-sovereign data for your AI applications. `typescript` `decentralized-storage` `filecoin` `ipfs` `mcp-server` `npm install storacha/mcp-storage-server`
 - [**mcp-ipfs**](https://github.com/alexbakers/mcp-ipfs) 📘 🏠 (⭐ 11, 🍴 11, 🐛 3) - 🪐 MCP IPFS Server  (TypeScript-based) `http` `ml` `git` `github` `typescript` `npm install alexbakers/mcp-ipfs`
 - [**MCP-SynoLink**](https://github.com/Do-Boo/MCP-SynoLink) 📜 🏠 (⭐ 11, 🍴 7, 🐛 2) - MCP server for Synology NAS file operations `file` `http` `ai` `git` `github` `npm install Do-Boo/MCP-SynoLink`
@@ -20,6 +21,7 @@
 - [**mcp-clojure-server-deps-new**](https://github.com/unravel-team/mcp-clojure-server-deps-new) 🏠 (⭐ 1) - A deps-new based template for quickly creating MCP Servers in Clojure `makefile` `mcp` `server` `git clone https://github.com/unravel-team/mcp-clojure-server-deps-new`
 - [**readonly-filesystem-mcp**](https://github.com/danielsuguimoto/readonly-filesystem-mcp) 📜 🏠 (⭐ 1, 🐛 1) - Node.js-based `file` `http` `git` `github` `javascript` `npm install danielsuguimoto/readonly-filesystem-mcp`
 - [**mcp-ipfs-server**](https://github.com/AleksanStark/mcp-ipfs-server) 📘 🏠 (⭐ 1, 🍴 1) - TypeScript-based `http` `ai` `git` `github` `typescript` `npm install AleksanStark/mcp-ipfs-server`
+- [**Adeu**](https://github.com/dealfluence/adeu) 🏠 - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop. `local` `http` `git` `github`
 - [**FileSystem<sup><sup>1</sup></sup>**](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) 🏠 - Direct local file system access `file` `local` `http` `ai` `git`
 - [**llm-context**](https://github.com/cyberchitta/llm-context.py) 🏠 - Share code context with LLMs via Model Context Protocol or clipboard `file` `http` `llm` `git` `github`
 - [**FileStash**](https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp) 🏠 ☁️ - Remote Storage Access: SFTP, S3, FTP, SMB, NFS, WebDAV, GIT, FTPS, gcloud, azure blob, sharepoint, etc... `web` `file` `remote` `http` `azure`

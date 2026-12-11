@@ -36,15 +36,41 @@ Create an issue with the "New MCP Server" template and provide the required info
 
 ## 📂 Available Categories
 
-- **AI/ML** - AI and Machine Learning servers
-- **API** - API integration servers  
-- **Communication** - Chat, email, messaging servers
-- **Database** - Database connection servers
-- **DevOps** - Development and operations tools
-- **File Management** - File system operations
-- **Monitoring** - Logging, metrics, monitoring
-- **Utilities** - General utility servers
-- **Web Development** - Web-related tools
+- **AI/ML** - Artificial Intelligence and Machine Learning servers
+- **Developer Tools** - Coding agents, code execution, version control and command line tools
+- **Web Development** - Web development, frontend and content management
+- **Browser Automation** - Browser control and web scraping
+- **Search** - Web search and data extraction
+- **Database** - Database access and management
+- **Data & Analytics** - Data platforms, analytics and visualization
+- **API** - API integration and management
+- **Cloud Platforms** - Cloud providers and hosting platforms
+- **DevOps** - DevOps, deployment, containers and infrastructure tools
+- **Monitoring** - Monitoring, logging, and observability
+- **Security** - Security, authentication, penetration testing and vulnerability scanning
+- **Communication** - Communication and messaging platforms
+- **Productivity** - Workplace, note-taking, task management and calendar tools
+- **Knowledge & Memory** - Knowledge bases, documentation and memory systems
+- **File Management** - File system and document management
+- **Finance** - Finance, payments, trading and crypto
+- **Marketing** - Marketing, sales and CRM
+- **Social Media** - Social networks and content platforms
+- **Media** - Audio, video, image generation and editing
+- **Art & Culture** - Art, culture and creative tools
+- **Gaming** - Games and game engines
+- **Science & Research** - Science, research and bioinformatics
+- **Health** - Healthcare, medicine and wellness
+- **Location & Maps** - Maps, geocoding and location services
+- **Travel & Logistics** - Travel, transportation, and logistics
+- **E-Commerce** - E-commerce and shopping platforms
+- **Sports** - Sports data and results
+- **Legal** - Legal research and compliance
+- **Education** - Learning and education
+- **Hardware & IoT** - Embedded systems, hardware, IoT and home automation
+- **Aggregators** - Servers that bundle or proxy many other servers
+- **SDKs & Frameworks** - SDKs and frameworks for building MCP servers
+- **Testing** - Testing and quality assurance
+- **Utilities** - General utilities and tools
 - **Other** - Servers that don't fit other categories
 
 ## ✅ Submission Guidelines
