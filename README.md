@@ -11,7 +11,22 @@
 
 **10736** servers from **10630** GitHub repositories, sorted by stars and updated automatically.
 
-[Categories](#-categories) · [Quick Start](#-quick-start) · [Recently Added](#-recently-added) · [Top by Category](#%EF%B8%8F-top-by-category) · [Contributing](#-contributing)
+[Most Popular](#-most-popular) · [Categories](#-categories) · [Quick Start](#-quick-start) · [Recently Added](#-recently-added) · [Top by Category](#%EF%B8%8F-top-by-category) · [Contributing](#-contributing)
+
+## 🔥 Most Popular
+
+| # | Server | Stars |
+|--:|---|--:|
+| 1 | [**context7**](https://github.com/upstash/context7) | ⭐ 29.1k |
+| 2 | [**github-mcp-server**](https://github.com/github/github-mcp-server) | ⭐ 22.3k |
+| 3 | [**playwright-mcp**](https://github.com/microsoft/playwright-mcp) | ⭐ 19.1k |
+| 4 | [**fastmcp**](https://github.com/jlowin/fastmcp) | ⭐ 17.3k |
+| 5 | [**blender-mcp**](https://github.com/ahujasid/blender-mcp) | ⭐ 13.1k |
+| 6 | [**Figma-Context-MCP**](https://github.com/GLips/Figma-Context-MCP) | ⭐ 10.5k |
+| 7 | [**mcp-for-beginners**](https://github.com/microsoft/mcp-for-beginners) | ⭐ 10.3k |
+| 8 | [**fastapi_mcp**](https://github.com/tadata-org/fastapi_mcp) | ⭐ 10.1k |
+| 9 | [**mcp-use**](https://github.com/mcp-use/mcp-use) | ⭐ 7.3k |
+| 10 | [**mcp-agent**](https://github.com/lastmile-ai/mcp-agent) | ⭐ 7.2k |
 
 ## 📋 Categories
 
@@ -1926,4 +1941,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-*This awesome list was automatically generated and last updated on 2026-12-11T20:11:46.140Z.*
+*This awesome list was automatically generated and last updated on 2026-12-11T20:12:36.208Z.*
