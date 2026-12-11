@@ -1,0 +1,39 @@
+{
+  "name": "BeReach",
+  "description": "Hosted remote MCP server for B2B prospecting: describe your ideal customer in one sentence, or paste a LinkedIn post, to find the people and companies that match, buying signals and work emails, and prepare first messages. Add one URL and sign in with OAuth, no API key to paste. 14-day free trial.",
+  "url": "https://github.com/bereach-ai/bereach-claude-plugin",
+  "category": "API",
+  "tags": ["sales", "lead-generation", "prospecting", "remote", "oauth"],
+  "installation": [
+    {
+      "command": "https://mcp.bereach.ai/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http bereach https://mcp.bereach.ai/mcp",
+      "type": "claude-code"
+    }
+  ],
+  "author": {
+    "name": "BeReach",
+    "github": "bereach-ai"
+  },
+  "license": "MIT",
+  "documentation": "https://bereach.ai/linkedin-claude",
+  "examples": [
+    "Setup guide: https://bereach.ai/linkedin-claude",
+    "Claude Code plugin: /plugin marketplace add bereach-ai/bereach-claude-plugin"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP and OAuth support; BeReach account (14-day free trial, then pay as you go from 20 EUR or Pro at 99 EUR a month)"
+  },
+  "features": [
+    "Find people and companies that match an ideal customer description",
+    "Read a profile, or the people who reacted to and commented on a post",
+    "Buying signals, such as a company hiring for a role",
+    "Work emails",
+    "Prepare first messages"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-10"
+}
