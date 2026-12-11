@@ -169,7 +169,7 @@
 - [**manchittlab/TheCrawler**](https://github.com/manchittlab/TheCrawler) 🏠 - Web crawler and extractor MCP server with markdown output, PDF/DOCX parsing, structured errors, and validated extraction contract diagnostics for agents. `web` `http` `git` `github`
 - [**markmircea/Selenix-MCP-Server 🍎 🪟 🐧**](https://github.com/markmircea/Selenix-MCP-Server) 🏠 - Create, run, debug and manage Selenix browser automation tests through natural language. `http` `ai` `git` `github`
 - [**MathiasPaulenko/wavexis-mcp 🍎 🪟 🐧**](https://github.com/MathiasPaulenko/wavexis-mcp) 🏠 - Browser automation for your existing Chrome or Firefox via CDP and BiDi, with stealth mode, Lighthouse audits, YAML action batching and raw protocol access. `http` `ai` `ml` `git` `github`
-- [**mcp-go-colly**](https://github.com/bneil/mcp-go-colly) 🐹 🏠 - When crawling you deserve the best.  `web` `http` `llm` `git` `github` `go install bneil/mcp-go-colly@latest`
+- [**mcp-go-colly**](https://github.com/bneil/mcp-go-colly) 🐹 🏠 - When crawling you deserve the best. `web` `http` `llm` `git` `github` `go install bneil/mcp-go-colly@latest`
 - [**mcp-server-cloudbrowser**](https://github.com/clpublic/mcp-server-cloudbrowser) 📜 🏠 - Node.js-based `javascript` `npm install clpublic/mcp-server-cloudbrowser`
 - [**playwright-mcp-project**](https://github.com/vikaskumarprofessional92/playwright-mcp-project) 🏠 - A project to demonstrate Playwright MCP server usage with Jenkins pipeline `html` `mcp` `server` `git clone https://github.com/vikaskumarprofessional92/playwright-mcp-project`
 - [**MCP-pptr**](https://github.com/RingoTC/MCP-pptr) 📜 🏠 - A pptr mcp server for better cursor `javascript` `mcp` `server` `npm install RingoTC/MCP-pptr`
