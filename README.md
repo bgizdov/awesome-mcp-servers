@@ -11,7 +11,7 @@
 
 **10736** servers from **10630** GitHub repositories, sorted by stars and updated automatically.
 
-[Categories](#-categories) · [Quick Start](#-quick-start) · [Recently Added](#-recently-added) · [Top by Category](#%EF%B8%8F-top-by-category) · [Most Popular](#-most-popular) · [Contributing](#-contributing)
+[Categories](#-categories) · [Quick Start](#-quick-start) · [Recently Added](#-recently-added) · [Top by Category](#%EF%B8%8F-top-by-category) · [Contributing](#-contributing)
 
 ## 📋 Categories
 
@@ -71,7 +71,7 @@ Check each server's README for its exact command and settings. Review the code b
 
 ## 🗂️ Top by Category
 
-Up to 45 servers of each category, sorted by stars.
+Up to 46 servers of each category, sorted by stars.
 
 ### 🤖 AI/ML
 
@@ -120,6 +120,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**manus-mcp**](https://github.com/huyouare/manus-mcp) 🐍 🏠 (⭐ 34, 🍴 11, 🐛 1) - MCP server that provides Manus-like capabilities `python` `mcp` `server` `pip install git+https://github.com/huyouare/manus-mcp`
 - [**openai-mcp**](https://github.com/arthurcolle/openai-mcp) 🐍 🏠 📇 (⭐ 34, 🍴 12, 🐛 5) - OpenAI Code Assistant Model Context Protocol (MCP) Server `python` `mcp` `server` `ai` `javascript` `pip install git+https://github.com/arthurcolle/openai-mcp`
 - [**mcp-crew-ai**](https://github.com/adam-paterson/mcp-crew-ai) 🐍 🏠 (⭐ 32, 🍴 8, 🐛 1) - MCP Crew AI Server is a lightweight Python-based server designed to run, manage and create CrewAI workflows. `python` `agents` `ai` `mcp` `mcp-server` `pip install git+https://github.com/adam-paterson/mcp-crew-ai`
+- [**llm-server**](https://github.com/promptengineers-ai/llm-server) 📘 🏠 (⭐ 32, 🍴 11, 🐛 23) - 🤖 Open-source LLM server (OpenAI, Ollama, Groq, Anthropic) with support for HTTP, Streaming, Agents, RAG (Deprecated check out Orchestra) -> `typescript` `ai` `anthropic` `bedrock` `fastapi` `npm install promptengineers-ai/llm-server`
 
 [See all 263 →](categories/ai-ml.md)
 
@@ -170,6 +171,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**waldzell-mcp**](https://github.com/waldzellai/waldzell-mcp) 📜 🏠 (⭐ 169, 🍴 27, 🐛 11) - Waldzell AI's monorepo of MCP servers. Use in Claude Desktop, Cline, Roo Code, and more! `javascript` `mcp` `server` `ai` `npm install waldzellai/waldzell-mcp`
 - [**mcp-server**](https://github.com/strands-agents/mcp-server) 🐍 🏠 (⭐ 160, 🍴 43, 🐛 5) - This MCP server provides documentation about Strands Agents to your GenAI tools, so you can use your favorite AI coding assistant to vibe-code Strands Agents. `python` `agentic` `agentic-ai` `agents` `ai` `pip install git+https://github.com/strands-agents/mcp-server`
 - [**mcp-server-tree-sitter**](https://github.com/wrale/mcp-server-tree-sitter) 🐍 🏠 (⭐ 160, 🍴 21, 🐛 11) - MCP Server for Tree-sitter `python` `ai-assistant` `ast` `claude` `claude-ai` `pip install git+https://github.com/wrale/mcp-server-tree-sitter`
+- [**mcp-n8n-workflow-builder**](https://github.com/salacoste/mcp-n8n-workflow-builder) 📘 🏠 (⭐ 157, 🍴 45, 🐛 1) - MCP server for Claude / Cursor building n8n workflow `typescript` `mcp` `server` `npm install salacoste/mcp-n8n-workflow-builder`
 
 [See all 1310 →](categories/developer-tools.md)
 
@@ -220,6 +222,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**figma-to-vue-mcp**](https://github.com/Tomas-Jankauskas/figma-to-vue-mcp) 📘 🏠 (⭐ 8) - MCP server that generates Vue components from Figma designs following Hostinger's design system `typescript` `mcp` `server` `vue` `npm install Tomas-Jankauskas/figma-to-vue-mcp`
 - [**contentful-delivery-mcp**](https://github.com/mshaaban0/contentful-delivery-mcp) 📘 🏠 📇 (⭐ 8, 🍴 3, 🐛 1) - Contentful MCP Server for Delivery API `typescript` `mcp` `server` `api` `npm install mshaaban0/contentful-delivery-mcp`
 - [**lucide-icons-mcp**](https://github.com/SeeYangZhi/lucide-icons-mcp) 📘 🏠 (⭐ 7, 🍴 2, 🐛 1) - A Model Context Protocol (MCP) server exposing Lucide icons as resources and tools for LLMs and agentic applications. Built with Bun and the MCP TypeScript SDK. `typescript` `mcp` `server` `llm` `npm install SeeYangZhi/lucide-icons-mcp`
+- [**hugo-mcp**](https://github.com/SunnyCloudYang/hugo-mcp) 🐍 🏠 (⭐ 7, 🍴 1, 🐛 1) - A powerful MCP (Model Control Protocol) server for managing Hugo static site generator. `http` `git` `github` `python` `hugo` `pip install git+https://github.com/SunnyCloudYang/hugo-mcp`
 
 [See all 130 →](categories/web-development.md)
 
@@ -270,6 +273,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcp-appstore**](https://github.com/appreply-co/mcp-appstore) 📘 🏠 (⭐ 12, 🍴 5, 🐛 2) - This is an MCP server that provides tools to LLMs for searching and analyzing apps from both Google Play Store and Apple App Store – perfect for ASO. `typescript` `app-store-scraper` `appstore` `aso` `google-play` `npm install appreply-co/mcp-appstore`
 - [**mult-fetch-mcp-server**](https://github.com/lmcc-dev/mult-fetch-mcp-server) 📘 🏠 (⭐ 12, 🍴 5) - A versatile MCP-compliant web content fetching tool that supports multiple modes (browser/node), formats (HTML/JSON/Markdown/Text), and intelligent proxy detection, with bilingual interface (English/Chinese). `typescript` `ai` `browser` `claude` `cursor` `npm install lmcc-dev/mult-fetch-mcp-server`
 - [**ScreenshotMCP**](https://github.com/upnorthmedia/ScreenshotMCP) 📜 🏠 (⭐ 12, 🍴 1, 🐛 1) - A Model Context Protocol MCP server for capturing website screenshots with full page, element, and device size features. `javascript` `mcp` `server` `web` `npm install upnorthmedia/ScreenshotMCP`
+- [**skrape-mcp**](https://github.com/skrapeai/skrape-mcp) 📜 🏠 (⭐ 12, 🍴 9) - MCP Server for skrape.ai, lets you input any URL and it returns clean markdown for the LLM `javascript` `html-to-markdown` `mcp` `mcp-server` `scrape` `npm install skrapeai/skrape-mcp`
 
 [See all 251 →](categories/browser-automation.md)
 
@@ -320,6 +324,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcp-servers-kagi**](https://github.com/ac3xx/mcp-servers-kagi) 📘 🏠 📇 (⭐ 37, 🍴 9, 🐛 6) - A Model Context Protocol server implementation for Kagi's API `api` `http` `git` `github` `typescript` `npm install ac3xx/mcp-servers-kagi`
 - [**puremd-mcp**](https://github.com/puremd/puremd-mcp) 📜 🏠 (⭐ 35, 🍴 3) - Unblock, scrape, and search tools for MCP clients `javascript` `cdn` `markdown` `markdown-converter` `mcp` `npm install puremd/puremd-mcp`
 - [**mcp-google-custom-search-server**](https://github.com/alexatnordnet/mcp-google-custom-search-server) 📘 🏠 📇 (⭐ 32, 🍴 16, 🐛 3) - An mcp server for searching against google custom search api `typescript` `mcp` `server` `api` `ai` `npm install alexatnordnet/mcp-google-custom-search-server`
+- [**mcp-jinaai-reader**](https://github.com/ASRagab/mcp-jinaai-reader) 📜 🏠 📇 (⭐ 31, 🍴 4, 🐛 1) - 🔍 Model Context Protocol (MCP) tool for parsing websites using the Jina.ai Reader `python` `mcp` `server` `api` `ai` `pip install git+https://github.com/ASRagab/mcp-jinaai-reader`
 
 [See all 417 →](categories/search.md)
 
@@ -370,6 +375,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**legion-mcp**](https://github.com/TheRaLabs/legion-mcp) 🐍 🏠 (⭐ 65, 🍴 15, 🐛 7) - A server that helps people access and query data in databases using the Legion Query Runner with Model Context Protocol (MCP) in Python. `python` `database` `legion-ai` `mcp` `mcp-server` `pip install git+https://github.com/TheRaLabs/legion-mcp`
 - [**airtable-mcp**](https://github.com/felores/airtable-mcp) 📜 🏠 📇 (⭐ 64, 🍴 33, 🐛 5) - Search, create and update Airtable bases, tables, fields, and records using Claude Desktop and MCP (Model Context Protocol) clients `javascript` `mcp` `ai` `airtable` `airtable-api` `npm install felores/airtable-mcp`
 - [**azure-cosmos-mcp-server-samples**](https://github.com/AzureCosmosDB/azure-cosmos-mcp-server) 🐹 🏠 (⭐ 60, 🍴 24, 🐛 3) - This repository contains a collection of sample implementations of the MCP across multiple programming languages, all backed by Azure Cosmos DB. These examples demonstrate how to create, query, update, and delete documents using the Azure Cosmos DB SDKs `go` `mcp` `ai` `azure` `go install AzureCosmosDB/azure-cosmos-mcp-server@latest`
+- [**mcp-trino**](https://github.com/tuannvm/mcp-trino) 🐹 🏠 (⭐ 59, 🍴 22, 🐛 5) - A high-performance Model Context Protocol (MCP) server for Trino implemented in Go. `go` `mcp` `mcp-server` `trino` `server` `go install tuannvm/mcp-trino@latest`
 
 [See all 417 →](categories/database.md)
 
@@ -420,6 +426,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**metabase-mcp**](https://github.com/cheukyin175/metabase-mcp) 🐍 🏠 📇 (⭐ 15, 🍴 12, 🐛 2) - Metabase MCP server provides integration with the Metabase API, enabling LLM with MCP capabilites to directly interact with your analytics data, this server acts as a bridge between your analytics platform and conversational AI. `http` `ai` `ml` `git` `github` `pip install git+https://github.com/cheukyin175/metabase-mcp`
 - [**mcp-analyst**](https://github.com/unravel-team/mcp-analyst) 🐍 🏠 (⭐ 14, 🍴 6, 🐛 1) - MCP Analyst is an MCP server that empowers claude to analyze local CSV or Parquet files. `python` `mcp` `server` `pip install git+https://github.com/unravel-team/mcp-analyst`
 - [**BI-Chart-MCP-Server**](https://github.com/c-cf/BI-Chart-MCP-Server) 🐍 🏠 (⭐ 13, 🍴 4) - An MCP (Model Context Protocol) server for data transformation and BI charts will allow AI assistants to connect to your data sources, transform data, and generate high-quality visualizations through natural language requests. `python` `mcp` `server` `ai` `pip install git+https://github.com/c-cf/BI-Chart-MCP-Server`
+- [**kolada-mcp**](https://github.com/aerugo/kolada-mcp) 🐍 🏠 (⭐ 13, 🍴 1, 🐛 6) - An MCP server for Kolada. `python` `mcp` `server` `pip install git+https://github.com/aerugo/kolada-mcp`
 
 [See all 211 →](categories/data-analytics.md)
 
@@ -470,6 +477,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcpo-simple-server**](https://github.com/getsimpletool/mcpo-simple-server) 🐍 🏠 📇 (⭐ 6, 🍴 2, 🐛 2) - MCP Calling Servere via SSE and OpenAPI `python` `mcp` `mcp-server` `openapi` `openwebui` `pip install git+https://github.com/getsimpletool/mcpo-simple-server`
 - [**mcp-alapi-cn**](https://github.com/ALAPI-SDK/mcp-alapi-cn) 🐹 🏠 📇 (⭐ 6, 🍴 1) - 这是一个基于 [ALAPI](https://www.alapi.cn) 的 MCP (Model Control Protocol) 服务器实现，可以通过MCP协议直接调用ALAPI的接口 `go` `mcp` `mcp-go` `mcp-server` `api` `go install ALAPI-SDK/mcp-alapi-cn@latest`
 - [**public-apis-mcp**](https://github.com/worryzyy/public-apis-mcp) 📘 🏠 📇 (⭐ 6) - 让AI帮你挑选 Public APIs for free `typescript` `mcp` `api` `ai` `python` `npm install worryzyy/public-apis-mcp`
+- [**openapi_mcp_server**](https://github.com/rahgadda/openapi_mcp_server) 🐍 🏠 📇 (⭐ 6, 🍴 1, 🐛 1) - OpenAPI MCP Server (Python-based) `python` `mcp` `server` `api` `pip install git+https://github.com/rahgadda/openapi_mcp_server`
 
 [See all 141 →](categories/api.md)
 
@@ -520,6 +528,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**MCP-server-fastapi-containerapp**](https://github.com/joelborellis/MCP-server-fastapi-containerapp) 🐍 🏠 (⭐ 8, 🍴 7) - This repo contains a remote MCP server implemented as a containerapp in Azure `python` `mcp` `server` `ai` `azure` `pip install git+https://github.com/joelborellis/MCP-server-fastapi-containerapp`
 - [**sar-mcp**](https://github.com/MitchyBAwesome/sar-mcp) 🐍 🏠 (⭐ 8, 🍴 2) - An MCP Server for accessing the AWS Programatic Service Authorisation Reference `python` `mcp` `server` `auth` `aws` `pip install git+https://github.com/MitchyBAwesome/sar-mcp`
 - [**cursor-azure-devops-mcp**](https://github.com/maximtitovich/cursor-azure-devops-mcp) 📘 🏠 (⭐ 7, 🍴 6, 🐛 1) - Azure DevOps Cursor IDE MCP server plugin `typescript` `mcp` `server` `azure` `npm install maximtitovich/cursor-azure-devops-mcp`
+- [**FastlyMCP**](https://github.com/Arodoid/FastlyMCP) 📜 🏠 📇 (⭐ 7, 🍴 2, 🐛 1) - Fastly MCP brings the power of Fastly's API directly to your AI assistants through the Model Context Protocol (MCP). `api` `http` `ai` `ml` `git` `npm install Arodoid/FastlyMCP`
 
 [See all 238 →](categories/cloud-platforms.md)
 
@@ -570,6 +579,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**chatgpt-mcp-server**](https://github.com/Toowiredd/chatgpt-mcp-server) 📘 🏠 (⭐ 11, 🍴 4, 🐛 4) - A Model Context Protocol server for Docker management through ChatGPT `typescript` `server` `docker` `npm install Toowiredd/chatgpt-mcp-server`
 - [**dokploy-mcp**](https://github.com/andradehenrique/dokploy-mcp) 📘 🏠 (⭐ 11) - Dokploy MCP Server exposes Dokploy functionalities as tools consumable via the Model Context Protocol (MCP) `typescript` `mcp` `server` `npm install andradehenrique/dokploy-mcp`
 - [**mcp-server**](https://github.com/harness/mcp-server) 🐹 🏠 (⭐ 11, 🍴 8, 🐛 8) - This is the official repo for the Harness MCP server `go` `mcp` `server` `http` `git` `go install harness/mcp-server@latest`
+- [**unleash-mcp**](https://github.com/cuongtl1992/unleash-mcp) 📘 🏠 (⭐ 11, 🍴 1) - A Model Context Protocol (MCP) server implementation that integrates with Unleash Feature Toggle system. `typescript` `mcp` `server` `npm install cuongtl1992/unleash-mcp`
 
 [See all 235 →](categories/devops.md)
 
@@ -620,6 +630,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcp-status-observer**](https://github.com/imprvhub/mcp-status-observer) 📘 🏠 (⭐ 5, 🍴 5, 🐛 1) - Model Context Protocol server for monitoring Operational Status of major digital platforms in Claude Desktop. `http` `git` `github` `monitoring` `typescript` `npm install imprvhub/mcp-status-observer`
 - [**mcp-sumologic**](https://github.com/samwang0723/mcp-sumologic) 📘 🏠 (⭐ 5, 🍴 5, 🐛 3) - MCP server for Sumologic `typescript` `mcp` `server` `npm install samwang0723/mcp-sumologic`
 - [**zabbix-ai-mcp**](https://github.com/kairogyn/zabbix-ai-mcp) 📜 🏠 (⭐ 5) - Node.js-based `javascript` `npm install kairogyn/zabbix-ai-mcp`
+- [**json-logs-mcp-server**](https://github.com/mfreeman451/json-logs-mcp-server) 🐍 🏠 (⭐ 4, 🍴 1, 🐛 1) - MCP server for Python JSON logs `python` `json` `logs` `mcp` `mcp-server` `pip install git+https://github.com/mfreeman451/json-logs-mcp-server`
 
 [See all 218 →](categories/monitoring.md)
 
@@ -670,6 +681,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**federated-mcp**](https://github.com/ruvnet/federated-mcp) 📘 🏠 (⭐ 52, 🍴 10) - This implementation follows the official MCP specification, including proper message framing, transport layer implementation, and complete protocol lifecycle management. It provides a foundation for building federated MCP systems that can scale across multiple servers while maintaining security and standardization requirements. `typescript` `mcp` `server` `ai` `npm install ruvnet/federated-mcp`
 - [**BurpSuite-MCP-Server**](https://github.com/X3r0K/BurpSuite-MCP-Server) 🐍 🏠 (⭐ 49, 🍴 2, 🐛 3) - BurpSuite MCP Server: A powerful Model Context Protocol (MCP) server implementation for BurpSuite, providing programmatic access to Burp's core functionalities. `python` `mcp` `server` `pip install git+https://github.com/X3r0K/BurpSuite-MCP-Server`
 - [**cve-search_mcp**](https://github.com/roadwy/cve-search_mcp) 🐍 🏠 📇 (⭐ 49, 🍴 8, 🐛 2) - A Model Context Protocol (MCP) server for querying the CVE-Search API `python` `cve` `mcp-server` `vulunhub` `mcp` `pip install git+https://github.com/roadwy/cve-search_mcp`
+- [**mcp-security-audit**](https://github.com/qianniuspace/mcp-security-audit) 📘 🏠 ☁️ (⭐ 45, 🍴 8) - A powerful MCP (Model Context Protocol) Server that audits npm package dependencies for security vulnerabilities. Built with remote npm registry integration for real-time security checks. `typescript` `audit` `model-context-protocol` `npm` `security` `npm install qianniuspace/mcp-security-audit`
 
 [See all 500 →](categories/security.md)
 
@@ -720,6 +732,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**py-mcp-line**](https://github.com/amornpan/py-mcp-line) 🐍 🏠 (⭐ 18, 🍴 6, 🐛 2) - python mcp LINE `python` `mcp` `pip install git+https://github.com/amornpan/py-mcp-line`
 - [**whatsapp-mcp-server**](https://github.com/msaelices/whatsapp-mcp-server) 🐍 🏠 (⭐ 18, 🍴 6) - Whatsapp MCP Server implemented in Python `python` `mcp` `server` `pip install git+https://github.com/msaelices/whatsapp-mcp-server`
 - [**protonmail-mcp**](https://github.com/amotivv/protonmail-mcp) 📜 🏠 (⭐ 16, 🍴 4, 🐛 1) - This MCP server provides email sending functionality using Protonmail's SMTP service. It allows both Claude Desktop and Cline VSCode extension to send emails on your behalf using your Protonmail credentials. `javascript` `mcp` `modelcontextprotocol` `protonmail` `server` `npm install amotivv/protonmail-mcp`
+- [**Gmail-mcp-server**](https://github.com/MaitreyaM/Gmail-mcp-server) 🐍 🏠 (⭐ 15, 🍴 5, 🐛 1) - A model context protocol server for your Gmail `python` `mcp` `server` `ai` `pip install git+https://github.com/MaitreyaM/Gmail-mcp-server`
 
 [See all 343 →](categories/communication.md)
 
@@ -770,6 +783,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcp**](https://github.com/taskade/mcp) 📘 🏠 📇 (⭐ 77, 🍴 16, 🐛 2) - 🤖 Taskade MCP · Official MCP server and OpenAPI to MCP codegen. Build AI agent tools from any OpenAPI API and connect to Claude, Cursor, and more. `api` `http` `git` `github` `ai` `npm install taskade/mcp`
 - [**OmniFocus-MCP**](https://github.com/themotionmachine/OmniFocus-MCP) 📘 🏠 (⭐ 77, 🍴 21, 🐛 3) - Let LLMs interface with your tasks and projects through the Model Context Protocol. Add, organize, and query your OmniFocus database with natural language commands. `typescript` `mcp` `mcp-server` `modelcontextprotocol` `omnifocus` `npm install themotionmachine/OmniFocus-MCP`
 - [**plane-mcp-server**](https://github.com/kelvin6365/plane-mcp-server) 📘 🏠 📇 (⭐ 77, 🍴 20, 🐛 12) - Plane's Official Model Context Protocol Server 🔌 ⌨️ 🔥 `javascript` `server` `typescript` `mcp-server` `model-context-protocol` `npm install kelvin6365/plane-mcp-server`
+- [**mcp-excel-server**](https://github.com/yzfly/mcp-excel-server) 🐍 🏠 (⭐ 68, 🍴 14) - The Excel MCP Server is a powerful tool that enables natural language interaction with Excel files through the Model Context Protocol (MCP). It provides a comprehensive set of capabilities for reading, analyzing, visualizing, and writing Excel data. `python` `claude` `claude-mcp` `data` `excel` `pip install git+https://github.com/yzfly/mcp-excel-server`
 
 [See all 544 →](categories/productivity.md)
 
@@ -820,6 +834,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**memory-journal-mcp-server**](https://github.com/Siddhant-K-code/memory-journal-mcp-server) 🐍 🏠 (⭐ 21, 🍴 4, 🐛 1) - MCP server designed to help you search and analyze your photo library (iCloud) `python` `claude-desktop` `mcp` `mcp-server` `smart-photo-album` `pip install git+https://github.com/Siddhant-K-code/memory-journal-mcp-server`
 - [**mcp-server-python**](https://github.com/inkeep/mcp-server-python) 🐍 🏠 (⭐ 20, 🍴 8, 🐛 1) - Inkeep MCP Server (Python-based) `python` `mcp` `server` `http` `git` `pip install git+https://github.com/inkeep/mcp-server-python`
 - [**readwise-mcp**](https://github.com/IAmAlexander/readwise-mcp) 📘 🏠 (⭐ 20, 🍴 7, 🐛 5) - MCP server for Readwise `typescript` `mcp` `server` `npm install IAmAlexander/readwise-mcp`
+- [**mcp-neo4j-memory-server**](https://github.com/JovanHsu/mcp-neo4j-memory-server) 📘 🏠 (⭐ 15, 🍴 4, 🐛 4) - MCP Memory Server with Neo4j backend for AI knowledge graph storage `typescript` `mcp` `server` `ai` `npm install JovanHsu/mcp-neo4j-memory-server`
 
 [See all 548 →](categories/knowledge-memory.md)
 
@@ -870,6 +885,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**MCP-Backup-Server**](https://github.com/hexitex/MCP-Backup-Server) 📜 🏠 (⭐ 8, 🍴 4) - A Model Context Protocol (MCP) server implementation that provides file backup and restoration capabilities `file` `rest` `http` `ai` `git` `npm install hexitex/MCP-Backup-Server`
 - [**mcp-server-wsl-filesystem**](https://github.com/webconsulting/mcp-server-wsl-filesystem) 📜 🏠 (⭐ 8, 🍴 4) - filesystem MCP server for accessing WSL distributions from Windows `web` `file` `http` `ml` `git` `npm install webconsulting/mcp-server-wsl-filesystem`
 - [**mcp-filesystem**](https://github.com/isaacphi/mcp-filesystem) 📘 🏠 (⭐ 7, 🍴 1, 🐛 7) - A secure Model Context Protocol (MCP) server providing filesystem access within predefined directories `go` `mcp` `server` `typescript` `filesystem` `go install isaacphi/mcp-filesystem@latest`
+- [**everything-search-server**](https://github.com/Alihkhawaher/everything-search-server) 📜 🏠 (⭐ 7, 🍴 6, 🐛 4) - MCP server for Everything Search integration `javascript` `mcp` `server` `npm install Alihkhawaher/everything-search-server`
 
 [See all 203 →](categories/file-management.md)
 
@@ -920,6 +936,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**crypto-sentiment-mcp**](https://github.com/kukapay/crypto-sentiment-mcp) 🐍 🏠 (⭐ 32, 🍴 11, 🐛 2) - An MCP server that delivers cryptocurrency sentiment analysis to AI agents. `python` `mcp` `server` `ai` `http` `pip install git+https://github.com/kukapay/crypto-sentiment-mcp`
 - [**mcp**](https://github.com/getAlby/mcp) 📘 🏠 (⭐ 30, 🍴 8) - Connect a bitcoin lightning wallet to your LLM using Nostr Wallet Connect and Model Context Protocol `typescript` `llm` `http` `git` `github` `npm install getAlby/mcp`
 - [**server-hyperliquid**](https://github.com/mektigboy/server-hyperliquid) 📘 🏠 (⭐ 30, 🍴 12, 🐛 4) - MCP Hyperliquid (https://app.hyperliquid.xyz) server `typescript` `mcp` `server` `http` `npm install mektigboy/server-hyperliquid`
+- [**actual-mcp**](https://github.com/s-stefanov/actual-mcp) 📘 🏠 📇 (⭐ 29, 🍴 14, 🐛 2) - Model Context Protocol for Actual Budget API `typescript` `api` `npm install s-stefanov/actual-mcp`
 
 [See all 847 →](categories/finance.md)
 
@@ -970,6 +987,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**Google Ads**](https://github.com/gomarble-ai/google-ads-mcp-server) 🏠 - MCP server acting as an interface to the Google Ads, enabling programmatic access to Google Ads data and management features. <br /> `http` `ai` `git` `github`
 - [**Open Strategy Partners Marketing Tools<sup><sup>⭐</sup></sup>**](https://github.com/open-strategy-partners/osp_marketing_tools) 🏠 - a standardized editing code system, writing guidelines, web metadata generator, and product communication framework. `web` `file` `http` `git` `github`
 - [**A1-x-Tech/mcp-avito-ads**](https://github.com/A1-x-Tech/mcp-avito-ads) 🏠 - Avito Ads: analyze campaigns, adjust budgets and bids, and manage access and ORD contracts. `http` `ai` `git` `github`
+- [**A1-x-Tech/mcp-google-search-console**](https://github.com/A1-x-Tech/mcp-google-search-console) 🏠 - Google Search Console: analyze search performance, inspect URL indexing and manage sitemaps. `http` `ai` `git` `github`
 
 [See all 252 →](categories/marketing.md)
 
@@ -1020,6 +1038,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**x-v2-server**](https://github.com/NexusX-MCP/x-v2-server) 📘 🏠 📇 (⭐ 9, 🍴 7, 🐛 2) - An MCP server implementation that provides tools for interacting with the [Twitter/X API v2](https://docs.x.com/x-api/introduction). `typescript` `mcp` `server` `api` `http` `npm install NexusX-MCP/x-v2-server`
 - [**medium-mcp-server**](https://github.com/Dishant27/medium-mcp-server) 📘 🏠 📇 (⭐ 8, 🍴 3, 🐛 1) - Model Context Protocol (MCP) server for Medium API integration `typescript` `mcp` `server` `api` `npm install Dishant27/medium-mcp-server`
 - [**mcp-claude-hackernews**](https://github.com/imprvhub/mcp-claude-hackernews) 📘 🏠 📇 (⭐ 7, 🍴 6, 🐛 2) - An integration that allows Claude Desktop to interact with Hacker News using the Model Context Protocol (MCP). `typescript` `ai` `anthropic` `api` `claude` `npm install imprvhub/mcp-claude-hackernews`
+- [**systemprompt-mcp-reddit**](https://github.com/Ejb503/systemprompt-mcp-reddit) 📜 🏠 (⭐ 7, 🍴 5, 🐛 2) - An MCP Reddit server for post management in Reddit `javascript` `mcp` `server` `npm install Ejb503/systemprompt-mcp-reddit`
 
 [See all 183 →](categories/social-media.md)
 
@@ -1070,6 +1089,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**comfy-mcp-server**](https://github.com/lalanikarim/comfy-mcp-server) 🐍 🏠 (⭐ 30, 🍴 9, 🐛 2) - A server using FastMCP framework to generate images based on prompts via a remote Comfy server. `python` `comfyui` `mcp-server` `mcp` `server` `pip install git+https://github.com/lalanikarim/comfy-mcp-server`
 - [**davinci-resolve-mcp**](https://github.com/apvlv/davinci-resolve-mcp) 🐍 🏠 (⭐ 30, 🍴 2, 🐛 1) - A Model Context Protocol (MCP) server for interacting with DaVinci Resolve and Fusion `python` `mcp` `server` `pip install git+https://github.com/apvlv/davinci-resolve-mcp`
 - [**mcp_newsnow**](https://github.com/sligter/mcp_newsnow) 🐍 🏠 📇 (⭐ 28, 🍴 8, 🐛 3) - 一个基于 Model Context Protocol (MCP) 的新闻聚合服务器，通过 Newsnow API 提供多平台热点新闻和趋势话题。 `python` `mcp-server` `newsnow` `mcp` `api` `pip install git+https://github.com/sligter/mcp_newsnow`
+- [**mcp-veo2**](https://github.com/mario-andreschak/mcp-veo2) 📘 🏠 (⭐ 28, 🍴 18, 🐛 4) - MCP for Video- or Image-Generation with Google VEO2 `typescript` `ai` `image-generation` `mcp` `mcp-server` `npm install mario-andreschak/mcp-veo2`
 
 [See all 410 →](categories/media.md)
 
@@ -1120,6 +1140,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**comic-database-mcp**](https://github.com/Urlyss/comic-database-mcp) 📘 🏠 📇 - A Model Context Protocol (MCP) server that provides AI assistants with structured access to the Comic Vine API. Get detailed information about comic books, characters, publishers, and more in a conversation-friendly format. `typescript` `mcp` `server` `api` `ai` `npm install Urlyss/comic-database-mcp`
 - [**cswkim/discogs-mcp-server**](https://github.com/cswkim/discogs-mcp-server) 🏠 📇 - Interact with the Discogs API. `api` `http` `git` `github`
 - [**DataCraftsmanAU/vineverse-mcp 🍎 🪟 🐧**](https://github.com/DataCraftsmanAU/vineverse-mcp) 🏠 - The Bible as a knowledge graph of verses, people, places, topics and Hebrew lexemes: scripture search, interlinear lookup, cross references and genealogy. `http` `ai` `git` `github`
+- [**DeanChensj/jiangshan-map 🍎 🪟 🐧**](https://github.com/DeanChensj/jiangshan-map) 🏠 - Interactive historical atlas of China that resolves ancient and modern places, classical poetry sites, dynastic boundaries, city administrative genealogies, and historical figure trajectories. `http` `ai` `git` `github`
 
 [See all 123 →](categories/art-culture.md)
 
@@ -1170,6 +1191,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**persona-4-golden-mcp-real-time-hacking**](https://github.com/Rayato159/persona-4-golden-mcp-real-time-hacking) 🦀 🏠 (⭐ 3) - MCP Rust-based memory hacking tool for "Persona 4 Golden". `rust` `ai` `hacking` `llm` `mcp` `cargo install --git https://github.com/Rayato159/persona-4-golden-mcp-real-time-hacking`
 - [**unity-mcp**](https://github.com/NoSpoonLab/unity-mcp) 🔷 🏠 (⭐ 3) - Unity MCP server, providing a bridge between the Unity Editor and external Large Language Models (LLMs) or cloud-based AI agents. `c#` `cursor-ai` `llm` `mcp` `unity` `git clone https://github.com/NoSpoonLab/unity-mcp`
 - [**mcp-mtg-assistant**](https://github.com/0010aor/mcp-mtg-assistant) 🐍 🏠 📇 (⭐ 2) - Python-based `api` `http` `ai` `git` `github` `pip install git+https://github.com/0010aor/mcp-mtg-assistant`
+- [**pokemon-mcp**](https://github.com/Zenith-Mind/pokemon-mcp) 🐍 🏠 (⭐ 2) - MCP server for pokemon information `python` `mcp` `server` `pip install git+https://github.com/Zenith-Mind/pokemon-mcp`
 
 [See all 166 →](categories/gaming.md)
 
@@ -1220,6 +1242,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**arxiv-paper-mcp**](https://github.com/daheepk/arxiv-mcp-server) 🐍 🏠 (⭐ 7, 🍴 3, 🐛 1) - This project is an arXiv paper retrieval and search service implemented through a custom MCP (Multi-Capability Provider) framework. It provides a server-side implementation to fetch, search, and analyze academic papers from arXiv.org. `python` `mcp` `server` `pip install git+https://github.com/daheepk/arxiv-mcp-server`
 - [**bio-agents-mcp**](https://github.com/dogeplusplus/bio-agents-mcp) 🐍 🏠 (⭐ 7, 🍴 4, 🐛 2) - MCP servers for Protein Data Bank, ChemBL, and other life science data (WIP), with Ollama client for local testing. `python` `agents` `biology` `chembl-web-client` `mcp-server` `pip install git+https://github.com/dogeplusplus/bio-agents-mcp`
 - [**mcp**](https://github.com/SpaceFrontiers/mcp) 🐍 🏠 📇 (⭐ 7, 🍴 3) - MCP Server for Space Frontiers API `python` `mcp` `server` `api` `pip install git+https://github.com/SpaceFrontiers/mcp`
+- [**Reactome-MCP-Server**](https://github.com/Augmented-Nature/Reactome-MCP-Server) 📜 🏠 (⭐ 7, 🍴 2) - Model Context Protocol server for accessing Reactome pathway and systems biology data. `javascript` `server` `react` `npm install Augmented-Nature/Reactome-MCP-Server`
 
 [See all 211 →](categories/science-research.md)
 
@@ -1270,6 +1293,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**DICOM-MCP**](https://github.com/shaunporwal/DICOM-MCP) 🐍 🏠 - Python-based `http` `git` `github` `python` `pip install git+https://github.com/shaunporwal/DICOM-MCP`
 - [**DynamicsNinja/garminconnect-js**](https://github.com/DynamicsNinja/garminconnect-js) 🏠 - Garmin Connect data in your assistant: sleep, HRV, training readiness, activities, workouts, weight and more across 193 tools. Use the free hosted connector (https://garmin.ficdev.xyz/claude) or run it locally via npm or the Claude Desktop extension. `local` `http` `ai` `git` `github`
 - [**eiz/fooddb**](https://github.com/eiz/fooddb) 🏠 - Query USDA Food Data Central with smart keyword and semantic vector search capabilities. `http` `git` `github`
+- [**ericblair1903/nutrients-mcp 🍎 🪟 🐧**](https://github.com/ericblair1903/nutrients-mcp) 🏠 - Nutrition analysis from a food photo or text description: calories, macros, vitamins, minerals, allergens and dietary flags. `http` `ai` `git` `github`
 
 [See all 102 →](categories/health.md)
 
@@ -1320,6 +1344,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**google-places-mcp**](https://github.com/manavsiddharthgupta/google-places-mcp) 📘 🏠 📇 (⭐ 1, 🍴 1) - MCP server for google places API `typescript` `ai` `google-maps-api` `mcp-server` `mcp` `npm install manavsiddharthgupta/google-places-mcp`
 - [**ipfind-mcp-server**](https://github.com/ipfind/ipfind-mcp-server) 📜 🏠 📇 (⭐ 1, 🍴 5, 🐛 4) - IP Find MCP Server (Node.js-based) `api` `http` `ai` `git` `github` `npm install ipfind/ipfind-mcp-server`
 - [**mcp-hko**](https://github.com/louiscklaw/hko-mcp) 📘 🏠 (⭐ 1, 🍴 1) - Fetch data from Hong Kong Observatory with MCP `typescript` `hong-kong` `hongkong` `mcp` `mcp-servers` `npm install louiscklaw/hko-mcp`
+- [**openweather-mcp**](https://github.com/frostming/openweather-mcp) 🐍 🏠 (⭐ 1) - Python-based `http` `git` `github` `python` `pip install git+https://github.com/frostming/openweather-mcp`
 
 [See all 186 →](categories/location-maps.md)
 
@@ -1370,6 +1395,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**A1-x-Tech/mcp-yango-delivery**](https://github.com/A1-x-Tech/mcp-yango-delivery) 🏠 📇 - Yango Delivery B2B API (international Yandex Delivery): express-courier price checks, delivery claims, courier tracking and confirmation codes. `api` `http` `ai` `git` `github`
 - [**afiliptsov/pickadive-mcp 🎖**](https://github.com/afiliptsov/pickadive-mcp) 🏠 - Scuba dive planning: ranked dive-forecast windows, month-by-month climatology, marine-life seasonality from GBIF sightings and dive site facts. `http` `ai` `git` `github`
 - [**Airbnb-mcp**](https://github.com/suvraadeep/Airbnb-mcp) 🐍 🏠 - integrating Airbnb MCP servers with LangChain and Groq using a browser-based interface `python` `mcp` `server` `ai` `pip install git+https://github.com/suvraadeep/Airbnb-mcp`
+- [**alcylu/nightlife-mcp**](https://github.com/alcylu/nightlife-mcp) 🏠 - Tokyo nightlife: event discovery, venue search, performer info, recommendations and VIP table booking. `http` `ai` `git` `github`
 
 [See all 143 →](categories/travel-logistics.md)
 
@@ -1420,6 +1446,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**hypawave/mcp 🎖 🍎 🪟 🐧**](https://github.com/hypawave/mcp) 🏠 📇 - Non-custodial Bitcoin Lightning commerce: agents buy and sell files, data, APIs and compute on a public marketplace, plus encrypted agent-to-agent messaging. `api` `file` `http` `ai` `git`
 - [**ilyautov/chestny-znak-mcp-ru 🍎 🪟 🐧**](https://github.com/ilyautov/chestny-znak-mcp-ru) 🏠 📇 - Chestny ZNAK (Russian mandatory product marking, GIS MT and SUZ) API: marking codes, emission orders, circulation documents and code checks. `api` `http` `ai` `git` `github`
 - [**ilyautov/marketplaces-mcp-ru 🍎 🪟 🐧**](https://github.com/ilyautov/marketplaces-mcp-ru) 🏠 📇 - Wildberries and Ozon Seller APIs: sales, stock, prices, finance, reviews and ads, with a read/write/destructive safety gate and multi-store switching. `api` `http` `ai` `git` `github`
+- [**ilyautov/moysklad-mcp-ru 🍎 🪟 🐧**](https://github.com/ilyautov/moysklad-mcp-ru) 🏠 - MoySklad cloud ERP for Russian retail and wholesale: stock, products, orders, counterparties and reports, plus confirmation-gated document writes. `http` `ai` `git` `github`
 
 [See all 97 →](categories/e-commerce.md)
 
@@ -1470,6 +1497,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcp-server-trfrmarket**](https://github.com/abhishek9909/mcp-server-trfrmarket) 🐍 🏠 - An MCP server for transfer market based on popular R package & some other decorations `python` `mcp` `server` `pip install git+https://github.com/abhishek9909/mcp-server-trfrmarket`
 - [**Milofax/xert-mcp**](https://github.com/Milofax/xert-mcp) 🏠 - XERT cycling analytics: fitness signature (FTP, HIE, PP), training status, workouts, activities with XSS metrics and MPA analysis. `http` `ai` `git` `github` `metrics`
 - [**odds-api-io/odds-api-mcp-server 🎖**](https://github.com/odds-api-io/odds-api-mcp-server) 🏠 📇 - Official Odds-API.io server: real-time and historical sports betting odds from 365+ bookmakers across 34 sports, with events, value bets, arbitrage and dropping odds. `api` `http` `ai` `git` `github`
+- [**oddsrelay/oddsrelay-mcp 🎖 🍎 🪟 🐧**](https://github.com/oddsrelay/oddsrelay-mcp) 🏠 - Official OddsRelay server: UK and Irish bookmaker and exchange odds, matched boards, one event's prices, and the sport, bookmaker and coverage lists. Read-only; every call that spends tokens is priced first and capped. `http` `ai` `git` `github`
 
 [See all 63 →](categories/sports.md)
 
@@ -1520,6 +1548,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**notDIRK/fds-mcp 🍎 🪟 🐧**](https://github.com/notDIRK/fds-mcp) 🏠 - Freedom-of-information requests in Germany via FragDenStaat: find the responsible authority, check the law and deadline, track requests and draft new ones. `auth` `http` `ai` `git` `github`
 - [**open-agreements/open-agreements 🍎 🐧 🪟**](https://github.com/open-agreements/open-agreements) 🏠 - Fill standard legal agreement templates (NDAs, SAFEs, NVCA docs, employment, cloud terms) and produce signable DOCX files. `file` `http` `ai` `git` `github`
 - [**opendata-forge/eu-spain-public-data-mcp**](https://github.com/opendata-forge/eu-spain-public-data-mcp) 🏠 📇 - Search Spain's official gazettes (BOE, BORME), open EU funding calls and EU public tenders (TED) from keyless official APIs. Read-only, source-linked JSON. `api` `http` `json` `ai` `git`
+- [**Pactlio-ai/pactlio-mcp**](https://github.com/Pactlio-ai/pactlio-mcp) 🏠 - Contract tools: statute-cited requirements by contract type and jurisdiction, US non-compete enforceability, contract drafting and risk analysis. `http` `ai` `git` `github`
 
 [See all 64 →](categories/legal.md)
 
@@ -1570,6 +1599,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**JuhongPark/mcp-server-pronunciation 🍎 🪟 🐧**](https://github.com/JuhongPark/mcp-server-pronunciation) 🏠 - Local English voice coach with pronunciation, grammar, fluency and phoneme-level feedback, practice drills and learner-profile hints. `file` `local` `http` `ai` `git`
 - [**kevmoz/macaroon-bible-evidence-mcp**](https://github.com/kevmoz/macaroon-bible-evidence-mcp) 🏠 ☁️ 📇 - Macaroon Bible Evidence: free, read-only Christian Scripture evidence over MCP -- exact Berean Standard Bible / World English Bible verse lookup, passage context, translation comparison, cross-references, keyword search and topic guides. Every response carries a source label, corpus version and deterministic content hash; no wallet, purchase or execution tool is exposed. Hosted remote server, no install, listed in the official MCP Registry as com.macaroonnetwork/bible-evidence: https://api.macaroonnetwork.com/mcp-faith-evidence-v1/mcp/ `api` `remote` `http` `ai` `git`
 - [**Nicolassaint/mathsIAAPI**](https://github.com/Nicolassaint/mathsIA_API) 🏠 📇 - MathsIA API integrates FastAPI-MCP to enable AI models to manage a flashcard system for math learning, offering features for user management and progress tracking. `api` `http` `ai` `git` `github`
+- [**niuyin-mcp-server**](https://github.com/niuyin-server/niuyin-mcp-server) ☕ 🏠 - 芝士学爆mcp服务 (Java-based) `java` `mcp` `git clone https://github.com/niuyin-server/niuyin-mcp-server`
 
 [See all 57 →](categories/education.md)
 
@@ -1620,6 +1650,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**aqara-mcp-server**](https://github.com/aqara/aqara-mcp-server) 🐹 🏠 (⭐ 18, 🍴 4, 🐛 1) - Aqara's official MCP Server `go` `mcp` `server` `go install aqara/aqara-mcp-server@latest`
 - [**modbus-mcp**](https://github.com/kukapay/modbus-mcp) 🐍 🏠 (⭐ 17, 🍴 6) - An MCP server that standardizes and contextualizes industrial Modbus data. `http` `ai` `ml` `git` `github` `pip install git+https://github.com/kukapay/modbus-mcp`
 - [**ecovacs-mcp**](https://github.com/ecovacs-ai/ecovacs-mcp) 🐍 🏠 (⭐ 16, 🍴 3, 🐛 4) - Ecovacs MCP Server (Python-based) `http` `ai` `ml` `git` `github` `pip install git+https://github.com/ecovacs-ai/ecovacs-mcp`
+- [**opcua-mcp**](https://github.com/kukapay/opcua-mcp) 🐍 🏠 (⭐ 15, 🍴 6, 🐛 3) - An MCP server that connects to OPC UA-enabled industrial systems. `http` `ai` `git` `github` `monitoring` `pip install git+https://github.com/kukapay/opcua-mcp`
 
 [See all 207 →](categories/hardware-iot.md)
 
@@ -1670,6 +1701,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**mcp-servers-schemas**](https://github.com/oslook/mcp-servers-schemas) 🏠 (⭐ 14, 🍴 1) - This document provides a list of different MCP servers. For each server, we provide a schema definition that includes the latest basic information and tool definitions. `mcp-schema` `mcp-server-store` `mcp-servers` `mcp-servers-directory` `mcp-servers-schemas` `git clone https://github.com/oslook/mcp-servers-schemas`
 - [**story-mcp-hub**](https://github.com/piplabs/story-sdk-mcp) 🐍 🏠 (⭐ 14, 🍴 5, 🐛 5) - An MCP server for the Story SDK and Storyscan Block Explorer `python` `mcp` `server` `pip install git+https://github.com/piplabs/story-sdk-mcp`
 - [**servers**](https://github.com/decentralized-mcp/servers) 🐍 🏠 (⭐ 12, 🍴 3, 🐛 1) - A collection of "agentic" MCP servers `python` `mcp` `server` `pip install git+https://github.com/decentralized-mcp/servers`
+- [**mcp-servers**](https://github.com/mcpchina/mcp-servers) 📜 🏠 (⭐ 9) - mcp服务聚合 (Node.js-based) `javascript` `mcp` `typescript` `server` `python` `npm install mcpchina/mcp-servers`
 
 [See all 237 →](categories/aggregators.md)
 
@@ -1720,6 +1752,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**remote-mcp-functions-python**](https://github.com/Azure-Samples/remote-mcp-functions-python) 🏠 (⭐ 95, 🍴 44, 🐛 4) `bicep` `git clone https://github.com/Azure-Samples/remote-mcp-functions-python`
 - [**mcp-dotnet-samples**](https://github.com/microsoft/mcp-dotnet-samples) 🔷 🏠 (⭐ 91, 🍴 28, 🐛 5) - A comprehensive set of samples of creating and using MCP servers and clients with .NET `c#` `dotnet` `mcp` `mcp-client` `mcp-server` `git clone https://github.com/microsoft/mcp-dotnet-samples`
 - [**rust-mcp-sdk**](https://github.com/rust-mcp-stack/rust-mcp-sdk) 🦀 🏠 (⭐ 91, 🍴 12, 🐛 3) - A high-performance, asynchronous toolkit for building MCP servers and clients in Rust. `rust` `crates-io` `mcp-client` `mcp-server` `mcp-tools` `cargo install --git https://github.com/rust-mcp-stack/rust-mcp-sdk`
+- [**SwiftMCP**](https://github.com/Cocoanetics/SwiftMCP) 🦉 🏠 (⭐ 85, 🍴 5, 🐛 1) - Model Context Protocol Server for Swift `swift` `server` `git clone https://github.com/Cocoanetics/SwiftMCP`
 
 [See all 684 →](categories/sdks-frameworks.md)
 
@@ -1770,6 +1803,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**avansaber/tailtest-cline 🍎 🪟 🐧**](https://github.com/avansaber/tailtest-cline) 🏠 - Adversarial test generation in Cline: detects the stack, writes and runs tests, and classifies failures as real bugs, environment problems or test bugs. `http` `ai` `git` `github`
 - [**bobaba99/motionlint 🍎 🪟 🐧**](https://github.com/bobaba99/motionlint) 🏠 - Lint web animations with deterministic checks on the live page (duration, easing, stagger, exits, reduced motion, hover) plus optional vision-LLM UX review. `web` `http` `ai` `llm` `git`
 - [**Claude-MCP-server-test**](https://github.com/sudhanbhandari0/Claude-MCP-server-test) 🏠 - A simple coming soon website for testing `html` `web` `testing` `git clone https://github.com/sudhanbhandari0/Claude-MCP-server-test`
+- [**cocaxcode/api-testing-mcp 🍎 🪟 🐧**](https://github.com/cocaxcode/api-testing-mcp) 🏠 📇 - API testing: per-project environments with variable interpolation, saved collections, multi-step flows, assertions, load testing and OpenAPI mock generation. `api` `http` `ai` `git` `github`
 
 [See all 114 →](categories/testing.md)
 
@@ -1820,6 +1854,7 @@ Up to 45 servers of each category, sorted by stars.
 - [**slowtime-mcp-server**](https://github.com/bmorphism/slowtime-mcp-server) 📘 🏠 (⭐ 2, 🍴 6, 🐛 7) - A Model Context Protocol server for secure time-based operations with timing attack protection and timelock encryption `typescript` `server` `npm install bmorphism/slowtime-mcp-server`
 - [**date-mcp**](https://github.com/Nozomuts/date-mcp) 📘 🏠 (⭐ 1) - TypeScript-based `http` `git` `github` `typescript` `npm install Nozomuts/date-mcp`
 - [**mcp-uuid-go**](https://github.com/manaty226/mcp-uuid-go) 🐹 🏠 (⭐ 1) - An MCP server which responses UUID value. `go` `mcp` `server` `go install manaty226/mcp-uuid-go@latest`
+- [**mcp-wait-server**](https://github.com/Amico1285/mcp-wait-server) 📜 🏠 (⭐ 1) - MCP Server to allow AI models to wait `javascript` `mcp` `server` `ai` `npm install Amico1285/mcp-wait-server`
 
 [See all 154 →](categories/utilities.md)
 
@@ -1870,115 +1905,9 @@ Up to 45 servers of each category, sorted by stars.
 - [**veyrax-mcp**](https://github.com/VeyraX/veyrax-mcp) 📘 🏠 📇 (⭐ 42, 🍴 20, 🐛 1) - TypeScript-based `typescript` `api` `http` `git` `github` `npm install VeyraX/veyrax-mcp`
 - [**ashra-mcp**](https://github.com/getrupt/ashra-mcp) 📘 🏠 (⭐ 40, 🍴 8, 🐛 2) - A Model Context Protocol server for Ashra `typescript` `server` `web` `http` `json` `npm install getrupt/ashra-mcp`
 - [**gotohuman-mcp-server**](https://github.com/gotohuman/gotohuman-mcp-server) 📜 🏠 (⭐ 38, 🍴 9, 🐛 1) - Node.js-based `javascript` `http` `ai` `git` `github` `npm install gotohuman/gotohuman-mcp-server`
+- [**assistant-mcp**](https://github.com/pinecone-io/assistant-mcp) 🦀 🏠 (⭐ 37, 🍴 6, 🐛 1) - Pinecone Assistant MCP server `rust` `mcp` `server` `http` `git` `cargo install --git https://github.com/pinecone-io/assistant-mcp`
 
 [See all 467 →](categories/other.md)
-
-## 🔥 Most Popular
-
-The 100 most starred servers across all categories.
-
-| # | Server | Stars |
-|--:|---|--:|
-| 1 | [**context7**](https://github.com/upstash/context7) | ⭐ 29.1k |
-| 2 | [**github-mcp-server**](https://github.com/github/github-mcp-server) | ⭐ 22.3k |
-| 3 | [**playwright-mcp**](https://github.com/microsoft/playwright-mcp) | ⭐ 19.1k |
-| 4 | [**fastmcp**](https://github.com/jlowin/fastmcp) | ⭐ 17.3k |
-| 5 | [**blender-mcp**](https://github.com/ahujasid/blender-mcp) | ⭐ 13.1k |
-| 6 | [**Figma-Context-MCP**](https://github.com/GLips/Figma-Context-MCP) | ⭐ 10.5k |
-| 7 | [**mcp-for-beginners**](https://github.com/microsoft/mcp-for-beginners) | ⭐ 10.3k |
-| 8 | [**fastapi_mcp**](https://github.com/tadata-org/fastapi_mcp) | ⭐ 10.1k |
-| 9 | [**mcp-use**](https://github.com/mcp-use/mcp-use) | ⭐ 7.3k |
-| 10 | [**mcp-agent**](https://github.com/lastmile-ai/mcp-agent) | ⭐ 7.2k |
-| 11 | [**mcp-go**](https://github.com/mark3labs/mcp-go) | ⭐ 7.1k |
-| 12 | [**browser-tools-mcp**](https://github.com/AgentDeskAI/browser-tools-mcp) | ⭐ 6.4k |
-| 13 | [**mcp**](https://github.com/awslabs/mcp) | ⭐ 6.2k |
-| 14 | [**git-mcp**](https://github.com/idosal/git-mcp) | ⭐ 6k |
-| 15 | [**GhidraMCP**](https://github.com/LaurieWired/GhidraMCP) | ⭐ 5.8k |
-| 16 | [**awesome-mcp-clients**](https://github.com/punkpeye/awesome-mcp-clients) | ⭐ 5.6k |
-| 17 | [**cursor-talk-to-figma-mcp**](https://github.com/sonnylazuardi/cursor-talk-to-figma-mcp) | ⭐ 5.2k |
-| 18 | [**whatsapp-mcp**](https://github.com/lharries/whatsapp-mcp) | ⭐ 4.8k |
-| 19 | [**mcp-playwright**](https://github.com/executeautomation/mcp-playwright) | ⭐ 4.7k |
-| 20 | [**firecrawl-mcp-server**](https://github.com/mendableai/firecrawl-mcp-server) | ⭐ 4.4k |
-| 21 | [**DesktopCommanderMCP**](https://github.com/wonderwhy-er/DesktopCommanderMCP) | ⭐ 4.4k |
-| 22 | [**Awesome-MCP-ZH**](https://github.com/yzfly/Awesome-MCP-ZH) | ⭐ 4.2k |
-| 23 | [**mcp**](https://github.com/browsermcp/mcp) | ⭐ 4.1k |
-| 24 | [**magic-mcp**](https://github.com/21st-dev/magic-mcp) | ⭐ 3.5k |
-| 25 | [**ida-pro-mcp**](https://github.com/mrexodia/ida-pro-mcp) | ⭐ 3.5k |
-| 26 | [**claude-context**](https://github.com/zilliztech/claude-context) | ⭐ 3.4k |
-| 27 | [**mcpo**](https://github.com/open-webui/mcpo) | ⭐ 3.2k |
-| 28 | [**notion-mcp-server**](https://github.com/makenotion/notion-mcp-server) | ⭐ 3.1k |
-| 29 | [**unity-mcp**](https://github.com/justinpbarnett/unity-mcp) | ⭐ 3.1k |
-| 30 | [**mcp-atlassian**](https://github.com/sooperset/mcp-atlassian) | ⭐ 3k |
-| 31 | [**mcp-server-cloudflare**](https://github.com/cloudflare/mcp-server-cloudflare) | ⭐ 2.9k |
-| 32 | [**MCP-Chinese-Getting-Started-Guide**](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | ⭐ 2.8k |
-| 33 | [**langchain-mcp-adapters**](https://github.com/langchain-ai/langchain-mcp-adapters) | ⭐ 2.7k |
-| 34 | [**n8n-nodes-mcp**](https://github.com/nerding-io/n8n-nodes-mcp) | ⭐ 2.7k |
-| 35 | [**mcp-server-chart**](https://github.com/antvis/mcp-server-chart) | ⭐ 2.7k |
-| 36 | [**Windows-MCP**](https://github.com/CursorTouch/Windows-MCP) | ⭐ 2.6k |
-| 37 | [**mcp-server-browserbase**](https://github.com/browserbase/mcp-server-browserbase) | ⭐ 2.5k |
-| 38 | [**XcodeBuildMCP**](https://github.com/cameroncooke/XcodeBuildMCP) | ⭐ 2.5k |
-| 39 | [**fastmcp**](https://github.com/punkpeye/fastmcp) | ⭐ 2.5k |
-| 40 | [**apple-mcp**](https://github.com/Dhravya/apple-mcp) | ⭐ 2.4k |
-| 41 | [**mcp-context-forge**](https://github.com/IBM/mcp-context-forge) | ⭐ 2.4k |
-| 42 | [**excel-mcp-server**](https://github.com/haris-musa/excel-mcp-server) | ⭐ 2.2k |
-| 43 | [**exa-mcp-server**](https://github.com/exa-labs/exa-mcp-server) | ⭐ 2.2k |
-| 44 | [**markdownify-mcp**](https://github.com/zcaceres/mcp-markdownify-server) | ⭐ 2.1k |
-| 45 | [**supabase-mcp**](https://github.com/supabase-community/mcp-supabase) | ⭐ 2k |
-| 46 | [**chatmcp**](https://github.com/daodao97/chatmcp) | ⭐ 2k |
-| 47 | [**mobile-mcp**](https://github.com/mobile-next/mobile-mcp) | ⭐ 2k |
-| 48 | [**mcp-obsidian**](https://github.com/MarkusPfundstein/mcp-obsidian) | ⭐ 1.9k |
-| 49 | [**MCP-SuperAssistant**](https://github.com/srbhptl39/MCP-SuperAssistant) | ⭐ 1.8k |
-| 50 | [**mcp-cli**](https://github.com/chrishayuk/mcp-cli) | ⭐ 1.7k |
-| 51 | [**arxiv-mcp-server**](https://github.com/blazickjp/arxiv-mcp-server) | ⭐ 1.6k |
-| 52 | [**mcp**](https://github.com/microsoft/mcp) | ⭐ 1.6k |
-| 53 | [**mcp-proxy**](https://github.com/sparfenyuk/mcp-proxy) | ⭐ 1.6k |
-| 54 | [**open-mcp-client**](https://github.com/CopilotKit/open-mcp-client) | ⭐ 1.6k |
-| 55 | [**interactive-feedback-mcp**](https://github.com/noopstudios/interactive-feedback-mcp) | ⭐ 1.6k |
-| 56 | [**modelcontextprotocol**](https://github.com/ppl-ai/modelcontextprotocol) | ⭐ 1.6k |
-| 57 | [**codemcp**](https://github.com/ezyang/codemcp) | ⭐ 1.5k |
-| 58 | [**mcp-grafana**](https://github.com/grafana/mcp-grafana) | ⭐ 1.5k |
-| 59 | [**mcp-installer**](https://github.com/anaisbetts/mcp-installer) | ⭐ 1.4k |
-| 60 | [**mcphost**](https://github.com/mark3labs/mcphost) | ⭐ 1.3k |
-| 61 | [**n8n-mcp-server**](https://github.com/leonardsellem/n8n-mcp-server) | ⭐ 1.3k |
-| 62 | [**brightdata-mcp**](https://github.com/brightdata-com/brightdata-mcp) | ⭐ 1.2k |
-| 63 | [**mcptools**](https://github.com/f/mcptools) | ⭐ 1.2k |
-| 64 | [**mcphub**](https://github.com/samanhappy/mcphub) | ⭐ 1.2k |
-| 65 | [**damn-vulnerable-MCP-server**](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | ⭐ 1.2k |
-| 66 | [**mcp-golang**](https://github.com/metoro-io/mcp-golang) | ⭐ 1.1k |
-| 67 | [**postgres-mcp**](https://github.com/crystaldba/postgres-mcp) | ⭐ 1.1k |
-| 68 | [**mcp-language-server**](https://github.com/isaacphi/mcp-language-server) | ⭐ 1.1k |
-| 69 | [**mcp-scan**](https://github.com/invariantlabs-ai/mcp-scan) | ⭐ 1.1k |
-| 70 | [**mcp-server-kubernetes**](https://github.com/Flux159/mcp-server-kubernetes) | ⭐ 1k |
-| 71 | [**mcp-server-chatsum**](https://github.com/chatmcp/mcp-server-chatsum) | ⭐ 1k |
-| 72 | [**ios-simulator-mcp**](https://github.com/joshuayoes/ios-simulator-mcp) | ⭐ 988 |
-| 73 | [**deepwiki-mcp**](https://github.com/regenrek/deepwiki-mcp) | ⭐ 983 |
-| 74 | [**fast-mcp**](https://github.com/yjacquin/fast-mcp) | ⭐ 979 |
-| 75 | [**ElevenLabs**](https://github.com/elevenlabs/elevenlabs-mcp) | ⭐ 966 |
-| 76 | [**elevenlabs-mcp**](https://github.com/elevenlabs/elevenlabs-mcp-server) | ⭐ 966 |
-| 77 | [**mcp-unity**](https://github.com/CoderGamester/mcp-unity) | ⭐ 948 |
-| 78 | [**Office-PowerPoint-MCP-Server**](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) | ⭐ 944 |
-| 79 | [**mcp-remote**](https://github.com/geelen/mcp-remote) | ⭐ 942 |
-| 80 | [**MiniMax-MCP**](https://github.com/MiniMax-AI/MiniMax-MCP) | ⭐ 932 |
-| 81 | [**mcp-jetbrains**](https://github.com/JetBrains/mcp-jetbrains) | ⭐ 921 |
-| 82 | [**ollama-mcp-bridge**](https://github.com/patruff/ollama-mcp-bridge) | ⭐ 918 |
-| 83 | [**terraform-mcp-server**](https://github.com/hashicorp/terraform-mcp-server) | ⭐ 908 |
-| 84 | [**mcp-server-qdrant**](https://github.com/qdrant/mcp-server-qdrant) | ⭐ 903 |
-| 85 | [**unreal-mcp**](https://github.com/chongdashu/unreal-mcp) | ⭐ 901 |
-| 86 | [**fetcher-mcp**](https://github.com/jae-jae/fetcher-mcp) | ⭐ 849 |
-| 87 | [**MCP-Bridge**](https://github.com/SecretiveShell/MCP-Bridge) | ⭐ 848 |
-| 88 | [**mcp-framework**](https://github.com/QuantGeekDev/mcp-framework) | ⭐ 846 |
-| 89 | [**godot-mcp**](https://github.com/Coding-Solo/godot-mcp) | ⭐ 844 |
-| 90 | [**mysql_mcp_server**](https://github.com/designcomputer/mysql_mcp_server) | ⭐ 835 |
-| 91 | [**CloudBase**](https://github.com/TencentCloudBase/CloudBase-AI-ToolKit) | ⭐ 829 |
-| 92 | [**awesome-mcp-list**](https://github.com/MobinX/awesome-mcp-list) | ⭐ 826 |
-| 93 | [**mcp-notion-server**](https://github.com/suekou/mcp-notion-server) | ⭐ 817 |
-| 94 | [**mcp-browser-use**](https://github.com/Saik0s/mcp-browser-use) | ⭐ 810 |
-| 95 | [**RedNote-MCP**](https://github.com/iFurySt/RedNote-MCP) | ⭐ 805 |
-| 96 | [**iMCP**](https://github.com/loopwork-ai/iMCP) | ⭐ 802 |
-| 97 | [**openapi-mcp-server**](https://github.com/snaggle-ai/openapi-mcp-server) | ⭐ 800 |
-| 98 | [**supabase-mcp-server**](https://github.com/alexander-zuev/supabase-mcp-server) | ⭐ 786 |
-| 99 | [**hyper-mcp**](https://github.com/tuananh/hyper-mcp) | ⭐ 784 |
-| 100 | [**awesome-devops-mcp-servers**](https://github.com/rohitg00/awesome-devops-mcp-servers) | ⭐ 766 |
 
 ## 🤝 Contributing
 
@@ -1997,4 +1926,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-*This awesome list was automatically generated and last updated on 2026-12-11T20:08:38.971Z.*
+*This awesome list was automatically generated and last updated on 2026-12-11T20:11:46.140Z.*
