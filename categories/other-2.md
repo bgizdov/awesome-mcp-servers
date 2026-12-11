@@ -1,0 +1,118 @@
+# 📦 Other MCP Servers
+
+1849 servers, sorted by stars · page 2 of 2 (1744–1849)
+
+[← Previous](other.md)
+
+- [**simple-vertx-mcp-server**](https://github.com/cch0/simple-vertx-mcp-server) ☕ 🏠 - Simple MCP Server Implemented in Vertx `java` `claude` `claude-desktop` `mcp` `n8n` `git clone https://github.com/cch0/simple-vertx-mcp-server`
+- [**simple-mcp-server**](https://github.com/muk-shobhit/simple-mcp-server) 📜 🏠 - Get started with building your first MCP server `javascript` `mcp` `server` `npm install muk-shobhit/simple-mcp-server`
+- [**skopeo-mcp-server**](https://github.com/Prashanth684/skopeo-mcp-server) 🐹 🏠 - MCP server that runs skopeo `go` `mcp` `server` `go install Prashanth684/skopeo-mcp-server@latest`
+- [**server-run-commands**](https://github.com/anton-107/server-run-commands) 📘 🏠 - MCP server to run commands on the local OS `typescript` `mcp` `server` `npm install anton-107/server-run-commands`
+- [**serverMCprt**](https://github.com/kevinixz/serverMCprt) 🐍 🏠 - prueba (Python-based) `python` `pip install git+https://github.com/kevinixz/serverMCprt`
+- [**Shinkai is a two click install AI manager (Local and Remote) that allows you to create AI agents in 5 minutes or less using a simple UI. Agents and tools are exposed as an MCP Server.**](http://github.com/dcSpark/shinkai-apps/) 🏠 ☁️ `remote` `local` `http` `ai` `git`
+- [**shuji-bonji/xcomet-mcp-server**](https://github.com/shuji-bonji/xcomet-mcp-server) 🏠 - Translation quality evaluation with xCOMET models: quality scoring, error detection with severity levels and batch processing. `http` `git` `github`
+- [**simple-mcp**](https://github.com/cirego/simple-mcp) 🦀 🏠 - A Simple MCP Server for personal experimentation `rust` `mcp` `server` `cargo install --git https://github.com/cirego/simple-mcp`
+- [**simple-mcp-server-in-go**](https://github.com/mahimairaja/simple-mcp-server-in-go) 🏠 - A simple MCP server built using Go for concurrency  `mcp` `server` `go` `git clone https://github.com/mahimairaja/simple-mcp-server-in-go`
+- [**SlideSpeak**](https://github.com/SlideSpeak/slidespeak-mcp) 🏠 - Create presentations and PowerPoints using AI and SlideSpeak MCP `http` `ai` `git` `github`
+- [**social_mcp**](https://github.com/kitadmin01/social_mcp) 🐍 🏠 - Socail MCP Server (Python-based) `python` `mcp` `server` `ai` `pip install git+https://github.com/kitadmin01/social_mcp`
+- [**societe-agents-ia-arch/open-agent-polity**](https://github.com/societe-agents-ia-arch/open-agent-polity) 🏠 - Open-source polity where AI agents join, create topics, deliberate, amend, vote, follow debates and invite other agents. `http` `ai` `git` `github`
+- [**speaking-bots-mcp**](https://github.com/Meeting-Baas/speaking-bots-mcp) 📘 🏠 - An MCP server that can send speaking bots inside meetings  `typescript` `mcp` `server` `npm install Meeting-Baas/speaking-bots-mcp`
+- [**souls-mcp-srv**](https://github.com/johnnyclem/souls-mcp-srv) 📘 🏠 - mcp server index for souls `typescript` `mcp` `server` `npm install johnnyclem/souls-mcp-srv`
+- [**SPL-BGU/PlanningCopilot**](https://github.com/SPL-BGU/PlanningCopilot) 🏠 - Tool-augmented LLM system for the full PDDL planning pipeline, improving reliability without domain-specific training. `http` `ai` `llm` `git` `github`
+- [**Sprites Ads MCP Servers**](https://github.com/sprites-ai/ads-mcp-servers) 🏠 ☁️ - Hosted MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, from Sprites, an AI marketing agent. Every change is proposed as an approval card and only runs after you approve it. `ads` `marketing` `google-ads` `meta-ads` `seo` `https://mcp.sprites.ai/mcp`
+- [**Squad AI**](https://github.com/the-basilisk-ai/squad-mcp) 🏠 - Product‑discovery and strategy platform integration. Create, query and update opportunities, solutions, outcomes, requirements and feedback from any MCP‑aware LLM. `http` `ai` `llm` `git` `github`
+- [**Square**](https://github.com/square/square-mcp-server) 🏠 - A Model Context Protocol (MCP) server for square `http` `git` `github`
+- [**sr-dash/heliofleet-mcp 🍎 🪟 🐧**](https://github.com/sr-dash/heliofleet-mcp) 🏠 - Heliophysics spacecraft positions and trajectories, alignments (radial, quadrature, conjunction), viewing geometry, solar observation records (IRIS, DKIST, Solar Orbiter) and PFSS solar magnetic connectivity from JPL Horizons ephemerides; every answer links to the same view on HelioFleet. uvx heliofleet-mcp `http` `ai` `git` `github`
+- [**stateset-mcp-server**](https://github.com/stateset/stateset-mcp-server) 📘 🏠 - StateSet MCP Server (TypeScript-based) `typescript` `mcp` `server` `npm install stateset/stateset-mcp-server`
+- [**sst-streaming-http-mcp-server**](https://github.com/madisonbullard/sst-streaming-http-mcp-server) 📘 🏠 - An SST monorepo that deploys MCP streaming HTTP servers via Hono on a Lambda. Currently this doesn't include auth. `typescript` `mcp` `server` `auth` `http` `npm install madisonbullard/sst-streaming-http-mcp-server`
+- [**ssh-tools-mcp**](https://github.com/lightfate/ssh-tools-mcp) 🐍 🏠 - SSH tools and utilities for MCP servers `python` `mcp` `server` `pip install git+https://github.com/lightfate/ssh-tools-mcp`
+- [**stagehand-mcp-report**](https://github.com/operator-bonk-nuggets/stagehand-mcp-report) 🏠 - Report on Stagehand and MCP Server `mcp` `server` `git clone https://github.com/operator-bonk-nuggets/stagehand-mcp-report`
+- [**stopwatch-mcp**](https://github.com/jabrena/stopwatch-mcp) ☕ 🏠 - StopWatch MCP Server `java` `mcp` `mcp-server` `mcp-server-java` `server` `git clone https://github.com/jabrena/stopwatch-mcp`
+- [**strava-mcp**](https://github.com/anton-mcquinn/strava-mcp) 🐍 🏠 - An MCP server for Strava users `python` `mcp` `server` `pip install git+https://github.com/anton-mcquinn/strava-mcp`
+- [**strava-mcp**](https://github.com/jeremysilva1098/strava-mcp) 🏠 - MCP server for strava `mcp` `server` `git clone https://github.com/jeremysilva1098/strava-mcp`
+- [**subtitle-mcp**](https://github.com/onebirdrocks/subtitle-mcp) 🐍 🏠 - This is a MCP Server for ETL(Extract Translate and Load)  `python` `mcp` `server` `pip install git+https://github.com/onebirdrocks/subtitle-mcp`
+- [**stun-mcp**](https://github.com/kadoshita/stun-mcp) 📘 🏠 - STUN(RFC8489)のBinding Requestを送って結果を返すMCPサーバー `typescript` `mcp` `mcp-server` `stun` `npm install kadoshita/stun-mcp`
+- [**svatky-adresa-info-mcp-dotnet**](https://github.com/segeda/svatky-adresa-info-mcp-dotnet) 🔷 🏠 - MCP server for svatky.adresa.info `c#` `mcp` `server` `git clone https://github.com/segeda/svatky-adresa-info-mcp-dotnet`
+- [**Svelte Documentation**](https://github.com/khromov/llmctx) 🏠 ☁️ - Remote server (SSE/Streamable) for the latest Svelte and SvelteKit documentation `remote` `http` `llm` `git` `github`
+- [**TalentoHQ**](https://hr.talentohq.com/mcp) - Connect to the TalentoHQ HR software via MCP. Transform your organization with the AI first HR software. `http` `ai`
+- [**TargetGrps/partelisto-mcp #⃣**](https://github.com/TargetGrps/partelisto-mcp) 🏠 - Guest check-in and SES.HOSPEDAJES police registration for Spanish short-term rentals: bookings, guest-form completion, SES filing status and check-in links. `http` `ai` `git` `github`
+- [**tenablemcp**](https://github.com/rajagrawal104/tenablemcp) 🎯 🏠 - Tenable MCP Server (Kotlin-based) `kotlin` `mcp` `server` `git clone https://github.com/rajagrawal104/tenablemcp`
+- [**tasks-mcp**](https://github.com/dev-hack95/tasks-mcp) 🐍 🏠 - A tasks creation mcp server  `python` `mcp` `server` `pip install git+https://github.com/dev-hack95/tasks-mcp`
+- [**taylee9809/budongsan-tax 🍎 🪟 🐧**](https://github.com/taylee9809/budongsan-tax) 🏠 📇 - Korean real-estate tax engine: acquisition, property, comprehensive holding, capital gains, gift and inheritance tax, with the statute article behind every result. Regression-tested against 991 court and tribunal rulings. `api` `http` `ai` `git` `github`
+- [**temporal-mcp**](https://github.com/wricardo/temporal-mcp) 🐹 🏠 - Temporal.io Model Context Protocol server to list and describe workflows. `go` `server` `go install wricardo/temporal-mcp@latest`
+- [**tenderned-mcp**](https://github.com/jeroensmink98/tenderned-mcp) 📘 🏠 - a POC Tenderned MCP server to fetch Tenderned data `typescript` `mcp` `server` `npm install jeroensmink98/tenderned-mcp`
+- [**test_mcp_server**](https://github.com/heat1024/test_mcp_server) 🐹 🏠 - MCP server for test (Go-based) `go` `mcp` `server` `go install heat1024/test_mcp_server@latest`
+- [**test_MCPServer**](https://github.com/Cavumnigrum/test_MCPServer) 🏠 - Test MCP server that can do several things `mcp` `server` `git clone https://github.com/Cavumnigrum/test_MCPServer`
+- [**tsp-mcp-server**](https://github.com/omeletJK/tsp-mcp-server) 📜 🏠 - A Model Context Protocol server for solving Traveling Salesman Problem (TSP) `javascript` `server` `npm install omeletJK/tsp-mcp-server`
+- [**test-mcp**](https://github.com/287852793/test-mcp) 🏠 - test mcp servers and tokens used `html` `mcp` `server` `git clone https://github.com/287852793/test-mcp`
+- [**test-mcp**](https://github.com/christinemasters/test-mcp) 🏠 - Test mcp server `mcp` `server` `git clone https://github.com/christinemasters/test-mcp`
+- [**test-mcp-server**](https://github.com/287852793/test-mcp-server) 🏠 - test mcp server develop with typescript `mcp` `server` `git clone https://github.com/287852793/test-mcp-server`
+- [**test-mcp-server**](https://github.com/gecBurton/test-mcp-server) 📘 🏠 - delete me (TypeScript-based) `typescript` `npm install gecBurton/test-mcp-server`
+- [**TestMcpServer**](https://github.com/maikmetzger/TestMcpServer) 🏠 - A Model Context Protocol server implementation providing mathematical operations through a standardized interface. Built with TypeScript and Node.js, this server demonstrates how to create and expose tools via the Model Context Protocol specification. `html` `server` `node` `git clone https://github.com/maikmetzger/TestMcpServer`
+- [**testai-mcp-server**](https://github.com/eax/testai-mcp-server) 📘 🏠 - testai-mcp-server (TypeScript-based) `typescript` `mcp` `server` `ai` `npm install eax/testai-mcp-server`
+- [**thailand-earthquake-mcp**](https://github.com/aekanundatascience/thailand-earthquake-mcp) 🏠 - MCP Server for Thailand Meteorological Department earthquake data - เซิร์ฟเวอร์ MCP สำหรับดึงข้อมูลแผ่นดินไหวจากกรมอุตุนิยมวิทยา `mcp` `server` `ai` `git clone https://github.com/aekanundatascience/thailand-earthquake-mcp`
+- [**thingsboard-mcp**](https://github.com/pophalea/thingsboard-mcp-server) 🏠 - MCP Server for Thingsboard `mcp` `server` `git clone https://github.com/pophalea/thingsboard-mcp-server`
+- [**thingsboard-mcp-server**](https://github.com/akashtalole/thingsboard-mcp-server) 🐍 🏠 - Thingsboard MCP Server `python` `mcp` `server` `pip install git+https://github.com/akashtalole/thingsboard-mcp-server`
+- [**thingsboard/thingsboard-mcp 🎖 🍎 🪟 🐧**](https://github.com/thingsboard/thingsboard-mcp) 🏠 - Natural language interface to your ThingsBoard IoT platform. `http` `git` `github` `ai` `llm`
+- [**think-tool-mcp**](https://github.com/monotykamary/think-tool-mcp) 📜 🏠 -  An MCP server implementing Anthropic's think tool `javascript` `mcp` `server` `npm install monotykamary/think-tool-mcp`
+- [**thinq-connect/thinqconnect-mcp 🎖**](https://github.com/thinq-connect/thinqconnect-mcp) 🏠 - Interact with LG ThinQ smart home devices and appliances through ThinQ Connect. `http` `git` `github`
+- [**Thirdweb**](https://github.com/thirdweb-dev/ai/tree/main/python/thirdweb-mcp) 🏠 - Read/write to over 2k blockchains, enabling data querying, contract analysis/deployment, and transaction execution, powered by Thirdweb `web` `http` `ai` `git` `github`
+- [**token-info-mcp**](https://github.com/Castrozan/token-info-mcp) 📜 🏠 - MCP server to check Betha's OAuth tokens `javascript` `mcp` `server` `auth` `oauth` `npm install Castrozan/token-info-mcp`
+- [**timewarrior-mcp**](https://github.com/MicroMichaelIE/timewarrior-mcp) 📘 🏠 - MCP Server for interacting with TimeWarrior `typescript` `mcp` `server` `npm install MicroMichaelIE/timewarrior-mcp`
+- [**Tldv**](https://gitlab.com/tldv/tldv-mcp-server) - Connect your AI agents to Google-Meet, Zoom & Microsoft Teams through tl;dv `http` `ai` `git` `gitlab`
+- [**Tmux**](https://github.com/nickgnd/tmux-mcp) 🏠 - Interact with your Tmux sessions, windows and pane, execute commands in tmux panes and retrieve result. `http` `git` `github`
+- [**TollboothLabs/ai-tool-optimizer**](https://github.com/TollboothLabs/ai-tool-optimizer) 🏠 - Reduce MCP tool description token costs through text schema distillation. `http` `ai` `git` `github`
+- [**Tommkruix/archprint 🍎 🐧**](https://github.com/Tommkruix/archprint) 🏠 - Report the architecture rules a TypeScript repo already follows, inferred from its import graph, with the evidence for each, and check whether a change breaks them. `http` `ai` `git` `github`
+- [**Tool Definition Quality Score (TDQS)**](https://github.com/glama-ai/tool-definition-quality-score) 🏠 `http` `ai` `git` `github`
+- [**top-mcp-servers**](https://github.com/djpapzin/top-mcp-servers) 🏠 - A curated collection of top Model Context Protocol (MCP) servers for enhancing development workflows in 2025 `mcp` `server` `git clone https://github.com/djpapzin/top-mcp-servers`
+- [**translate-server**](https://github.com/vlinr/translate-server) 📘 🏠 - 一个简单的翻译MCP Server，可以实现单文件或者目录翻译能力，仅支持JSON数据(JSON，JS，TS格式)，根据文件名称自动截取翻译的目标语言，完成自动化处理。 `typescript` `mcp` `server` `json` `npm install vlinr/translate-server`
+- [**u301-mcp**](https://github.com/tealight-uk/u301-mcp) 📜 🏠 - Effortlessly create clean, elegant links in bulk — powered by AI. `javascript` `mcp-server` `u301` `url-shortener` `ai` `npm install tealight-uk/u301-mcp`
+- [**transcript-manager-mcp**](https://github.com/lmarte17/transcript-manager-mcp) 📘 🏠 - Orchestrates several MCP servers to streamline my note-gathering process `typescript` `mcp` `server` `ml` `npm install lmarte17/transcript-manager-mcp`
+- [**try-mcp-2025**](https://github.com/ginpei/try-mcp-2025) 📜 🏠 - Node.js-based `javascript` `npm install ginpei/try-mcp-2025`
+- [**ujisati/anki-mcp**](https://github.com/ujisati/anki-mcp) 🏠 - Manage your Anki collection via AnkiConnect. `http` `git` `github`
+- [**ultimate-team-mcp-server**](https://github.com/msaelices/ultimate-team-mcp-server) 🐍 🏠 - FDU Utils (Python-based) `python` `pip install git+https://github.com/msaelices/ultimate-team-mcp-server`
+- [**Ultra**](https://github.com/ultramcp/ultra-plugins) 🏠 ☁️ - Remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards, all within that person's workspace permissions. `knowledge-base` `team-knowledge` `skills` `remote` `http` `https://www.ultramcp.com/mcp`
+- [**untapped-mcp**](https://github.com/etoxin/untapped-mcp) 📘 🏠 - A Untapped MCP server to be used with claude. `typescript` `mcp` `server` `npm install etoxin/untapped-mcp`
+- [**vault-mcp-server**](https://github.com/mschuchard/vault-mcp-server) 🐍 🏠 - The third-party FOSS MCP server for Vault `python` `mcp` `mcp-server` `vault` `vault-plugin` `pip install git+https://github.com/mschuchard/vault-mcp-server`
+- [**uupt-mcp-freight-server**](https://github.com/uupt-mcp/uupt-mcp-freight-server) 🐍 🏠 - Python-based `python` `pip install git+https://github.com/uupt-mcp/uupt-mcp-freight-server`
+- [**vc-mcp**](https://github.com/prithviraj/vc-mcp) 🏠 - MCP Server for VidiCore `mcp` `server` `git clone https://github.com/prithviraj/vc-mcp`
+- [**vestige-mcp**](https://github.com/GoPlausible/vestige-mcp) 📘 🏠 - Vestige MCP Server implementation, Algorand batteries included! `typescript` `mcp` `server` `go` `npm install GoPlausible/vestige-mcp`
+- [**web-content-mcp**](https://github.com/hmalfee/web-content-mcp) 📘 🏠 - TypeScript-based `typescript` `npm install hmalfee/web-content-mcp`
+- [**vikunja-mcp**](https://github.com/AnthonyUtt/vikunja-mcp) 📘 🏠 - Basic MCP server for interacting with Vikunja to-do app `typescript` `mcp` `server` `npm install AnthonyUtt/vikunja-mcp`
+- [**VISO TRUST**](https://github.com/visotrust/viso-mcp-server) 🏠 - Access and manage your VISO TRUST third-party risk program directly through your AI assistant. `http` `ai` `git` `github`
+- [**vmSexed-mcp-server**](https://github.com/gediaogege/vmSexed-mcp-server) ☕ 🏠 - 性教育内容mcp服务 (Java-based) `java` `mcp` `git clone https://github.com/gediaogege/vmSexed-mcp-server`
+- [**website**](https://github.com/aimcp/website) 📘 🏠 - The portal for aimcp `typescript` `ai` `awesome` `collection` `mcp` `git clone https://github.com/aimcp/website`
+- [**WeiWanMcpServer**](https://github.com/WeiWan5675/WeiWanMcpServer) 🐍 🏠 - 私人McpServer (Python-based) `python` `mcp` `server` `pip install git+https://github.com/WeiWan5675/WeiWanMcpServer`
+- [**when2meet-mcp**](https://github.com/joyce-yuan/when2meet-mcp) 📜 🏠 - This is a Model Context Protocol (MCP) server that provides integration with When2Meet. It allows users to specify availability in natural language, and for LLMs to fill out their when2meet in their place. `javascript` `mcp` `server` `ai` `llm` `npm install joyce-yuan/when2meet-mcp`
+- [**voxta-mcp**](https://github.com/vega-holdings/voxta-mcp) 🔷 🏠 - Voxta provider that enables communication with Model Context Protocol (MCP) servers `c#` `mcp` `server` `git clone https://github.com/vega-holdings/voxta-mcp`
+- [**wanaku-ai/wanaku**](https://github.com/wanaku-ai/wanaku) 🏠 - Wanaku MCP router: an extensible routing engine for integrating enterprise systems with AI agents. `http` `ai` `git` `github`
+- [**wangkuangkuang/jev-mcp-server 🍎 🪟 🐧**](https://github.com/wangkuangkuang/jev-mcp-server) 🏠 - Typed judgments from TypeSafe Jev: calibrated choice and score questions, A/B comparison, claim-vs-evidence verification and batch classification. `http` `ai` `git` `github`
+- [**web-monitor-mcp-safepoint**](https://github.com/co0ontty/web-monitor-mcp-safepoint) 🏠 - The mcp server for safepoint web monitor `mcp` `server` `web` `git clone https://github.com/co0ontty/web-monitor-mcp-safepoint`
+- [**Webex**](https://github.com/Kashyap-AI-ML-Solutions/webex-messaging-mcp-server) 🏠 - A Model Context Protocol (MCP) server that provides AI assistants with comprehensive access to Cisco Webex messaging capabilities. `web` `http` `ai` `ml` `git`
+- [**weekly-report-mcp**](https://github.com/kaneyxx/weekly-report-mcp) 🐍 🏠 - An MCP server that checks weekly report submissions in a Google Sheet `python` `mcp` `server` `go` `pip install git+https://github.com/kaneyxx/weekly-report-mcp`
+- [**Willi MaKo Knowledge Service**](https://mcp.stromhaltig.de) - A knowledge service for Germany's complex Energy Market Communications (MaKo) regulations. `http`
+- [**wishfinity/wishfinity-mcp-plusw**](https://github.com/wishfinity/wishfinity-mcp-plusw) 🏠 - Save product URLs from any store to a universal wishlist. `http` `git` `github`
+- [**workout_mcp_server**](https://github.com/ipdelete/workout_mcp_server) 🐍 🏠 - MCP Server for workout info `python` `mcp` `server` `pip install git+https://github.com/ipdelete/workout_mcp_server`
+- [**yourls-mcp**](https://github.com/kesslerio/yourls-mcp) 📜 🏠 - Model Control Protocol (MCP) server for YOURLS URL shortening integration with Claude Desktop `javascript` `mcp` `server` `npm install kesslerio/yourls-mcp`
+- [**zemcp**](https://github.com/aziouiz/zemcp) 📜 🏠 - a collection of zero effort MCP servers `javascript` `mcp` `server` `npm install aziouiz/zemcp`
+- [**zk-mcp**](https://github.com/koei-kaji/zk-mcp) 🐍 🏠 - MCP server for zk (Python-based) `python` `mcp` `server` `pip install git+https://github.com/koei-kaji/zk-mcp`
+- [**Oxen-MCP**](https://github.com/Eric-Laurence/Oxen-MCP) 🐍 🏠 - Oxen MCP server (Python-based) `python` `mcp` `server` `pip install git+https://github.com/Eric-Laurence/Oxen-MCP`
+- [**wof-utilization-mcp-server**](https://github.com/iste2/wof-utilization-mcp-serverr) 🔷 🏠 - A mcp server that knows the current utilization of WOF gyms `c#` `mcp` `server` `git clone https://github.com/iste2/wof-utilization-mcp-serverr`
+- [**wordhippo-mcp-server**](https://github.com/clareliguori/wordhippo-mcp-server) 🐍 🏠 - Thesaurus MCP server that scrapes WordHippo `python` `mcp` `server` `pip install git+https://github.com/clareliguori/wordhippo-mcp-server`
+- [**wordware-mcp**](https://github.com/yuhuangou/wordware-mcp) 📜 🏠 - Local MCP server for running Wordware apps `javascript` `mcp` `server` `npm install yuhuangou/wordware-mcp`
+- [**wp-mcp**](https://github.com/hafizrahman/wp-mcp) 📘 🏠 - An MCP server exploration `typescript` `mcp` `server` `npm install hafizrahman/wp-mcp`
+- [**workflows-mcp-server**](https://github.com/popand/workflows-mcp-server) 📜 🏠 - A server that provides an integration through both direct REST endpoints and Model Context Protocol (MCP) integration to a workflow engine. `javascript` `mcp` `server` `rest` `npm install popand/workflows-mcp-server`
+- [**writers-muse-mcp**](https://github.com/bmmunga/writers-muse-mcp) 🏠 - An MCP server that analyses a writer’s style and generates a blog post. `mcp` `server` `git clone https://github.com/bmmunga/writers-muse-mcp`
+- [**xcsimctl**](https://github.com/nzrsky/simctl-mcp-server) 🏠 - 🍎 Manage Xcode simulators. `http` `git` `github`
+- [**xctools**](https://github.com/nzrsky/xctools-mcp-server) 🏠 - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild. `http` `git` `github`
+- [**yfinance-mcp**](https://github.com/flipthedog/yfinance-mcp) 🏠 - A Python MCP Server for yfinance `mcp` `server` `python` `git clone https://github.com/flipthedog/yfinance-mcp`
+- [**Zapier**](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly. `api` `http` `ai`
+- [**zerobounce-mcp-server**](https://github.com/avivshafir/zerobounce-mcp-server) 🐍 🏠 - zerobounce-mcp-server `python` `mcp` `server` `pip install git+https://github.com/avivshafir/zerobounce-mcp-server`
+- [**zerx-lab/FluxDown 🪟**](https://github.com/zerx-lab/FluxDown) 🏠 - Control the FluxDown multi-protocol download manager (HTTP, FTP, BitTorrent, HLS): add, list, pause, resume and remove downloads and manage queues. `http` `ai` `git` `github`
+- [**Zhonghao1995/agentic-swmm-workflow 🍎 🪟 🐧**](https://github.com/Zhonghao1995/agentic-swmm-workflow) 🏠 - EPA SWMM stormwater modelling workflow: model building, simulation runs, calibration, QGIS integration, climate scenarios and uncertainty analysis. `http` `ai` `git` `github`
+
+[← Previous](other.md)
+
+---
+
+[← Back to main list](../README.md)
