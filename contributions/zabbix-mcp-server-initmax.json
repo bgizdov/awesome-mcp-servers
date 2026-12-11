@@ -1,0 +1,33 @@
+{
+  "name": "Zabbix MCP Server by initMAX",
+  "description": "Self-hosted MCP server for the complete Zabbix API (Zabbix 5.0 to 8.0): hosts, items, triggers, problems, graphs, capacity forecasts and PDF reports, with OAuth 2.1 and read-only controls.",
+  "url": "https://github.com/initMAX/zabbix-mcp-server",
+  "category": "Monitoring",
+  "tags": [
+    "zabbix",
+    "monitoring",
+    "observability",
+    "self-hosted",
+    "oauth",
+    "http"
+  ],
+  "installation": [
+    {
+      "command": "git clone https://github.com/initMAX/zabbix-mcp-server.git && cd zabbix-mcp-server && sudo ./deploy/install.sh",
+      "type": "source"
+    }
+  ],
+  "author": {
+    "name": "initMAX s.r.o.",
+    "github": "initMAX"
+  },
+  "license": "AGPL-3.0",
+  "documentation": "https://github.com/initMAX/zabbix-mcp-server#readme",
+  "features": [
+    "250+ tools: one per Zabbix API method plus extensions for problems, graphs, anomaly detection, capacity forecasts and PDF reports",
+    "Several Zabbix servers behind one endpoint; Streamable HTTP, SSE and stdio",
+    "OAuth 2.1 and bearer tokens with scopes, read-only by default, admin web portal with an audit log"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-11"
+}
