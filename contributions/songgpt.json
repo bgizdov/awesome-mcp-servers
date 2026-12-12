@@ -1,0 +1,38 @@
+{
+  "name": "SongGPT",
+  "description": "Hearing-enabled remote Streamable HTTP MCP server (be.songgpt.com/mcp, 12 live tools) giving AI agents ears on any song (LUFS/true-peak, digital sizzle & muddiness forensics, BPM/key maps), Last-30% surgical repairs, Sovereign Archives with provenance receipts, track generation, and Remotion video blueprints.",
+  "url": "https://github.com/FlicLabs/songgpt-mcp",
+  "category": "Media",
+  "tags": [
+    "music",
+    "audio-forensics",
+    "ai-music",
+    "mastering",
+    "remotion",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http songgpt https://be.songgpt.com/mcp",
+      "package": "io.github.FlicLabs/songgpt",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "FlicLabs",
+    "github": "FlicLabs"
+  },
+  "license": "MIT",
+  "documentation": "https://songgpt.com",
+  "examples": [
+    "Analyze audio forensics (LUFS, true-peak, 5.5-11kHz sizzle, BPM/key, and section energy) on a song",
+    "Generate a track, run a Last-30% surgical repair, and export a Remotion video blueprint"
+  ],
+  "features": [
+    "Audio forensics analysis: LUFS/true-peak, digital sizzle, late-track muddiness, abrupt-cutoff detection, BPM/key & section maps",
+    "Last-30% surgical track repair and Sovereign Archive export with prompt lineage & provenance receipts",
+    "AI song generation, radio preset crafting, and Remotion video blueprint export"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-12"
+}
