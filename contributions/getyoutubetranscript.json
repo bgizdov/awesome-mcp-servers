@@ -1,0 +1,35 @@
+{
+  "name": "GetYouTubeTranscript",
+  "description": "Hosted remote MCP server for timestamped YouTube transcripts in any caption language the video has, plus YouTube search, video details, comments, channels and playlists. Add one URL and sign in with OAuth, or send an API key.",
+  "url": "https://getyoutubetranscript.com/youtube-mcp-server",
+  "category": "Media",
+  "tags": ["youtube", "transcripts", "captions", "video", "remote"],
+  "installation": [
+    {
+      "command": "https://getyoutubetranscript.com/api/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "GetYouTubeTranscript",
+    "github": "tubeagentkit"
+  },
+  "documentation": "https://getyoutubetranscript.com/youtube-mcp-server",
+  "examples": [
+    "Claude Code: claude mcp add --transport http getyoutubetranscript https://getyoutubetranscript.com/api/mcp",
+    "Setup guides for Claude, ChatGPT, Cursor and VS Code: https://getyoutubetranscript.com/youtube-mcp-server"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; GetYouTubeTranscript account (OAuth sign-in or API key)"
+  },
+  "features": [
+    "get_youtube_transcript: transcript with timestamps in any caption language the video has",
+    "get_transcript_languages: list a video's caption tracks",
+    "search_youtube: search videos and channels",
+    "get_video_details and get_video_comments",
+    "list_channel_videos, get_channel_latest_videos and list_playlist_videos",
+    "Listed in the official MCP Registry as com.getyoutubetranscript/youtube-transcript-and-youtube-search"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-12"
+}
