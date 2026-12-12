@@ -1,6 +1,6 @@
 # 💬 Communication MCP Servers
 
-343 servers, sorted by stars
+344 servers, sorted by stars
 
 - [**whatsapp-mcp**](https://github.com/lharries/whatsapp-mcp) 🐹 🏠 (⭐ 4.8k, 🍴 706, 🐛 70) - WhatsApp MCP server (Go-based) `go` `ai` `mcp` `whatsapp` `whatsapp-api` `go install lharries/whatsapp-mcp@latest`
 - [**mcp-server-chatsum**](https://github.com/chatmcp/mcp-server-chatsum) 📘 🏠 (⭐ 1k, 🍴 98, 🐛 7) - Query and Summarize your chat messages. `typescript` `chatbot` `chatsum` `mcp-server` `http` `npm install chatmcp/mcp-server-chatsum`
@@ -114,12 +114,12 @@
 - [**webhook-mcp**](https://github.com/noobnooc/webhook-mcp) 📜 🏠 (⭐ 1, 🍴 2) - A Model Context Protocol (MCP) server that sends webhook notifications when called. `web` `http` `git` `github` `javascript` `npm install noobnooc/webhook-mcp`
 - [**zed-slack-mcp**](https://github.com/semioz/zed-slack-mcp) 🦀 🏠 (⭐ 1, 🍴 1, 🐛 1) - Zed extension for Slack's MCP server. `rust` `mcp` `zed` `server` `cargo install --git https://github.com/semioz/zed-slack-mcp`
 - [**alertmcp**](https://github.com/kousunh/alertmcp) 🐍 🏠 (⭐ 1) - Python-based `http` `ai` `git` `github` `python` `pip install git+https://github.com/kousunh/alertmcp`
+- [**didlogic_mcp**](https://github.com/UserAd/didlogic_mcp) 🐍 🏠 (⭐ 1, 🍴 5, 🐛 3) - Python-based `python` `http` `git` `github` `pip install git+https://github.com/UserAd/didlogic_mcp`
+- [**langchain-mcp-chat-platform**](https://github.com/BilalAltundag/langchain-mcp-chat-platform) 🐍 🏠 (⭐ 1) - A versatile chat platform that integrates LangChain, custom MCP servers, and various AI models for enhanced chat capabilities. `python` `mcp` `server` `ai` `pip install git+https://github.com/BilalAltundag/langchain-mcp-chat-platform`
 - [**mcp-evolution-api**](https://github.com/genera-ai/mcp-evolution-api) 📘 🏠 📇 (⭐ 1) - MCP server for evolution api, the non official api for whatsapp `typescript` `mcp` `server` `api` `npm install genera-ai/mcp-evolution-api`
 - [**mcp-server-email**](https://github.com/CocaineCong/mcp-server-email) 🐹 🏠 (⭐ 1, 🍴 1) - mcp-server demo about send email by golang `go` `mcp` `server` `ai` `go install CocaineCong/mcp-server-email@latest`
 - [**plivo-mcp-server**](https://github.com/varunwahi-plivo/plivo-mcp-server) 🐍 🏠 📇 (⭐ 1) - Python-based `api` `http` `git` `github` `python` `pip install git+https://github.com/varunwahi-plivo/plivo-mcp-server`
 - [**whatsapp-mcp**](https://github.com/Escorza07/whatsapp-mcp) 🐍 🏠 (⭐ 1) - Python-based `http` `ml` `git` `github` `python` `pip install git+https://github.com/Escorza07/whatsapp-mcp`
-- [**didlogic_mcp**](https://github.com/UserAd/didlogic_mcp) 🐍 🏠 (⭐ 1, 🍴 5, 🐛 3) - Python-based `python` `http` `git` `github` `pip install git+https://github.com/UserAd/didlogic_mcp`
-- [**langchain-mcp-chat-platform**](https://github.com/BilalAltundag/langchain-mcp-chat-platform) 🐍 🏠 (⭐ 1) - A versatile chat platform that integrates LangChain, custom MCP servers, and various AI models for enhanced chat capabilities. `python` `mcp` `server` `ai` `pip install git+https://github.com/BilalAltundag/langchain-mcp-chat-platform`
 - [**feishu-bot-mcp-server**](https://github.com/loonghao/feishu-bot-mcp-server) 🐍 🏠 (⭐ 1, 🍴 1, 🐛 5) - A Python server implementation for Feishu (Lark) bot that follows the Model Context Protocol (MCP). This server provides a standardized interface for handling automated messaging and context-aware interactions within enterprise Feishu environments. `python` `mcp` `server` `pip install git+https://github.com/loonghao/feishu-bot-mcp-server`
 - [**mailpace-mcp**](https://github.com/mailpace/mailpace-mcp) 📘 🏠 (⭐ 1, 🍴 4, 🐛 4) - An Model Context Protocol (MCP) Server for Transactional Email Provider MailPace `typescript` `mcp` `server` `ai` `npm install mailpace/mailpace-mcp`
 - [**Carbon Voice<sup><sup>⭐</sup></sup>**](https://github.com/PhononX/cv-mcp-server) 🏠 - MCP Server that connects AI Agents to Carbon Voice. Create, manage, and interact with voice messages, conversations, direct messages, folders, voice memos, AI actions and more in Carbon Voice. `http` `ai` `git` `github`
@@ -248,6 +248,7 @@
 - [**mcp-server-email**](https://github.com/RKeelan/mcp-server-email) 🐍 🏠 - Give your AI assistant an email address `python` `ai` `pip install git+https://github.com/RKeelan/mcp-server-email`
 - [**mcp-server-discord-webhook**](https://github.com/shehdrbs123/mcp-server-discord-webhook) 📜 🏠 - Model Context Protocol server for sending messages via Discord webhooks `javascript` `server` `web` `npm install shehdrbs123/mcp-server-discord-webhook`
 - [**mcp-server-weixin**](https://github.com/jerryqx/mcp-server-weixin) ☕ 🏠 - mcp-server-weixin (Java-based) `java` `mcp` `server` `git clone https://github.com/jerryqx/mcp-server-weixin`
+- [**MCPMails**](https://github.com/FlicLabs/mcpmails-mcp) 🏠 - Remote Streamable HTTP MCP server (85+ tools) for sending real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, USPS Certified Mail + Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM street drops) and managing bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base Mainnet USDC. `physical-mail` `usps` `postcards` `certified-mail` `eddm` `claude mcp add --transport http mcpmails https://mcpmails.com/mcp`
 - [**Metaverse-Cloud/engagelab-email-mcp**](https://github.com/Metaverse-Cloud/engagelab-email-mcp) 🏠 - Send, receive, monitor and reply to email with thread context via EngageLab Email. `http` `ai` `git` `github` `email`
 - [**michaelrice/zendesk-mcp 🍎 🪟 🐧**](https://github.com/michaelrice/zendesk-mcp) 🏠 - Read and write Zendesk tickets, comments, views, macros, users, groups, organizations and time tracking, with optional Help Center and GitLab integration. `http` `ai` `git` `github` `gitlab`
 - [**MintMCP**](https://github.com/mintmcp/servers) 🏠 - MCP servers for Google Calendar, Gmail, Outlook Calendar, and Outlook. `http` `ai` `git` `github`
