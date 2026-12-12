@@ -3,13 +3,13 @@
 > A comprehensive, automatically curated collection of awesome MCP (Model Context Protocol) servers
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Total Servers](https://img.shields.io/badge/servers-10736-blue)
+![Total Servers](https://img.shields.io/badge/servers-10739-blue)
 ![Categories](https://img.shields.io/badge/categories-36-green)
-![GitHub Repos](https://img.shields.io/badge/github_repos-10630-purple)
+![GitHub Repos](https://img.shields.io/badge/github_repos-10632-purple)
 ![Total Stars](https://img.shields.io/badge/total_stars-407.8k-yellow)
-![Last Updated](https://img.shields.io/badge/updated-2026--12--11-orange)
+![Last Updated](https://img.shields.io/badge/updated-2026--12--12-orange)
 
-**10736** servers from **10630** GitHub repositories, sorted by stars and updated automatically.
+**10739** servers from **10632** GitHub repositories, sorted by stars and updated automatically.
 
 [Most Popular](#-most-popular) · [Categories](#-categories) · [Quick Start](#-quick-start) · [Recently Added](#-recently-added) · [Top by Category](#%EF%B8%8F-top-by-category) · [Contributing](#-contributing)
 
@@ -32,13 +32,13 @@
 
 | | | |
 |---|---|---|
-| [🤖 AI/ML](categories/ai-ml.md) · 263 | [💻 Developer Tools](categories/developer-tools.md) · 1310 | [🌐 Web Development](categories/web-development.md) · 130 |
+| [🤖 AI/ML](categories/ai-ml.md) · 263 | [💻 Developer Tools](categories/developer-tools.md) · 1311 | [🌐 Web Development](categories/web-development.md) · 130 |
 | [🧭 Browser Automation](categories/browser-automation.md) · 251 | [🔎 Search](categories/search.md) · 417 | [🗄️ Database](categories/database.md) · 417 |
 | [📈 Data & Analytics](categories/data-analytics.md) · 211 | [🔌 API](categories/api.md) · 141 | [🏗️ Cloud Platforms](categories/cloud-platforms.md) · 238 |
 | [⚙️ DevOps](categories/devops.md) · 235 | [📊 Monitoring](categories/monitoring.md) · 218 | [🔒 Security](categories/security.md) · 500 |
-| [💬 Communication](categories/communication.md) · 343 | [📅 Productivity](categories/productivity.md) · 544 | [🧠 Knowledge & Memory](categories/knowledge-memory.md) · 548 |
+| [💬 Communication](categories/communication.md) · 344 | [📅 Productivity](categories/productivity.md) · 544 | [🧠 Knowledge & Memory](categories/knowledge-memory.md) · 548 |
 | [📁 File Management](categories/file-management.md) · 203 | [💰 Finance](categories/finance.md) · 847 | [📣 Marketing](categories/marketing.md) · 252 |
-| [📱 Social Media](categories/social-media.md) · 183 | [🎬 Media](categories/media.md) · 410 | [🎨 Art & Culture](categories/art-culture.md) · 123 |
+| [📱 Social Media](categories/social-media.md) · 183 | [🎬 Media](categories/media.md) · 411 | [🎨 Art & Culture](categories/art-culture.md) · 123 |
 | [🎮 Gaming](categories/gaming.md) · 166 | [🔬 Science & Research](categories/science-research.md) · 211 | [🩺 Health](categories/health.md) · 102 |
 | [🗺️ Location & Maps](categories/location-maps.md) · 186 | [🚆 Travel & Logistics](categories/travel-logistics.md) · 143 | [🛒 E-Commerce](categories/e-commerce.md) · 97 |
 | [🏅 Sports](categories/sports.md) · 63 | [⚖️ Legal](categories/legal.md) · 64 | [🎓 Education](categories/education.md) · 57 |
@@ -68,6 +68,9 @@ Check each server's README for its exact command and settings. Review the code b
 
 ## 🆕 Recently Added
 
+- [**GetYouTubeTranscript**](https://getyoutubetranscript.com/youtube-mcp-server) - Hosted remote MCP server for timestamped YouTube transcripts in any caption language the video has,… `youtube` `transcripts` `captions` `video` `remote` `https://getyoutubetranscript.com/api/mcp`
+- [**LEGION EPOCH**](https://github.com/zerogemo/legion-epoch) 🏠 - Local-first meta-agent control plane for AI-agent fleet inventory, capability evidence, lifecycle… `agent-fleet` `governance` `observability` `evidence` `audit`
+- [**MCPMails**](https://github.com/FlicLabs/mcpmails-mcp) 🏠 - Remote Streamable HTTP MCP server (85+ tools) for sending real physical USPS mail (4x6/6x9 photo… `physical-mail` `usps` `postcards` `certified-mail` `eddm` `claude mcp add --transport http mcpmails https://mcpmails.com/mcp`
 - [**YPipe**](https://github.com/iunera/ypipe) 🏠 - Local-first AI platform by iunera that runs small local models and chains MCP tools, with bundled… `rag` `knowledge-graph` `local-llm` `pii-redaction` `self-hosted` `jbang --fresh ypipe@iunera/ypipe`
 - [**BeReach**](https://github.com/bereach-ai/bereach-claude-plugin) 🏠 ☁️ - Hosted remote MCP server for B2B prospecting: describe your ideal customer in one sentence, or… `sales` `lead-generation` `prospecting` `remote` `oauth` `https://mcp.bereach.ai/mcp`
 - [**Revenue Scout**](https://github.com/akii-technologies/revenue-scout-plugins) 🏠 ☁️ - Hosted MCP connector for finding public buying signals and reviewing source-linked sales leads from… `sales` `prospecting` `social-listening` `oauth` `remote` `https://revenuescout.ai/api/mcp`
@@ -80,9 +83,6 @@ Check each server's README for its exact command and settings. Review the code b
 - [**Robot Speed**](https://github.com/robot-speed/mcp) 🏠 ☁️ - SEO MCP server for agents: audit any website's SEO, get quick scores and keyword ideas, generate… `seo` `audit` `keywords` `content` `remote` `https://www.robot-speed.com/api/mcp`
 - [**Viewlify**](https://github.com/benjaminb10/viewlify-mcp) 🏠 ☁️ - Hosted remote MCP server for public TikTok data: find the TikTok videos that beat their creator's… `tiktok` `social-media` `analytics` `remote` `streamable-http` `https://viewlify.app/api/mcp`
 - [**Car Listing Check**](https://github.com/TRW123123/car-listing-check-mcp) 🏠 - Keyless remote MCP server that checks vehicle listing content you supply (title, description,… `automotive` `car-listings` `checklist` `remote-mcp` `claude mcp add --transport http car-listing-check https://mcp.aicarvideo.com/mcp`
-- [**Ironheights MCP**](https://github.com/Frank-Masciopinto/ironheights) 🏠 - Pre-install security checks for AI agent skills and MCP tools, served by the Ironheights CLI over… `security` `agent-skills` `prompt-injection` `supply-chain` `static-analysis` `npx -y ironheights mcp`
-- [**lake-gate**](https://github.com/getlake/lake-gate) 🏠 - Plan-approval gate for Claude Code and Cursor: the agent's plan is saved to the pull request, a… `plan-review` `approval` `human-in-the-loop` `claude-code` `hooks` `npx lake-gate init`
-- [**lake-meter**](https://github.com/getlake/lake-meter) 🏠 - Per-run cost cap for Claude Code: when a run reaches a cap you set (dollars, tokens or a share of… `cost` `budget` `claude-code` `hooks` `monitoring` `npx lake-meter init`
 
 ## 🗂️ Top by Category
 
@@ -186,7 +186,7 @@ Check each server's README for its exact command and settings. Review the code b
 - [**mcp-server-tree-sitter**](https://github.com/wrale/mcp-server-tree-sitter) 🐍 🏠 (⭐ 160, 🍴 21, 🐛 11) - MCP Server for Tree-sitter `python` `ai-assistant` `ast` `claude` `claude-ai` `pip install git+https://github.com/wrale/mcp-server-tree-sitter`
 - [**mcp-n8n-workflow-builder**](https://github.com/salacoste/mcp-n8n-workflow-builder) 📘 🏠 (⭐ 157, 🍴 45, 🐛 1) - MCP server for Claude / Cursor building n8n workflow `typescript` `mcp` `server` `npm install salacoste/mcp-n8n-workflow-builder`
 
-[See all 1310 →](categories/developer-tools.md)
+[See all 1311 →](categories/developer-tools.md)
 
 ### 🌐 Web Development
 
@@ -747,7 +747,7 @@ Check each server's README for its exact command and settings. Review the code b
 - [**protonmail-mcp**](https://github.com/amotivv/protonmail-mcp) 📜 🏠 (⭐ 16, 🍴 4, 🐛 1) - This MCP server provides email sending functionality using Protonmail's SMTP service. It allows both Claude Desktop and Cline VSCode extension to send emails on your behalf using your Protonmail credentials. `javascript` `mcp` `modelcontextprotocol` `protonmail` `server` `npm install amotivv/protonmail-mcp`
 - [**Gmail-mcp-server**](https://github.com/MaitreyaM/Gmail-mcp-server) 🐍 🏠 (⭐ 15, 🍴 5, 🐛 1) - A model context protocol server for your Gmail `python` `mcp` `server` `ai` `pip install git+https://github.com/MaitreyaM/Gmail-mcp-server`
 
-[See all 343 →](categories/communication.md)
+[See all 344 →](categories/communication.md)
 
 ### 📅 Productivity
 
@@ -1104,7 +1104,7 @@ Check each server's README for its exact command and settings. Review the code b
 - [**mcp_newsnow**](https://github.com/sligter/mcp_newsnow) 🐍 🏠 📇 (⭐ 28, 🍴 8, 🐛 3) - 一个基于 Model Context Protocol (MCP) 的新闻聚合服务器，通过 Newsnow API 提供多平台热点新闻和趋势话题。 `python` `mcp-server` `newsnow` `mcp` `api` `pip install git+https://github.com/sligter/mcp_newsnow`
 - [**mcp-veo2**](https://github.com/mario-andreschak/mcp-veo2) 📘 🏠 (⭐ 28, 🍴 18, 🐛 4) - MCP for Video- or Image-Generation with Google VEO2 `typescript` `ai` `image-generation` `mcp` `mcp-server` `npm install mario-andreschak/mcp-veo2`
 
-[See all 410 →](categories/media.md)
+[See all 411 →](categories/media.md)
 
 ### 🎨 Art & Culture
 
@@ -1939,4 +1939,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-*This awesome list was automatically generated and last updated on 2026-12-11T20:17:00.767Z.*
+*This awesome list was automatically generated and last updated on 2026-12-12T12:35:59.433Z.*
