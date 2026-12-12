@@ -1,0 +1,42 @@
+{
+  "name": "MCPMails",
+  "description": "Remote Streamable HTTP MCP server (85+ tools) for sending real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, USPS Certified Mail + Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM street drops) and managing bare-metal custom-domain email fleets with Stripe Checkout or HTTP x402 Base Mainnet USDC.",
+  "url": "https://github.com/FlicLabs/mcpmails-mcp",
+  "category": "Communication",
+  "tags": [
+    "physical-mail",
+    "usps",
+    "postcards",
+    "certified-mail",
+    "eddm",
+    "email",
+    "x402",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http mcpmails https://mcpmails.com/mcp",
+      "package": "com.mcpmails/mcpmails",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "FlicLabs",
+    "github": "FlicLabs"
+  },
+  "license": "MIT",
+  "documentation": "https://mcpmails.com/docs",
+  "examples": [
+    "Estimate pricing for a 6x9 photo postcard and USPS Certified Mail letter with Electronic Return Receipt",
+    "Look up USPS Every Door Direct Mail (EDDM) carrier routes by ZIP code"
+  ],
+  "features": [
+    "Zero-auth physical mail pricing quotes, USPS EDDM carrier route lookup, and $5 agent voucher dispatch",
+    "4x6 and 6x9 full-bleed photo postcards, First-Class letters, USPS Certified Mail with Electronic Return Receipt, MICR checks, bulk CSV, and EDDM drops",
+    "Autonomous settlement via HTTP x402 Base Mainnet USDC or Stripe Checkout",
+    "Tracked QR landing pages with real-time physical mail scan attribution",
+    "Bare-metal custom-domain agent email fleet provisioning and warmup monitoring"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-12"
+}
