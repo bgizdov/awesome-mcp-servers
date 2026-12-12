@@ -1,0 +1,36 @@
+{
+  "name": "LEGION EPOCH",
+  "description": "Local-first meta-agent control plane for AI-agent fleet inventory, capability evidence, lifecycle governance and tamper-evident audit verification via six read-only MCP tools.",
+  "url": "https://github.com/zerogemo/legion-epoch",
+  "category": "Developer Tools",
+  "tags": [
+    "agent-fleet",
+    "governance",
+    "observability",
+    "evidence",
+    "audit"
+  ],
+  "author": {
+    "name": "LEGION",
+    "github": "zerogemo"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/zerogemo/legion-epoch#readme",
+  "examples": [
+    "Local stdio MCP: clone the repository, configure an existing EPOCH installation, then run python3 mcp_server.py stdio. See MCPB_INSTALL.md for the one-click Linux bundle."
+  ],
+  "requirements": {
+    "python": ">=3.10",
+    "other": "Linux host with an existing LEGION EPOCH installation; systemd is used for host runtime observations."
+  },
+  "features": [
+    "Multi-root agent/project discovery with manifest-gated enrollment",
+    "Declared-versus-observed capability graph and evidence gaps",
+    "Runtime liveness kept separate from independent functional proof and verified outcomes",
+    "Archive and quarantine census with SQLite integrity checks",
+    "Append-only SHA-256 evidence ledger verification",
+    "Six read-only MCP tools over local stdio and loopback-only Streamable HTTP"
+  ],
+  "status": "beta",
+  "last_updated": "2026-12-12"
+}
