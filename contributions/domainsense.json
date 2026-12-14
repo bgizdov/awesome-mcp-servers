@@ -1,0 +1,43 @@
+{
+  "name": "DomainSense",
+  "description": "Zero-auth remote Streamable HTTP MCP server (8 tools) for domain intelligence: live IANA RDAP and DNS-over-HTTPS lookups, side-by-side domain comparison, a 1,435+ delegated TLD atlas with per-extension IANA records, and Verisign DNIB domain market statistics.",
+  "url": "https://github.com/FlicLabs/domainsense-mcp",
+  "category": "Search",
+  "tags": [
+    "domains",
+    "dns",
+    "rdap",
+    "tld",
+    "iana",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http domainsense https://domainsense.org/mcp",
+      "package": "org.domainsense/domainsense",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "FlicLabs",
+    "github": "FlicLabs"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/FlicLabs/domainsense-mcp#readme",
+  "examples": [
+    "Look up registration, DNS and HTTPS status for example.com",
+    "Compare two candidate domains and get IANA details for the .ai extension"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Live IANA RDAP registration lookups and DNS-over-HTTPS checks",
+    "Side-by-side domain comparison",
+    "Search and inspect 1,435+ delegated IANA TLDs",
+    "Verisign DNIB quarterly domain market statistics"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-13"
+}
