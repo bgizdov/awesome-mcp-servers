@@ -1,0 +1,35 @@
+{
+  "name": "12happy MCP",
+  "description": "Uptime monitoring over MCP: list, create, pause and resume monitors, read incidents, and manage status pages and maintenance windows in a 12happy account.",
+  "url": "https://github.com/12happyhq/12happy-mcp",
+  "category": "Monitoring",
+  "tags": ["uptime", "monitoring", "incidents", "status-page"],
+  "installation": [
+    {
+      "command": "npx -y 12happy-mcp",
+      "package": "12happy-mcp",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "12happy",
+    "github": "12happyhq"
+  },
+  "license": "MIT",
+  "documentation": "https://www.12hpy.com/mcp",
+  "examples": [
+    "Claude Code: claude mcp add 12happy -e TWELVEHAPPY_API_KEY=<key> -- npx -y 12happy-mcp"
+  ],
+  "requirements": {
+    "node": ">=20.0.0",
+    "other": "A 12happy API key in TWELVEHAPPY_API_KEY (the Free plan includes one). A key with only read scopes can't change anything."
+  },
+  "features": [
+    "List, create, pause and resume monitors",
+    "Read incidents and monitor status",
+    "Manage status pages and maintenance windows",
+    "Read-only tools are marked; delete_monitor is marked destructive"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-14"
+}
