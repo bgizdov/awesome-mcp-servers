@@ -1,9 +1,14 @@
 {
   "name": "12happy MCP",
-  "description": "Uptime monitoring over MCP: list, create, pause and resume monitors, read incidents, and manage status pages and maintenance windows in a 12happy account.",
+  "description": "Uptime monitoring over MCP: list, create, update, pause and resume monitors, read uptime reports and incidents, run checks, and start maintenance windows in a 12happy account.",
   "url": "https://github.com/12happyhq/12happy-mcp",
   "category": "Monitoring",
-  "tags": ["uptime", "monitoring", "incidents", "status-page"],
+  "tags": [
+    "uptime",
+    "monitoring",
+    "incidents",
+    "heartbeat"
+  ],
   "installation": [
     {
       "command": "npx -y 12happy-mcp",
@@ -25,9 +30,10 @@
     "other": "A 12happy API key in TWELVEHAPPY_API_KEY (the Free plan includes one). A key with only read scopes can't change anything."
   },
   "features": [
-    "List, create, pause and resume monitors",
-    "Read incidents and monitor status",
-    "Manage status pages and maintenance windows",
+    "List, create, update, pause, resume and delete monitors (HTTP, keyword, ping, DNS, SSL, TCP, heartbeat)",
+    "Uptime % and p50/p95/p99 response time reports",
+    "List and acknowledge incidents",
+    "Start maintenance windows and set which channels a monitor alerts",
     "Read-only tools are marked; delete_monitor is marked destructive"
   ],
   "status": "stable",
