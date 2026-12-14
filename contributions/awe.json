@@ -1,0 +1,50 @@
+{
+  "name": "awe",
+  "description": "Personal assistant MCP with memory, calendar, mail, files, reminders, and browser errands on your computer. Hosted Streamable HTTP with OAuth.",
+  "url": "https://github.com/awehq/awe-mcp",
+  "category": "Productivity",
+  "tags": [
+    "personal-assistant",
+    "memory",
+    "calendar",
+    "mail",
+    "files",
+    "browser",
+    "remote",
+    "oauth",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "https://mcp.awe.run/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http awe https://mcp.awe.run/mcp",
+      "type": "claude-code"
+    }
+  ],
+  "author": {
+    "name": "awe",
+    "github": "awehq"
+  },
+  "license": "MIT",
+  "documentation": "https://awe.run/mcp/",
+  "examples": [
+    "What's on my calendar tomorrow?",
+    "What do you remember about my preferred airline?",
+    "Download last month's invoice from my account"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP and OAuth support; awe account"
+  },
+  "features": [
+    "Personal memory search and updates",
+    "Calendar and reminders",
+    "Mail with confirmation gates for sends",
+    "Local files",
+    "Browser errands on the user's computer"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-14"
+}
