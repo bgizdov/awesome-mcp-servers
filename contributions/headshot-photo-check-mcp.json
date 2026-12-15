@@ -1,0 +1,42 @@
+{
+  "name": "Headshot Photo Check",
+  "description": "Keyless remote MCP server for technical checks and crop recommendations for professional profile and application photos: resolution, aspect ratio, lighting, contrast, color balance, coarse blur and background, with a 0-100 score and prioritised tips.",
+  "url": "https://github.com/TRW123123/bewerbungsfoto-check-mcp",
+  "category": "Media",
+  "tags": [
+    "image-quality",
+    "photo",
+    "headshot",
+    "remote-mcp"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http headshot-photo-check https://mcp.profilfoto-ki.de/mcp",
+      "package": "https://mcp.profilfoto-ki.de/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "profilfoto-ki.de (Safak Tepecik)",
+    "github": "TRW123123"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/TRW123123/bewerbungsfoto-check-mcp#readme",
+  "examples": [
+    "Hosted endpoint: https://mcp.profilfoto-ki.de/mcp (Streamable HTTP, no account or API key)",
+    "get_headshot_photo_requirements {\"target\":\"linkedin\"} -> 1:1 crop, 600 x 800 px digital, 1200 x 1600 px print, checklist",
+    "check_headshot_photo {\"image_url\":\"https://...\",\"target\":\"linkedin\"} -> overall_score, verdict, per-criterion status and tips, crop recommendations"
+  ],
+  "requirements": {
+    "other": "An MCP client with remote Streamable HTTP support; no API key"
+  },
+  "features": [
+    "Two read-only tools: check_headshot_photo and get_headshot_photo_requirements",
+    "Image via public HTTPS URL or base64 (JPEG, PNG, WebP, up to 8 MB)",
+    "Crop recommendations for LinkedIn, XING and job applications",
+    "No face recognition, biometric identification or personal-attribute judgments; images are not stored",
+    "Published in the official MCP Registry as de.profilfoto-ki/headshot-check"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-15"
+}
