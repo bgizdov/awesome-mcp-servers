@@ -1,0 +1,40 @@
+{
+  "name": "Moltskin Browser",
+  "description": "Operate local Chromium profiles independently to inspect forms and compare browser sessions across test users.",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "category": "Browser Automation",
+  "tags": [
+    "chromium",
+    "browser-automation",
+    "testing",
+    "python",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "pip install moltskin",
+      "package": "moltskin",
+      "type": "pip"
+    }
+  ],
+  "author": {
+    "name": "Orlando Liu",
+    "github": "yushui2022"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/yushui2022/Moltskin-Browser#2-mcp-server-moltskin-mcp",
+  "examples": [
+    "claude mcp add moltskin -- uvx --from moltskin moltskin-mcp"
+  ],
+  "requirements": {
+    "python": ">=3.11",
+    "other": "A running local Moltskin service. The example command uses uv."
+  },
+  "features": [
+    "Isolated persistent browser profiles",
+    "Page snapshots and screenshots",
+    "Form input and navigation"
+  ],
+  "status": "beta",
+  "last_updated": "2026-12-15"
+}
