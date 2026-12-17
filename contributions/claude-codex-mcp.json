@@ -1,0 +1,42 @@
+{
+  "name": "Claude × Codex MCP",
+  "description": "Local stdio bridge from Claude Code, Claude Desktop or any MCP client to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key). Windows only.",
+  "url": "https://github.com/x0doit/claude-codex-mcp",
+  "category": "Media",
+  "tags": [
+    "image-generation",
+    "codex",
+    "claude",
+    "animation",
+    "windows"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add claude-codex --scope user -- npx -y github:x0doit/claude-codex-mcp",
+      "package": "github:x0doit/claude-codex-mcp",
+      "type": "npx"
+    }
+  ],
+  "author": {
+    "name": "Daniel Chepela (x0doit)",
+    "github": "x0doit"
+  },
+  "license": "Apache-2.0",
+  "documentation": "https://github.com/x0doit/claude-codex-mcp#readme",
+  "examples": [
+    "image {\"prompt\":\"transparent 3D sticker of an axolotl astronaut\",\"transparent\":true,\"save_to\":\"assets/axolotl.png\"}",
+    "send {\"message\":\"Review this plan and point out risks\"} -> Codex answer as a second opinion"
+  ],
+  "requirements": {
+    "node": ">=18.0.0",
+    "other": "Windows 10/11 and the OpenAI Codex desktop app signed in with a ChatGPT account"
+  },
+  "features": [
+    "image tool: generate or edit raster images, verified alpha, clean-up, trim and checkerboard preview",
+    "send tool: second opinions, delegated tasks, GIF/APNG/WebP animations",
+    "wait, read, chats, archive and stop tools for managing Codex chats",
+    "Zero dependencies, plain Node.js, no OpenAI API key"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-18"
+}
