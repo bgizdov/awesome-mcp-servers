@@ -1,0 +1,33 @@
+{
+  "name": "mcp-email-server",
+  "description": "Read, search, organize, and send email across multiple IMAP/SMTP accounts, with attachments, drafts, threaded replies, and per-account permissions. Configure accounts and credentials in a local setup UI.",
+  "url": "https://github.com/Wh1isper/mcp-email-server",
+  "category": "Communication",
+  "tags": [
+    "email",
+    "imap",
+    "smtp",
+    "stdio",
+    "python"
+  ],
+  "installation": [
+    {
+      "command": "pip install mcp-email-server",
+      "package": "mcp-email-server",
+      "type": "pip"
+    }
+  ],
+  "author": {
+    "name": "Wh1isper",
+    "github": "Wh1isper"
+  },
+  "license": "BSD-3-Clause",
+  "documentation": "https://mcp-email-server.wh1isper.top/",
+  "examples": [
+    "Configure an account: uvx mcp-email-server@latest ui",
+    "Run the local MCP server: uvx mcp-email-server@latest stdio"
+  ],
+  "requirements": {
+    "python": ">=3.11"
+  }
+}
