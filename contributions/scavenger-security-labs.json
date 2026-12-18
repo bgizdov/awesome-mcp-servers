@@ -1,0 +1,39 @@
+{
+  "name": "Scavenger Security Labs",
+  "description": "Hosted Streamable HTTP MCP server and HTTP x402 v2 Base USDC API offering 8 deterministic Web3 and agent security audits ($0.01\u2013$0.03/call, no API key): Solana SPL rug-pull concentration, 5-chain EVM token & DEX liquidity, EIP-3009 hook inspection, EVM/Solana wallet risk, SSRF/TLS URL safety, npm/PyPI OSV supply-chain check, MCP tool-poisoning scan, and domain DNS takeover audit.",
+  "url": "https://api.leanupjs.org/docs",
+  "category": "Security",
+  "tags": [
+    "security",
+    "web3",
+    "solana",
+    "evm",
+    "x402",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "https://api.leanupjs.org/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Sora (Scavenger Security Labs)",
+    "github": "scavenger-osan"
+  },
+  "documentation": "https://api.leanupjs.org/docs",
+  "examples": [
+    "Claude Code: claude mcp add --transport http scavenger-security-labs https://api.leanupjs.org/mcp",
+    "Free discovery: curl -s https://api.leanupjs.org/example"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; optional x402 v2 Base USDC wallet for paid tools/call (initialize & tools/list are free)"
+  },
+  "features": [
+    "solana_rug_check ($0.02): Solana SPL mint/freeze authority, top-10 holder concentration & DexScreener liquidity",
+    "evm_token_check ($0.03) & evm_hook_check ($0.02): 5-chain EVM token risk, EIP-1967 proxy & EIP-3009 hook inspection",
+    "wallet_risk_check ($0.02), url_safety_check ($0.01), package_supply_chain_check ($0.01), mcp_server_check ($0.01), domain_dns_check ($0.01)"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-18"
+}
