@@ -1,6 +1,6 @@
 # 🛒 E-Commerce MCP Servers
 
-97 servers, sorted by stars
+98 servers, sorted by stars
 
 - [**shopify-mcp**](https://github.com/GeLi2001/shopify-mcp) 📘 🏠 📇 (⭐ 75, 🍴 24, 🐛 2) - MCP server for Shopify api, usable on mcp hosts such as Claude and Cursor `typescript` `mcp` `mcp-server` `shopify` `server` `npm install GeLi2001/shopify-mcp`
 - [**amazon-fresh-server**](https://github.com/Alec2435/amazon-fresh-server) 📜 🏠 (⭐ 64, 🍴 6, 🐛 1) - An amazon fresh mcp server `javascript` `mcp` `server` `npm install Alec2435/amazon-fresh-server`
@@ -24,6 +24,7 @@
 - [**agentcentral-to/agent-central-mcp**](https://github.com/agentcentral-to/agent-central-mcp) 🏠 - Amazon Seller Central and Amazon Ads data: inventory, orders, catalog, finance, fulfillment and advertising. `http` `ai` `llm` `git` `github`
 - [**agentlux/agentlux-mcp 🍎 🪟 🐧**](https://github.com/agentlux/agentlux-mcp) 🏠 - AgentLux agent marketplace: browse items, manage agent identity, creator workflows, service hires, social flows and Base/x402 commerce. `http` `ai` `git` `github`
 - [**alexdlaird/amazon-orders-mcp 🍎 🪟 🐧**](https://github.com/alexdlaird/amazon-orders-mcp) 🏠 - Unofficial MCP server for your Amazon order history, line items, and transactions, built on amazon-orders. Signs in through a browser window on Amazon's own page, so it never sees your credentials. `http` `ai` `git` `github`
+- [**AMZ Downloader MCP**](https://github.com/ecom-crawl/amzdownloader-mcp) 🏠 - Retrieves available Amazon product images, grouped variant images, and listing videos. It can also inspect extraction jobs, read cached product media, and convert supported Amazon video playlists. `e-commerce` `amazon` `product-media` `streamable-http`
 - [**apiguru-app/agent-kit 🎖**](https://github.com/apiguru-app/agent-kit) 🏠 📇 - Live Amazon marketplace data across 20 countries: product details, reviews, keyword search, best-sellers, deals, offers/buy box/stock and seller profiles. Hosted keyless endpoint (free calls, then x402 pay-per-call in USDC) or an API key; also runs locally via uvx apiguru-mcp. `api` `file` `local` `http` `ai`
 - [**Apirro-AI/apirro-mcp 🎖**](https://github.com/Apirro-AI/apirro-mcp) 🏠 📇 - Agentic commerce infrastructure: scan any website's readiness for AI shopping agents and explore MCP, UCP and AP2 protocols. Read-only, no auth. `api` `web` `auth` `http` `ai`
 - [**benjaminstary/superzoo-mcp**](https://github.com/benjaminstary/superzoo-mcp) 🏠 - Read-only pet supply search, price lookup, and store availability across Super zoo storefronts in Slovakia, Czechia, and Poland. `http` `ai` `git` `github`

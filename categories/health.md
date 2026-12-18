@@ -1,6 +1,6 @@
 # 🩺 Health MCP Servers
 
-102 servers, sorted by stars
+103 servers, sorted by stars
 
 - [**biomcp**](https://github.com/genomoncology/biomcp) 🐍 🏠 (⭐ 281, 🍴 41, 🐛 2) - BioMCP: Biomedical Model Context Protocol `database` `http` `llm` `git` `github` `pip install git+https://github.com/genomoncology/biomcp`
 - [**agentcare-mcp**](https://github.com/Kartha-AI/agentcare-mcp) 📜 🏠 (⭐ 79, 🍴 27, 🐛 8) - MCP Server for EMRs with FHIR `javascript` `mcp` `server` `npm install Kartha-AI/agentcare-mcp`
@@ -53,6 +53,7 @@
 - [**findsaunaplunge/mcp 🎖**](https://github.com/findsaunaplunge/mcp) 🏠 - Cold plunge, sauna and contrast-therapy venues across US metros, with dated temperatures and prices from each venue's own pages, plus city stats. `http` `ai` `git` `github`
 - [**forever-healthy/evipedia-mcp 🍎 🪟 🐧**](https://github.com/forever-healthy/evipedia-mcp) 🏠 - Search Evipedia's evidence-based reviews of health and longevity interventions, fetch conclusions and metadata with PMIDs, and suggest new interventions. `http` `ai` `git` `github`
 - [**fulcradynamics/fulcra-context-mcp**](https://github.com/fulcradynamics/fulcra-context-mcp) 🏠 📇 - Access personal health and biometric data (sleep stages, heart rate, HRV, glucose, workouts), calendar and location via the Fulcra Life API. `api` `http` `ai` `git` `github`
+- [**Health Vietnam**](https://github.com/healthvietnam/healthvietnam.com) 🏠 ☁️ - Zero-auth remote Streamable HTTP MCP server (5 read-only tools, 37 stateless WHO Asia-Pacific clinical calculators) paired with 5 installable clinical/nutrition SKILL.md agent skills, 41 browser-private web calculators, and a 15-language evidence-based health directory. `health` `medical` `nutrition` `clinical-calculators` `who-apac` `claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp`
 - [**healthchainai/HealthChain**](https://github.com/healthchainai/HealthChain) 🏠 - Typed FHIR tools: build, read, validate and code FHIR resources from a patient bundle, with terminology lookup and machine-readable validation reports. `http` `ai` `git` `github`
 - [**io.github.PhilipAD/health-export-mcp 🍎**](https://github.com/PhilipAD/health-export-mcp) 🏠 - Read-only, local-first queries of Apple Health metrics. `local` `http` `ai` `git` `github`
 - [**JamesANZ/medical-mcp**](https://github.com/JamesANZ/medical-mcp) 🏠 - Query medical information, drug databases, drug interactions and clinical guidelines. `database` `http` `git` `github`

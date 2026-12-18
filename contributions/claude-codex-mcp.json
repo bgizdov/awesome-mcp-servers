@@ -1,6 +1,6 @@
 {
   "name": "Claude × Codex MCP",
-  "description": "Local stdio bridge from Claude Code, Claude Desktop or any MCP client to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key). Windows only.",
+  "description": "Local stdio bridge from Claude Code, Claude Desktop or any MCP client to the OpenAI Codex desktop app: image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key). Windows, macOS or Linux.",
   "url": "https://github.com/x0doit/claude-codex-mcp",
   "category": "Media",
   "tags": [
@@ -29,7 +29,7 @@
   ],
   "requirements": {
     "node": ">=18.0.0",
-    "other": "Windows 10/11 and the OpenAI Codex desktop app signed in with a ChatGPT account"
+    "other": "Windows, macOS or Linux, and the OpenAI Codex desktop app signed in with a ChatGPT account"
   },
   "features": [
     "image tool: generate or edit raster images, verified alpha, clean-up, trim and checkerboard preview",

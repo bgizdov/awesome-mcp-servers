@@ -1,6 +1,6 @@
 # 📊 Monitoring MCP Servers
 
-218 servers, sorted by stars
+219 servers, sorted by stars
 
 - [**mcp-grafana**](https://github.com/grafana/mcp-grafana) 🐹 🏠 (⭐ 1.5k, 🍴 142, 🐛 32) - MCP server for Grafana `go` `mcp` `server` `http` `git` `go install grafana/mcp-grafana@latest`
 - [**sentry-mcp**](https://github.com/getsentry/sentry-mcp) 📘 🏠 (⭐ 335, 🍴 37, 🐛 44) - An MCP server for interacting with Sentry via LLMs. `typescript` `mcp-server` `tag-production` `mcp` `server` `npm install getsentry/sentry-mcp`
@@ -43,9 +43,9 @@
 - [**stdout-mcp-server**](https://github.com/amitdeshmukh/stdout-mcp-server) 📘 🏠 (⭐ 6, 🍴 5, 🐛 5) - An MCP server that any process can pipe stdout logs to including console logs from nodejs programs `typescript` `mcp` `server` `node` `npm install amitdeshmukh/stdout-mcp-server`
 - [**mcp-daemonize**](https://github.com/mackee/mcp-daemonize) 🐹 🏠 (⭐ 6, 🍴 2) - A Model Context Protocol server for seamless management and monitoring of long-running daemons via AI agents `go` `mcp` `mcp-server` `server` `ai` `go install mackee/mcp-daemonize@latest`
 - [**sentry-issues-mcp**](https://github.com/Leee62/sentry-issues-mcp) 📜 🏠 (⭐ 6, 🍴 2, 🐛 2) - Node.js-based `http` `llm` `git` `github` `javascript` `npm install Leee62/sentry-issues-mcp`
+- [**mcp-sumologic**](https://github.com/samwang0723/mcp-sumologic) 📘 🏠 (⭐ 5, 🍴 5, 🐛 3) - MCP server for Sumologic `typescript` `mcp` `server` `npm install samwang0723/mcp-sumologic`
 - [**mcp-server-splunk**](https://github.com/jkosik/mcp-server-splunk) 🐹 🏠 (⭐ 5, 🍴 2, 🐛 1) - MCP server for Splunk `http` `ml` `git` `github` `go` `go install jkosik/mcp-server-splunk@latest`
 - [**mcp-status-observer**](https://github.com/imprvhub/mcp-status-observer) 📘 🏠 (⭐ 5, 🍴 5, 🐛 1) - Model Context Protocol server for monitoring Operational Status of major digital platforms in Claude Desktop. `http` `git` `github` `monitoring` `typescript` `npm install imprvhub/mcp-status-observer`
-- [**mcp-sumologic**](https://github.com/samwang0723/mcp-sumologic) 📘 🏠 (⭐ 5, 🍴 5, 🐛 3) - MCP server for Sumologic `typescript` `mcp` `server` `npm install samwang0723/mcp-sumologic`
 - [**zabbix-ai-mcp**](https://github.com/kairogyn/zabbix-ai-mcp) 📜 🏠 (⭐ 5) - Node.js-based `javascript` `npm install kairogyn/zabbix-ai-mcp`
 - [**json-logs-mcp-server**](https://github.com/mfreeman451/json-logs-mcp-server) 🐍 🏠 (⭐ 4, 🍴 1, 🐛 1) - MCP server for Python JSON logs `python` `json` `logs` `mcp` `mcp-server` `pip install git+https://github.com/mfreeman451/json-logs-mcp-server`
 - [**mcp-server-axiom**](https://github.com/zed-extensions/mcp-server-axiom) 🦀 🏠 (⭐ 4, 🍴 3, 🐛 1) - An MCP server for Axiom `rust` `mcp` `server` `cargo install --git https://github.com/zed-extensions/mcp-server-axiom`
@@ -76,6 +76,7 @@
 - [**VictoriaMetrics**](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics) 🏠 📇 - Comprehensive integration with VictoriaMetrics APIs and documentation for monitoring, observability, and debugging tasks related to your VictoriaMetrics instances. `api` `http` `git` `github` `monitoring`
 - [**sslmon**](https://github.com/firesh/sslmon-mcp) 🏠 - Domain/HTTPS/SSL domain registration information and SSL certificate monitoring capabilities. Query domain registration and expiration information, and SSL certificate information and validity status for any domain. `http` `ai` `git` `github` `monitoring`
 - [**Sentry**](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) 🏠 - Sentry.io integration for error tracking and performance monitoring `http` `ai` `git` `github` `monitoring`
+- [**12happy MCP**](https://github.com/12happyhq/12happy-mcp) 🏠 - Uptime monitoring over MCP: list, create, update, pause and resume monitors, read uptime reports and incidents, run checks, and start maintenance windows in a 12happy account. `uptime` `monitoring` `incidents` `heartbeat` `npx -y 12happy-mcp`
 - [**A1-x-Tech/mcp-google-crux**](https://github.com/A1-x-Tech/mcp-google-crux) 🏠 - Google CrUX: real-user Core Web Vitals with mobile and desktop comparison and 40-week trends. `web` `http` `ai` `git` `github`
 - [**aayushmdesai/mcp-dotnet-diagnostics 🍎 🐧**](https://github.com/aayushmdesai/mcp-dotnet-diagnostics) 🏠 - Live .NET runtime diagnostics: find memory leaks, GC pressure, LOH fragmentation and thread starvation in any running .NET process without code changes. `http` `ai` `git` `github`
 - [**abhishekash/spanhound**](https://github.com/abhishekash/spanhound) 🏠 - Inspect local JSONL and OTLP JSON agent traces through MCP: failures, approvals, token usage, and run comparisons. uvx spanhound `local` `http` `json` `ai` `git`
@@ -127,7 +128,6 @@
 - [**HostTracker/mcp 🎖 #⃣**](https://github.com/HostTracker/mcp) 🏠 - Website uptime monitoring: instant HTTP, ping, port, DNS, WHOIS, blacklist and page-speed checks, plus monitors, webhooks, incidents and status pages. `web` `http` `ai` `git` `github`
 - [**hugoles/langfuse-mcp**](https://github.com/hugoles/langfuse-mcp) 🏠 📇 - Read access to the Langfuse Public API: traces, observations, sessions, scores, prompts, datasets, metrics, models, projects and comments. `api` `http` `ai` `git` `github`
 - [**igorolv/loki-mcp-server 🍎 🪟 🐧**](https://github.com/igorolv/loki-mcp-server) 🏠 - Read-only Grafana Loki (2.6.1 and 3.x) for agents: label and stream discovery, bounded LogQL pages, counts by label or time bucket, and log export; several stands per server. `http` `ai` `git` `github`
-- [**mcp-ocm**](https://github.com/judexzhu/mcp-ocm) 🐍 🏠 📇 - A comprehensive Model Control Protocol (MCP) server for Red Hat OpenShift Cluster Manager (OCM) API operations. This server provides 12 intelligent tools for cluster management, account operations, and infrastructure monitoring. `python` `mcp` `server` `api` `monitoring` `pip install git+https://github.com/judexzhu/mcp-ocm`
 - [**impact-mcp-server**](https://github.com/jalexspringer/impact-mcp-server) 📘 🏠 ☁️ - TypeScript-based `remote` `auth` `oauth` `http` `ml` `npm install jalexspringer/impact-mcp-server`
 - [**incu6us/loki-mcp-server 🏎 🍎 🪟 🐧**](https://github.com/incu6us/loki-mcp-server) 🏠 - Query Grafana Loki directly with a discovery-first workflow: labels, values, series and LogQL queries, without requiring Grafana. `http` `ai` `git` `github`
 - [**ingero-io/ingero 🏎**](https://github.com/ingero-io/ingero) 🏠 📇 - eBPF-based GPU causal observability agent with MCP server, providing AI assistants with causal chains explaining GPU latency from CUDA Runtime/Driver API tracing and host kernel event tracing. `api` `http` `ai` `git` `github`
@@ -150,6 +150,7 @@
 - [**magna-nz/tallybook 🏎 🍎 🪟 🐧**](https://github.com/magna-nz/tallybook) 🏠 - Local cost tracking for Claude Code and Codex sessions: spend by session, sub-agent and model, week-on-week comparisons, and findings with suggested patches. `local` `http` `ai` `git` `github`
 - [**mcp-amazon-cloudwatch-logs**](https://github.com/hyorimitsu/mcp-amazon-cloudwatch-logs) 📘 🏠 - A Model Context Protocol (MCP) server that enables AI assistants to interact with Amazon CloudWatch Logs through a standardized interface using AWS SDK. `typescript` `cloudwatch` `cloudwatch-logs` `mcp` `mcp-server` `npm install hyorimitsu/mcp-amazon-cloudwatch-logs`
 - [**mcp-sumologic**](https://github.com/greyaperez/mcp-sumologic) 📘 🏠 📇 - MCP Server for SumoLogic API `typescript` `mcp` `server` `api` `npm install greyaperez/mcp-sumologic`
+- [**mcp-ocm**](https://github.com/judexzhu/mcp-ocm) 🐍 🏠 📇 - A comprehensive Model Control Protocol (MCP) server for Red Hat OpenShift Cluster Manager (OCM) API operations. This server provides 12 intelligent tools for cluster management, account operations, and infrastructure monitoring. `python` `mcp` `server` `api` `monitoring` `pip install git+https://github.com/judexzhu/mcp-ocm`
 - [**mcp-pagerduty**](https://github.com/judexzhu/mcp-pagerduty) 🐍 🏠 - A Model Context Protocol (MCP) server that provides integration with PagerDuty for incident management and monitoring operations. `python` `mcp` `server` `monitoring` `pip install git+https://github.com/judexzhu/mcp-pagerduty`
 - [**mcp-prom-haskell**](https://github.com/drewstreib/mcp-prom-haskell) 🏠 - A sophisticated MCP server for Prometheus queries demonstrating advanced Haskell practices `haskell` `mcp` `server` `git clone https://github.com/drewstreib/mcp-prom-haskell`
 - [**mcp_pagerduty**](https://github.com/naveen09/mcp_pagerduty) 🐍 🏠 - An Model Context Protocol (MCP) server with PagerDuty support `http` `git` `github` `python` `mcp` `pip install git+https://github.com/naveen09/mcp_pagerduty`

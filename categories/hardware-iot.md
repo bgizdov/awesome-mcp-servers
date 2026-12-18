@@ -1,6 +1,6 @@
 # 📟 Hardware & IoT MCP Servers
 
-207 servers, sorted by stars
+208 servers, sorted by stars
 
 - [**Windows-MCP**](https://github.com/CursorTouch/Windows-MCP) 🐍 🏠 (⭐ 2.6k, 🍴 284, 🐛 3) - Lightweight MCP Server for Computer Use in Windows `python` `ai` `desktop` `mcp` `tools` `pip install git+https://github.com/CursorTouch/Windows-MCP`
 - [**apple-mcp**](https://github.com/Dhravya/apple-mcp) 📘 🏠 (⭐ 2.4k, 🍴 192, 🐛 8) - Collection of apple-native tools for the model context protocol. `typescript` `applescripts` `modelcontextprotocol` `npm install Dhravya/apple-mcp`
@@ -136,6 +136,7 @@
 - [**handsomejustin/mijia-control**](https://github.com/handsomejustin/mijia-control) 🏠 📇 - Control Xiaomi/Mijia smart home devices (lights, AC, heaters, robots, cameras), with a web dashboard, REST API, CLI, energy monitoring and automation rules. `api` `web` `rest` `http` `ai`
 - [**Harusame64/desktop-touch-mcp 🪟**](https://github.com/Harusame64/desktop-touch-mcp) 🏠 - Windows desktop automation with entity-based actions instead of coordinate clicks, using UIA, CDP, screenshots, keyboard, mouse, clipboard and terminal control. `http` `ai` `git` `github`
 - [**Homey**](https://github.com/pigmej/python-homey-mcp) 🏠 - Interact with Homey to control smart home system. Supports devices, flows, and zones. Contains a few goodies for better integrations with LLMs. `http` `ai` `llm` `git` `github`
+- [**HUMANOIDS.ORG**](https://github.com/FlicLabs/humanoids-mcp) 🏠 ☁️ - Zero-auth remote Streamable HTTP MCP server (36 tools) for the HUMANOIDS.ORG robotics database: 1,640 robotics companies, 66 humanoid robot dossiers, 1,619 datasheet-verified parts and SKUs, plus joint actuator, battery pack and wiring sizing calculators, BOM audits, and fleet ROI/TCO models. `robotics` `humanoid-robots` `hardware` `bom` `supply-chain` `claude mcp add --transport http humanoids https://humanoids.org/api/mcp`
 - [**Hutusion/dsh-cua 🪟**](https://github.com/Hutusion/dsh-cua) 🏠 - Windows computer-use MCP server with accessibility-first element actions and a skyshot text tree instead of screenshots; 19 tools, 12 of them read-only. A cross-session arbiter serializes concurrent agents and yields to the human when you are actually using the machine. pip install dsh-cua `http` `ai` `git` `github` `pip install dsh-cua``
 - [**Hybirdss/smartest-tv 🍎 🪟 🐧**](https://github.com/Hybirdss/smartest-tv) 🏠 - Control LG, Samsung, Android TV and Roku smart TVs: play Netflix, YouTube and Spotify content by name, cast URLs, scene presets and multi-TV sync. `http` `ai` `git` `github`
 - [**jacdac-mcp**](https://github.com/pelikhan/jacdac-mcp) 📘 🏠 - A MCP server for Jacdac `typescript` `mcp` `server` `npm install pelikhan/jacdac-mcp`

@@ -1,6 +1,6 @@
 # 🏅 Sports MCP Servers
 
-63 servers, sorted by stars
+64 servers, sorted by stars
 
 - [**strava-mcp**](https://github.com/r-huijts/strava-mcp) 📘 🏠 📇 (⭐ 131, 🍴 16, 🐛 4) - A Model Context Protocol (MCP) server that connects to Strava API, providing tools to access Strava data through LLMs `typescript` `mcp` `server` `api` `llm` `npm install r-huijts/strava-mcp`
 - [**fantasy-pl-mcp**](https://github.com/rishijatia/fantasy-pl-mcp) 🐍 🏠 (⭐ 55, 🍴 17, 🐛 1) - Fantasy Premier League MCP Server `python` `mcp` `server` `pip install git+https://github.com/rishijatia/fantasy-pl-mcp`
@@ -57,6 +57,7 @@
 - [**RobSpectre/mvf1**](https://github.com/RobSpectre/mvf1) 🏠 - Control MultiViewer, an app for watching motorsports like Formula 1, World Endurance Championship and IndyCar. `http` `git` `github`
 - [**seang1121/sports-betting-mcp 🍎 🪟 🐧**](https://github.com/seang1121/sports-betting-mcp) 🏠 - Sports betting picks, odds, injuries and line movement for NBA, NHL, NCAAB and MLB, with visual bet slip cards showing edges. `http` `ai` `ml` `git` `github`
 - [**slaat/garmin-connect-workouts-mcp**](https://github.com/slaat/garmin-connect-workouts-mcp) 🏠 - Create structured Garmin Connect workouts from natural language: pace, HR, power and cadence targets, repeat blocks, swim strokes and pool lengths. `http` `ai` `git` `github`
+- [**SportsDataHQ**](https://github.com/sports-data-hq/sports-data-mcp-server) 🏠 - Hosted remote MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings. OAuth sign-in or API key, free credits every month. `sports` `stats` `play-by-play` `remote-mcp` `claude mcp add --transport http sportsdatahq https://mcp.sportsdatahq.com/mcp`
 - [**strava-mcp**](https://github.com/rmarescu/strava-mcp) 📜 🏠 📇 - A Model Context Protocol (MCP) server implementation for Strava API `javascript` `mcp` `server` `api` `npm install rmarescu/strava-mcp`
 - [**TheRundown/data-mcp 🎖**](https://github.com/TheRundown/data-mcp) 🏠 - Read-only TheRundown data for sports, markets, affiliates, events, futures and open main-line odds. `http` `ai` `git` `github`
 - [**touchlinewire/touchlinewire-mcp 🎖 🍎 🪟 🐧**](https://github.com/touchlinewire/touchlinewire-mcp) 🏠 - Zero-auth Fantasy Premier League (FPL) expected minutes, captaincy picks, differentials & transfer trends, plus Premier League predicted starting XIs, injuries, referees, match reports and standings. `auth` `http` `ai` `git` `github`
