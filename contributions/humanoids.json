@@ -1,0 +1,44 @@
+{
+  "name": "HUMANOIDS.ORG",
+  "description": "Zero-auth remote Streamable HTTP MCP server (36 tools) for the HUMANOIDS.ORG robotics database: 1,640 robotics companies, 66 humanoid robot dossiers, 1,619 datasheet-verified parts and SKUs, plus joint actuator, battery pack and wiring sizing calculators, BOM audits, and fleet ROI/TCO models.",
+  "url": "https://github.com/FlicLabs/humanoids-mcp",
+  "category": "Hardware & IoT",
+  "tags": [
+    "robotics",
+    "humanoid-robots",
+    "hardware",
+    "bom",
+    "supply-chain",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http humanoids https://humanoids.org/api/mcp",
+      "package": "io.github.FlicLabs/humanoids",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "FlicLabs",
+    "github": "FlicLabs"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/FlicLabs/humanoids-mcp#readme",
+  "examples": [
+    "Compare Tesla Optimus and Figure 02 with sourced specs",
+    "Size a joint actuator and battery pack for a 24-DoF humanoid and audit the BOM"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Search 1,640 robotics companies and 66 humanoid robot dossiers",
+    "Look up 1,619 datasheet-verified parts and find alternatives",
+    "Joint actuator, battery pack, wiring/bus and backlash sizing calculators",
+    "BOM audit plus fleet ROI and TCO models",
+    "Robotics deployments, benchmarks, policy standards and events"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-13"
+}
