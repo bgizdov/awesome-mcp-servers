@@ -1,7 +1,7 @@
 {
   "name": "DC Hub",
   "description": "Data center and energy intelligence over remote MCP: grid power availability, energy prices, interconnection queues, fiber and site analysis, plus the Data Center Power Index (DCPI), a daily score of grid power availability across 300+ markets. An API key is optional.",
-  "url": "https://github.com/azmartone67/dchub-mcp-server",
+  "url": "https://gitlab.com/azmartone671/dchub-mcp-server",
   "category": "Other",
   "tags": [
     "data-center",
