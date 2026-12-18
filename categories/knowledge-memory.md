@@ -1,6 +1,6 @@
 # 🧠 Knowledge & Memory MCP Servers
 
-548 servers, sorted by stars
+549 servers, sorted by stars
 
 - [**deepwiki-mcp**](https://github.com/regenrek/deepwiki-mcp) 📘 🏠 (⭐ 983, 🍴 56, 🐛 5) - 📖 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other Code Editors `http` `ai` `llm` `git` `github` `npm install regenrek/deepwiki-mcp`
 - [**memory-bank-mcp**](https://github.com/alioshr/memory-bank-mcp) 📘 🏠 (⭐ 649, 🍴 62, 🐛 12) - A Model Context Protocol (MCP) server implementation for remote memory bank management, inspired by Cline Memory Bank. `typescript` `antrophic` `claude` `cline` `cline-memory-bank` `npm install alioshr/memory-bank-mcp`
@@ -228,6 +228,7 @@
 - [**edobusy/agenthold 🍎 🪟 🐧**](https://github.com/edobusy/agenthold) 🏠 - Shared versioned state store with optimistic concurrency control for coordinating concurrent agents, plus SQLite-backed claim/release locks and an audit log. `http` `sqlite` `ai` `git` `github`
 - [**eidetic-works/nucleus-mcp**](https://github.com/eidetic-works/nucleus-mcp) 🏠 - Persistent memory and execution context MCP server for AI IDEs, with local-first project memory and governance tools. `local` `http` `ai` `git` `github`
 - [**elvismdev/mem0-mcp-selfhosted 🍎 🪟 🐧**](https://github.com/elvismdev/mem0-mcp-selfhosted) 🏠 - Self-hosted mem0 for Claude Code: Qdrant vector search, Neo4j knowledge graph, Ollama embeddings and session hooks for automatic cross-session memory. `http` `ai` `git` `github`
+- [**Enhanciar**](https://github.com/enhanciar/enhanciar-mcp) 🏠 - Remote Streamable HTTP MCP server for a company brain. Ask about your team's Slack, Gmail, Google Drive, Notion, Jira, Linear, GitHub, Zendesk and Postgres and get answers with a link to every source. It can also draft a reply, ticket or doc for a person to approve. Paid plans, needs an Enhanciar API key. `knowledge-base` `enterprise-search` `slack` `notion` `google-drive` `claude mcp add --transport http enhanciar https://enhanciar.in/enhanciar/mcp/ --header "Authorization: Bearer dh_your_key"`
 - [**entire-vc/evc-team-relay-mcp**](https://github.com/entire-vc/evc-team-relay-mcp) 🏠 - Give AI agents read/write access to your Obsidian vault via a collaborative Team Relay MCP server `http` `ai` `git` `github`
 - [**epicsagas/alcove 🍎 🪟 🐧**](https://github.com/epicsagas/alcove) 🏠 - On-demand BM25 search over private project docs for coding agents, keeping docs out of public repos. `http` `ai` `git` `github`
 - [**ErebusEnigma/context-memory 🍎 🪟 🐧**](https://github.com/ErebusEnigma/context-memory) 🏠 - Persistent, searchable context storage across Claude Code sessions using SQLite FTS5, with AI session summaries, checkpoint recovery and a web dashboard. `web` `http` `sqlite` `ai` `git`

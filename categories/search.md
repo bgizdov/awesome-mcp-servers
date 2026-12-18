@@ -1,6 +1,6 @@
 # 🔎 Search MCP Servers
 
-417 servers, sorted by stars
+418 servers, sorted by stars
 
 - [**exa-mcp-server**](https://github.com/exa-labs/exa-mcp-server) 📘 🏠 📇 (⭐ 2.2k, 🍴 187, 🐛 27) - Exa is a Web Search API | This is Exa MCP (Model Context Protocol) `api` `web` `http` `ai` `git` `npm install exa-labs/exa-mcp-server`
 - [**MCP-SuperAssistant**](https://github.com/srbhptl39/MCP-SuperAssistant) 📘 🏠 (⭐ 1.8k, 🍴 234, 🐛 65) - Brings MCP to ChatGPT, DeepSeek, Perplexity, Grok, Gemini, Google AI Studio, OpenRouter, DeepSeek, T3 Chat and more... `typescript` `aistudio` `assistant` `chatgpt` `deepseek` `npm install srbhptl39/MCP-SuperAssistant`
@@ -171,6 +171,7 @@
 - [**ConechoAI/openai-websearch-mcp**](https://github.com/ConechoAI/openai-websearch-mcp/) 🏠 - Expose OpenAI's built-in web search tool. `web` `http` `ai` `openai` `git`
 - [**Crawleo/Crawleo-MCP**](https://github.com/Crawleo/Crawleo-MCP) 🏠 📇 - Real-time web search and crawling via the Crawleo Search and Crawl API. `api` `web` `http` `git` `github`
 - [**Crawlora-org/crawlora-mcp**](https://github.com/Crawlora-org/crawlora-mcp) 🏠 - Structured public web data as clean JSON across search, maps, commerce, social and finance. `web` `http` `json` `ai` `git`
+- [**custom-mcp-server**](https://github.com/degenhero/custom-mcp-server) 📜 🏠 - A custom MCP server integrating Brave search, filesystem, GitHub, and sequential thinking `javascript` `mcp` `server` `npm install degenhero/custom-mcp-server`
 - [**czottmann/kagi-ken-mcp**](https://github.com/czottmann/kagi-ken-mcp) 🏠 📇 - Kagi search and summarization without API access, authenticated with a Kagi session token. `api` `auth` `http` `git` `github`
 - [**dariomory/trendflow-js**](https://github.com/dariomory/trendflow-js) 🏠 - Google Trends data: interest over time, interest by region, trending now, related queries and topic search. `rest` `http` `ai` `git` `github`
 - [**darksider4all/leadgen-mcp**](https://github.com/darksider4all/leadgen-mcp) 🏠 - Romanian company data: 4.2M ONRC firms, ANAF status and financial statements 2008–2025; lead lists by CAEN and county, list matching and due-diligence checks. `http` `ai` `git` `github`
@@ -184,6 +185,7 @@
 - [**devflowinc/trieve 🎖**](https://github.com/devflowinc/trieve/tree/main/clients/mcp-server) 🏠 - Crawl, embed, chunk, search and retrieve information from datasets through Trieve. `http` `ai` `git` `github`
 - [**divyanshu-iitian/SearchForge 🍎 🪟 🐧**](https://github.com/divyanshu-iitian/SearchForge) 🏠 - Capability-routed search and web reading across GitHub, Crossref, Hacker News, Wikipedia and private SearXNG, plus URL-to-Markdown and health diagnostics. `web` `http` `ai` `git` `github`
 - [**djrobson5/agentmd-mcp**](https://github.com/djrobson5/agentmd-mcp) 🏠 - Convert PDF, DOCX, HTML and URLs to clean, LLM-ready Markdown with tables preserved and boilerplate stripped. `http` `ai` `ml` `llm` `git`
+- [**DomainSense**](https://github.com/FlicLabs/domainsense-mcp) 🏠 ☁️ - Zero-auth remote Streamable HTTP MCP server (8 tools) for domain intelligence: live IANA RDAP and DNS-over-HTTPS lookups, side-by-side domain comparison, a 1,435+ delegated TLD atlas with per-extension IANA records, and Verisign DNIB domain market statistics. `domains` `dns` `rdap` `tld` `iana` `claude mcp add --transport http domainsense https://domainsense.org/mcp`
 - [**dorukardahan/domain-search-mcp**](https://github.com/dorukardahan/domain-search-mcp) 🏠 - Domain availability and prices from Porkbun, Namecheap, GoDaddy, RDAP and WHOIS, with bulk search, registrar comparison, suggestions and social handle checks. `http` `ai` `git` `github`
 - [**double2dev/boltpatternhq-mcp**](https://github.com/double2dev/boltpatternhq-mcp) 🏠 - Official MCP Server for BoltPatternHQ providing AI assistants with instant automotive wheel fitment, PCD, center bore, and offset reference data. `http` `ai` `git` `github`
 - [**dreamworkhq/mcp 🎖 🍎 🪟 🐧**](https://github.com/dreamworkhq/mcp) 🏠 - Dreamwork job search: browse live listings without a key, rank matches against your resume, generate tailored resumes and cover letters, apply and track applications. `http` `ai` `git` `github`
@@ -205,7 +207,6 @@
 - [**giskard09/giskard-search**](https://github.com/giskard09/giskard-search) 🏠 - Semantic web search powered by SearXNG, paid per use in sats via Lightning Network micropayments. Self-hosted with phoenixd. `web` `http` `ai` `git` `github`
 - [**githunt-agent/githunt-mcp**](https://github.com/githunt-agent/githunt-mcp) 🏠 - Search, rank and analyze GitHub developers for tech recruiting by location, role and skill, with AI scoring and contact discovery. `http` `ai` `git` `github`
 - [**go_mcp_server_searxng**](https://github.com/hightemp/go_mcp_server_searxng) 🐹 🏠 - A Model Context Protocol (MCP) server for integrating with SearXNG metasearch engine. `go` `golang` `mcp` `mcp-server` `searxng` `go install hightemp/go_mcp_server_searxng@latest`
-- [**custom-mcp-server**](https://github.com/degenhero/custom-mcp-server) 📜 🏠 - A custom MCP server integrating Brave search, filesystem, GitHub, and sequential thinking `javascript` `mcp` `server` `npm install degenhero/custom-mcp-server`
 - [**goesByhc/cn-scraper-mcp**](https://github.com/goesByhc/cn-scraper-mcp) 🏠 - Search and extract data from Chinese platforms including Taobao, JD, Xiaohongshu, Zhihu, Weibo, Bilibili, Douban and Dianping, with local cookie storage. `local` `http` `ai` `git` `github`
 - [**goofrey/zoom-search**](https://github.com/goofrey/zoom-search) 🏠 - Rewrite queries, zoom into source domains and return sourced answers with metrics. `http` `ai` `git` `github` `metrics`
 - [**Google PSE/CSE**](https://github.com/rendyfebry/google-pse-mcp) 🏠 - A Model Context Protocol (MCP) server providing access to Google Programmable Search Engine (PSE) and Custom Search Engine (CSE). `http` `git` `github`
