@@ -1,0 +1,40 @@
+{
+  "name": "Magic Hour MCP",
+  "description": "Hosted OpenAPI-backed MCP server for generating and editing images, video, and audio via the Magic Hour API, including account/cost checks, uploads, async polling, and project retrieval.",
+  "url": "https://github.com/magichourhq/magic-hour-mcp",
+  "category": "Media",
+  "tags": [
+    "video",
+    "image",
+    "audio",
+    "media",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "https://mcp.magichour.ai/",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Magic Hour",
+    "github": "magichourhq"
+  },
+  "documentation": "https://docs.magichour.ai/integration/model-context-protocol",
+  "examples": [
+    "Hosted endpoint: https://mcp.magichour.ai/",
+    "Setup guides for Claude, Claude Code, Codex CLI, and ChatGPT: https://docs.magichour.ai/integration/model-context-protocol"
+  ],
+  "requirements": {
+    "other": "MCP client with Streamable HTTP support and a Magic Hour API key"
+  },
+  "features": [
+    "Image generation and editing tools backed by the Magic Hour OpenAPI spec",
+    "Video generation (image-to-video, text-to-video, lip sync) and music generation",
+    "Pre-flight account info and credit cost estimation (get_account_info, estimate_image, estimate_video, estimate_audio)",
+    "File uploads, async render completion polling, and project download retrieval",
+    "Companion open-source agent skills at https://github.com/magichourhq/skills"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-16"
+}
