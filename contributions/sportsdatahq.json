@@ -1,0 +1,39 @@
+{
+  "name": "SportsDataHQ",
+  "description": "Hosted remote MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings. OAuth sign-in or API key, free credits every month.",
+  "url": "https://github.com/sports-data-hq/sports-data-mcp-server",
+  "category": "Sports",
+  "tags": [
+    "sports",
+    "stats",
+    "play-by-play",
+    "remote-mcp"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http sportsdatahq https://mcp.sportsdatahq.com/mcp",
+      "package": "https://mcp.sportsdatahq.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "SportsDataHQ",
+    "github": "sports-data-hq"
+  },
+  "license": "MIT",
+  "documentation": "https://sportsdatahq.com/mcp",
+  "examples": [
+    "Hosted endpoint: https://mcp.sportsdatahq.com/mcp (Streamable HTTP, OAuth 2.1 or x-api-key header)"
+  ],
+  "requirements": {
+    "other": "An MCP client with remote Streamable HTTP support; free API key or OAuth sign-in"
+  },
+  "features": [
+    "Nine sports behind one server",
+    "Schedules, box scores, play-by-play, standings and ratings",
+    "Read-only tools",
+    "Free credits every month, no card"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-13"
+}
