@@ -2,7 +2,7 @@
   "name": "Korean Romanize",
   "description": "Hosted remote MCP server that converts Korean Hangul text (addresses, place names, menus, signage) to the official Revised Romanization of Korean (2000). Free endpoint, no account or API key.",
   "url": "https://korean-romanize.pages.dev/home",
-  "category": "Location & Maps",
+  "category": "Utilities",
   "tags": [
     "korean",
     "hangul",
