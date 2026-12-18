@@ -1,0 +1,42 @@
+{
+  "name": "Health Vietnam",
+  "description": "Zero-auth remote Streamable HTTP MCP server (5 read-only tools, 37 stateless WHO Asia-Pacific clinical calculators) paired with 5 installable clinical/nutrition SKILL.md agent skills, 41 browser-private web calculators, and a 15-language evidence-based health directory.",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "category": "Health",
+  "tags": [
+    "health",
+    "medical",
+    "nutrition",
+    "clinical-calculators",
+    "who-apac",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "Health Vietnam",
+    "github": "healthvietnam"
+  },
+  "license": "CC-BY-4.0",
+  "documentation": "https://healthvietnam.com/en/ai-agent",
+  "examples": [
+    "Calculate WHO Asia-Pacific BMI, BMR, TDEE, and CKD-EPI 2021 eGFR via calculate_health_metric",
+    "Search evidence-based clinical guides across 8 languages via search_medical_guides"
+  ],
+  "requirements": {
+    "other": "MCP client with Streamable HTTP support; no API key or account required"
+  },
+  "features": [
+    "Zero-auth Remote Streamable HTTP endpoint at https://healthvietnam.com/mcp",
+    "5 read-only clinical tools: search_medical_guides, calculate_health_metric (37 calculators), get_clinical_methodology, list_health_topics, get_medical_knowledge_graph",
+    "5 installable SKILL.md clinical & nutrition skills (npx skills add healthvietnam/healthvietnam.com)",
+    "15-language health directory (8 live site editions + 7 reference gateways)"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-14"
+}
