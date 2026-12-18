@@ -1,0 +1,22 @@
+{
+  "name": "AMZ Downloader MCP",
+  "description": "Retrieves available Amazon product images, grouped variant images, and listing videos. It can also inspect extraction jobs, read cached product media, and convert supported Amazon video playlists.",
+  "url": "https://github.com/ecom-crawl/amzdownloader-mcp",
+  "category": "E-Commerce",
+  "tags": [
+    "e-commerce",
+    "amazon",
+    "product-media",
+    "streamable-http"
+  ],
+  "documentation": "https://amzdownloader.com/docs/mcp-guide",
+  "requirements": {
+    "other": "AMZ Downloader account and API key. Add https://amzdownloader.com/mcp to a Streamable HTTP client and send the key as a bearer token. Eligible free accounts receive five credits per month."
+  },
+  "features": [
+    "Retrieve available Amazon listing media",
+    "Preserve variant groups and source details",
+    "Check extraction jobs and read cached product media",
+    "Convert supported Amazon video playlists to MP4"
+  ]
+}
