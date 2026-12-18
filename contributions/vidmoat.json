@@ -1,0 +1,40 @@
+{
+  "name": "Vidmoat",
+  "description": "Remote MCP server for Vidmoat, a hosted AI video editor. Agents upload media, edit projects on a reviewable multi-track timeline (captions, colour, music, voiceover, AI shots) and render video; a person can open the same project in the web editor and keep editing.",
+  "url": "https://vidmoat.com/mcp",
+  "category": "Media",
+  "tags": [
+    "video",
+    "video-editing",
+    "captions",
+    "remote",
+    "oauth"
+  ],
+  "installation": [
+    {
+      "command": "https://api.vidmoat.com/api/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Vidmoat (Frederick Abila)",
+    "github": "fredabila"
+  },
+  "documentation": "https://developer.vidmoat.com/developer",
+  "examples": [
+    "Claude Code: claude mcp add --transport http vidmoat https://api.vidmoat.com/api/mcp",
+    "Example agent workflows: https://github.com/fredabila/vidmoat-recipes"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; Vidmoat account via OAuth sign-in (MCP is included on every plan) or an API key (free test keys; live REST API keys are on the Studio plan)."
+  },
+  "features": [
+    "Upload footage and build edits on a real, editable timeline",
+    "Captions, colour grading, music and voiceover",
+    "Render to MP4 and review the result",
+    "Listed in the official MCP Registry as com.vidmoat/vidmoat",
+    "REST API with OpenAPI spec: https://api.vidmoat.com/openapi.json"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-16"
+}
