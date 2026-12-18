@@ -1,0 +1,40 @@
+{
+  "name": "Enhanciar",
+  "description": "Remote Streamable HTTP MCP server for a company brain. Ask about your team's Slack, Gmail, Google Drive, Notion, Jira, Linear, GitHub, Zendesk and Postgres and get answers with a link to every source. It can also draft a reply, ticket or doc for a person to approve. Paid plans, needs an Enhanciar API key.",
+  "url": "https://github.com/enhanciar/enhanciar-mcp",
+  "category": "Knowledge & Memory",
+  "tags": [
+    "knowledge-base",
+    "enterprise-search",
+    "slack",
+    "notion",
+    "google-drive",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http enhanciar https://enhanciar.in/enhanciar/mcp/ --header \"Authorization: Bearer dh_your_key\"",
+      "package": "in.enhanciar/enhanciar",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "Enhanciar team",
+    "github": "enhanciar"
+  },
+  "license": "MIT",
+  "documentation": "https://enhanciar.in/mcp",
+  "examples": [
+    "Can this customer still get a refund? (answered from policy docs and past tickets, with sources)",
+    "What breaks if I change the billing module?"
+  ],
+  "features": [
+    "Answers from Slack, Gmail, Drive, Notion, Jira, Linear, GitHub, Zendesk and Postgres with a source link on every claim",
+    "Drafts replies, tickets, docs and calendar holds that wait for a person to approve",
+    "Impact analysis on code: callers, callees and tests affected by a change",
+    "Permission-aware: people only see what they already have access to",
+    "Bring your own AI key (Gemini, OpenAI or Anthropic)"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-14"
+}
