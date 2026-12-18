@@ -1,0 +1,45 @@
+{
+  "name": "AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP",
+  "description": "Zero-auth remote Streamable HTTP MCP server and Node.js CLI for 10-point Technical SEO & AI-Search (/llms.txt, JSON-LD Schema, RFC 9309 robots.txt, sitemap.xml) audits, plus marketplace settlement CSV profit margin and e-invoice XML checks.",
+  "url": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+  "category": "Developer Tools",
+  "tags": [
+    "seo",
+    "llms-txt",
+    "json-ld",
+    "remote",
+    "ecommerce"
+  ],
+  "installation": [
+    {
+      "command": "https://radar-day-gia.radardaygia.workers.dev/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "npx -y github:thanvantuan/llms-txt-seo-auditor https://example.com",
+      "package": "github:thanvantuan/llms-txt-seo-auditor",
+      "type": "npx"
+    }
+  ],
+  "author": {
+    "name": "thanvantuan",
+    "github": "thanvantuan"
+  },
+  "license": "MIT",
+  "documentation": "https://thanvantuan.github.io/cong-cu-chu-shop-2026/ai-seo-llms-txt-auditor.html",
+  "examples": [
+    "Claude Code: claude mcp add --transport http ai-seo-auditor https://radar-day-gia.radardaygia.workers.dev/mcp",
+    "audit_website_seo_ai {\"url\":\"https://example.com\",\"lang\":\"en\"} -> 10-point SEO & /llms.txt audit score + fixes"
+  ],
+  "requirements": {
+    "node": ">=20.0.0",
+    "other": "Remote MCP endpoint requires no API key or auth; CLI works with Node.js >=20"
+  },
+  "features": [
+    "audit_website_seo_ai: 10-point /llms.txt, GPTBot/ClaudeBot robots.txt, JSON-LD, sitemap & OpenGraph audit",
+    "Rejects SPA Soft-200 HTML fallbacks on /llms.txt and /robots.txt and validates Markdown link grammar",
+    "Zero-auth Streamable HTTP MCP endpoint, npx CLI, and GitHub Action"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-18"
+}
