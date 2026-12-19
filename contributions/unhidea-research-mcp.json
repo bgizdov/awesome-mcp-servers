@@ -1,0 +1,40 @@
+{
+  "name": "Unhidea Research & Market Intelligence MCP",
+  "description": "Strictly read-only remote Streamable HTTP & OAuth 2.0 MCP v2.0 server with 11 tools and 8 workflow prompts covering institutional research commentary, multi-bank briefings, live market flash/calendars, U.S. Congress trades, SPX options stress & Fed indicators, and saved favorites.",
+  "url": "https://github.com/lijiumixin/unhidea-research-mcp",
+  "category": "Finance",
+  "tags": [
+    "finance",
+    "equity-research",
+    "market-intelligence",
+    "mcp",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "https://mcp.unhidea.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Unhidea",
+    "github": "lijiumixin",
+    "email": "help@unhidea.com"
+  },
+  "license": "MIT",
+  "documentation": "https://unhidea.com/en/mcp",
+  "examples": [
+    "Claude Code: claude mcp add --transport http unhidea https://mcp.unhidea.com/mcp",
+    "Search institutional research commentary, compare bank views, or query live market flash, calendars, Congress trades, and SPX options stress."
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP (protocol 2025-03-26) and OAuth 2.0 + PKCE (research:read) or Bearer key; active Unhidea membership required"
+  },
+  "features": [
+    "11 strictly read-only tools & 8 workflow prompts (no write mutations or trade execution)",
+    "Institutional research commentary & multi-bank Street Daily/Weekly briefings in 11 languages",
+    "Live market flash, macro & US earnings calendars, US Congress trades, SPX options stress & Fed Hawk-Dove index"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-19"
+}
