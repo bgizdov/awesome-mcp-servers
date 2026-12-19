@@ -1,0 +1,49 @@
+{
+  "name": "A7s Analytics (A7s.ai)",
+  "description": "Hosted remote Streamable HTTP MCP server for web analytics, non-JS AI crawler and GEO tracking, Google Search Console SEO radars, and (on paid Indie/Pro plans) payment revenue attribution. Permanent free tier includes 5 sites, 100K human page views/month, and 100 MCP/API queries/month with no credit card required.",
+  "url": "https://github.com/A7s-AI/a7s",
+  "category": "Data & Analytics",
+  "tags": [
+    "analytics",
+    "web-analytics",
+    "ai-crawlers",
+    "seo",
+    "geo",
+    "remote",
+    "oauth",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "https://a7s.ai/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http a7s https://a7s.ai/mcp",
+      "package": "ai.a7s/a7s",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "A7s.ai (A7s-AI)",
+    "github": "A7s-AI"
+  },
+  "documentation": "https://a7s.ai/docs/mcp",
+  "examples": [
+    "Claude Code: claude mcp add --transport http a7s https://a7s.ai/mcp",
+    "Public unauthenticated demo dashboard: https://a7s.ai/share/demo",
+    "Companion MIT-licensed agent skills & 8-language docs: https://github.com/A7s-AI/a7s"
+  ],
+  "requirements": {
+    "other": "MCP client with Streamable HTTP support and an A7s Analytics (A7s.ai) workspace via OAuth 2.1 PKCE or API key (permanent free tier requires no credit card: 5 sites, 100K human PV/month, 100 MCP & HTTP API queries/month)"
+  },
+  "features": [
+    "Query human traffic, conversions, funnels, and live breakdowns over remote Streamable HTTP (https://a7s.ai/mcp)",
+    "Track non-JS AI crawlers and assistants (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) without counting them toward human PV quotas",
+    "Run Google Search Console SEO radars and read-only HTTP Stats API queries (https://a7s.ai/docs/api)",
+    "First-touch payment revenue attribution (Stripe, Creem, Waffo, Dodo Payments) on Indie and Pro plans",
+    "Published in the Official MCP Registry as ai.a7s/a7s with companion MIT-licensed agent skills in A7s-AI/a7s"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-19"
+}
