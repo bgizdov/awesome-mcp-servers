@@ -1,0 +1,32 @@
+{
+  "name": "FineData MCP Server",
+  "description": "Web scraping and structured data extraction with JavaScript rendering, captcha solving and proxies. Local stdio or remote Streamable HTTP.",
+  "url": "https://github.com/quality-network/finedata-mcp",
+  "category": "Browser Automation",
+  "tags": ["scraping", "extraction", "browser", "proxies"],
+  "installation": [
+    {
+      "command": "uvx finedata-mcp",
+      "package": "finedata-mcp",
+      "type": "pip"
+    }
+  ],
+  "author": {
+    "name": "Quality Networks",
+    "github": "quality-network"
+  },
+  "license": "MIT",
+  "documentation": "https://finedata.ai/mcp/",
+  "requirements": {
+    "python": ">=3.10",
+    "other": "FineData API key for local stdio; remote endpoint https://mcp.finedata.ai/mcp accepts a Bearer API key or OAuth 2.1."
+  },
+  "features": [
+    "JavaScript rendering and browser actions",
+    "Captcha solving",
+    "Datacenter, ISP, residential and mobile proxies",
+    "Markdown or JSON output and structured extraction"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-19"
+}
