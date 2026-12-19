@@ -1,0 +1,41 @@
+{
+  "name": "Fax for Agents",
+  "description": "Send and receive faxes from AI agents through the Fax for Agents API. Each fax gets an exact quote and waits for a person's approval, and the agent reads the delivery evidence. Runs locally over stdio or hosted at https://mcp.faxforagents.com/mcp/ with OAuth.",
+  "url": "https://github.com/faxforagents/mcp",
+  "category": "Communication",
+  "tags": [
+    "fax",
+    "communication",
+    "agents",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "npx -y faxforagents-mcp",
+      "package": "faxforagents-mcp",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "Fax for Agents",
+    "github": "faxforagents"
+  },
+  "license": "MIT",
+  "documentation": "https://faxforagents.com/mcp/",
+  "examples": [
+    "Claude Code: claude mcp add faxforagents -e FAXFORAGENTS_API_KEY=ffa_test_... -- npx -y faxforagents-mcp"
+  ],
+  "requirements": {
+    "node": ">=20.0.0",
+    "other": "A Fax for Agents API key in FAXFORAGENTS_API_KEY. A test key (ffa_test_) is free and sends nothing."
+  },
+  "features": [
+    "prepare_fax and quote_fax: build the document and get the exact price before anything is sent",
+    "request_human_review: a person approves the fax in the dashboard",
+    "get_fax_status and get_fax_receipt: delivery evidence for each fax",
+    "list_inbox, read_inbound_fax and extract_fax_data for received faxes",
+    "Pay by card for one fax with request_card_payment"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-19"
+}
