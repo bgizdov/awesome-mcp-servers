@@ -1,0 +1,48 @@
+{
+  "name": "PlugMCP directory",
+  "description": "MCP server for the PlugMCP directory. An agent can search MCP servers and agent skills, compare servers side by side, and get the install config for its client. Works over Streamable HTTP at https://plugmcp.ai/mcp-server or locally with npx plugmcp-mcp.",
+  "url": "https://github.com/plugmcp-ai/plugmcp-mcp",
+  "category": "Aggregators",
+  "tags": [
+    "directory",
+    "search",
+    "discovery",
+    "agent-skills",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "npx -y plugmcp-mcp",
+      "package": "plugmcp-mcp",
+      "type": "npx"
+    },
+    {
+      "command": "https://plugmcp.ai/mcp-server",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "PlugMCP",
+    "github": "plugmcp-ai"
+  },
+  "license": "MIT",
+  "documentation": "https://plugmcp.ai/directory-mcp",
+  "examples": [
+    "Claude Code: claude mcp add --transport http plugmcp https://plugmcp.ai/mcp-server",
+    "search_servers {\"query\":\"postgres\"}",
+    "get_install for the chosen server and client"
+  ],
+  "requirements": {
+    "node": ">=20",
+    "other": "No key needed. An optional pb_live_ key raises the rate limits."
+  },
+  "features": [
+    "search_servers and recommend_servers: find MCP servers by keyword or by task",
+    "compare_servers: side by side for two to five servers",
+    "get_install: the exact config for Cursor, Claude Code, VS Code, Codex, ChatGPT and other clients",
+    "search_skills and get_skill: find agent skills and their install commands",
+    "All tools are read-only"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-05"
+}
