@@ -1,0 +1,39 @@
+{
+  "name": "traxy",
+  "description": "traxy is the AI GTM engine for B2B teams. Hosted remote MCP server (Streamable HTTP, OAuth) that lets AI agents find ICP-matched B2B leads and prepare LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex.",
+  "url": "https://github.com/traxy-ai/traxy-plugin",
+  "category": "Marketing",
+  "tags": [
+    "b2b-leads",
+    "icp-prospecting",
+    "linkedin",
+    "email-outbound",
+    "gtm",
+    "sales",
+    "marketing",
+    "oauth",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "https://api.traxy.ai/api/v1/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "traxy",
+    "github": "traxy-ai"
+  },
+  "license": "MIT",
+  "documentation": "https://docs.traxy.ai/integrations/ai-clients",
+  "requirements": {
+    "other": "traxy workspace and an MCP client that supports Streamable HTTP and OAuth"
+  },
+  "features": [
+    "Find B2B leads that match your ideal customer profile (ICP)",
+    "See the signal behind each qualified lead",
+    "Prepare LinkedIn and email outbound for review before sending"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-20"
+}
