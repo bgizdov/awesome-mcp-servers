@@ -797,6 +797,7 @@ Check each server's README for its exact command and settings. Review the code b
 - [**OmniFocus-MCP**](https://github.com/themotionmachine/OmniFocus-MCP) 📘 🏠 (⭐ 77, 🍴 21, 🐛 3) - Let LLMs interface with your tasks and projects through the Model Context Protocol. Add, organize, and query your OmniFocus database with natural language commands. `typescript` `mcp` `mcp-server` `modelcontextprotocol` `omnifocus` `npm install themotionmachine/OmniFocus-MCP`
 - [**plane-mcp-server**](https://github.com/kelvin6365/plane-mcp-server) 📘 🏠 📇 (⭐ 77, 🍴 20, 🐛 12) - Plane's Official Model Context Protocol Server 🔌 ⌨️ 🔥 `javascript` `server` `typescript` `mcp-server` `model-context-protocol` `npm install kelvin6365/plane-mcp-server`
 - [**mcp-excel-server**](https://github.com/yzfly/mcp-excel-server) 🐍 🏠 (⭐ 68, 🍴 14) - The Excel MCP Server is a powerful tool that enables natural language interaction with Excel files through the Model Context Protocol (MCP). It provides a comprehensive set of capabilities for reading, analyzing, visualizing, and writing Excel data. `python` `claude` `claude-mcp` `data` `excel` `pip install git+https://github.com/yzfly/mcp-excel-server`
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 [See all 544 →](categories/productivity.md)
 
