@@ -1,0 +1,45 @@
+{
+  "name": "DIYPets",
+  "description": "Create, auto-rig, animate and control native Rust desktop mascots from SVG through MCP. Seven tools: create_pet_from_svg, react_pet, say, drop_ball, spawn_pet, set_follow_cursor, list_herd. Headless stdio can list tools; visible pets require the desktop app running.",
+  "url": "https://github.com/smresponsibilities/diypets",
+  "category": "Art & Culture",
+  "tags": ["desktop-pet", "mascot", "svg", "animation", "rust", "stdio"],
+  "installation": [
+    {
+      "command": "cargo install diypets --locked",
+      "package": "diypets",
+      "type": "cargo"
+    },
+    {
+      "command": "winget install --id smresponsibilities.diypets --exact --source winget",
+      "package": "smresponsibilities.diypets",
+      "type": "winget"
+    },
+    {
+      "command": "brew install smresponsibilities/diypets/diypets",
+      "package": "diypets",
+      "type": "homebrew"
+    }
+  ],
+  "author": {
+    "name": "Shivam Mahajan",
+    "github": "smresponsibilities"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/smresponsibilities/diypets#readme",
+  "examples": [
+    "create_pet_from_svg with an inline SVG and a name, then spawn_pet to place it on the desktop",
+    "react_pet and say to make a pet react to coding lifecycle events"
+  ],
+  "requirements": {
+    "other": "Native diypets binary on Windows, macOS or Linux; MCP server runs as `diypets mcp` over stdio"
+  },
+  "features": [
+    "create_pet_from_svg: build a pet from inline SVG or a local SVG path with auto-rigged named parts",
+    "react_pet, say, drop_ball, spawn_pet, set_follow_cursor: control pets on the desktop",
+    "list_herd: list existing pets",
+    "Native Rust binary, MIT licensed, no API key"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-20"
+}
