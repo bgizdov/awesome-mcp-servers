@@ -1,0 +1,41 @@
+{
+  "name": "AlphaOSINT YouTube Transcripts MCP",
+  "description": "Hosted remote MCP server that returns the transcript of one or many YouTube videos or Shorts, with timestamps and language selection, plus optional video metadata.",
+  "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+  "category": "Media",
+  "tags": [
+    "youtube",
+    "transcripts",
+    "captions",
+    "video",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http youtube-transcripts \"https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts\"",
+      "package": "https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "AlphaOSINT",
+    "github": "johnisanerd"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+  "examples": [
+    "Hosted endpoint: https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts",
+    "Ask: \"Pull the transcript of this video and summarize the main points with timestamps.\""
+  ],
+  "requirements": {
+    "other": "MCP client with Streamable HTTP support and an Apify account (OAuth on first use, or an Apify API token as a Bearer header); runs are billed per video on that account"
+  },
+  "features": [
+    "One typed tool pinned to a single Actor, so the agent cannot start other Actors",
+    "Timestamped and plain-text transcripts with language selection",
+    "Batch input of many video or Short URLs",
+    "Optional extended video metadata"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-20"
+}
