@@ -1,0 +1,29 @@
+{
+  "name": "SealedIn MCP",
+  "description": "Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.",
+  "url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+  "category": "AI/ML",
+  "tags": [
+    "privacy",
+    "models",
+    "uncensored",
+    "abliterated"
+  ],
+  "installation": [
+    {
+      "command": "npx -y sealedin-mcp@0.2.0",
+      "package": "sealedin-mcp",
+      "type": "npm"
+    }
+  ],
+  "license": "MIT",
+  "documentation": "https://sealedin.ai/mcp",
+  "features": [
+    "Free read-only public MCP discovery without a key or account",
+    "Optional local prepaid inference requires explicit opt-in"
+  ],
+  "requirements": {
+    "node": ">=22.0.0"
+  },
+  "status": "beta"
+}
