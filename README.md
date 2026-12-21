@@ -134,6 +134,7 @@ Check each server's README for its exact command and settings. Review the code b
 - [**openai-mcp**](https://github.com/arthurcolle/openai-mcp) 🐍 🏠 📇 (⭐ 34, 🍴 12, 🐛 5) - OpenAI Code Assistant Model Context Protocol (MCP) Server `python` `mcp` `server` `ai` `javascript` `pip install git+https://github.com/arthurcolle/openai-mcp`
 - [**mcp-crew-ai**](https://github.com/adam-paterson/mcp-crew-ai) 🐍 🏠 (⭐ 32, 🍴 8, 🐛 1) - MCP Crew AI Server is a lightweight Python-based server designed to run, manage and create CrewAI workflows. `python` `agents` `ai` `mcp` `mcp-server` `pip install git+https://github.com/adam-paterson/mcp-crew-ai`
 - [**llm-server**](https://github.com/promptengineers-ai/llm-server) 📘 🏠 (⭐ 32, 🍴 11, 🐛 23) - 🤖 Open-source LLM server (OpenAI, Ollama, Groq, Anthropic) with support for HTTP, Streaming, Agents, RAG (Deprecated check out Orchestra) -> `typescript` `ai` `anthropic` `bedrock` `fastapi` `npm install promptengineers-ai/llm-server`
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 [See all 263 →](categories/ai-ml.md)
 
