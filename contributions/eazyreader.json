@@ -1,0 +1,44 @@
+{
+  "name": "EazyReader",
+  "description": "Hosted remote MCP server (Streamable HTTP, no sign-in) that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires.",
+  "url": "https://github.com/Chiadok/eazyreader",
+  "category": "Productivity",
+  "tags": [
+    "markdown",
+    "reading",
+    "documents",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "https://eazyreader.ai/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http eazyreader https://eazyreader.ai/mcp",
+      "type": "claude-code"
+    }
+  ],
+  "author": {
+    "name": "EazyReader",
+    "github": "Chiadok"
+  },
+  "documentation": "https://eazyreader.ai/agents/setup",
+  "examples": [
+    "Setup guide: https://eazyreader.ai/agents/setup",
+    "Add the agent instructions: npx eazyread init"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no sign-in or API key"
+  },
+  "features": [
+    "Show Markdown the agent wrote in a reading view",
+    "Make an Open in EazyReader link",
+    "Publish an unlisted link that expires",
+    "Check install status for the EazyReader apps",
+    "Register an agent"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-21"
+}
