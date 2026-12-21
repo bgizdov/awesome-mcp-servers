@@ -1,0 +1,13 @@
+{
+  "name": "QuantDinger MCP",
+  "description": "Compare saved backtests and retrieve their parameters, fees and slippage assumptions using a scoped QuantDinger agent token.",
+  "url": "https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server",
+  "category": "Finance",
+  "tags": [
+    "backtesting",
+    "market-data",
+    "python"
+  ],
+  "license": "Apache-2.0",
+  "documentation": "https://github.com/OpenByteInc/QuantDinger/blob/main/mcp_server/README.md"
+}
