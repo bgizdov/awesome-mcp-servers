@@ -1,0 +1,38 @@
+{
+  "name": "Fish Audio MCP",
+  "description": "Find speech voices, submit narration from text, and retrieve one or several audio results by task ID through the metered Ace Data Cloud API.",
+  "url": "https://github.com/AceDataCloud/FishMCP",
+  "category": "Media",
+  "tags": [
+    "text-to-speech",
+    "narration",
+    "async-tasks",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "uvx mcp-fish",
+      "package": "mcp-fish",
+      "type": "uvx"
+    }
+  ],
+  "author": {
+    "name": "Ace Data Cloud",
+    "github": "AceDataCloud"
+  },
+  "license": "MIT",
+  "documentation": "https://docs.acedata.cloud/en/mcp/fish",
+  "examples": [
+    "Use fish_list_models to find a voice; submit authorized narration text and retrieve the job using fish_get_task or fish_get_tasks_batch."
+  ],
+  "requirements": {
+    "python": ">=3.10",
+    "other": "Ace Data Cloud account and API key for local use; narration generation is metered."
+  },
+  "features": [
+    "Voice discovery and text-to-speech generation",
+    "Individual and batch retrieval of existing tasks"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-15"
+}
