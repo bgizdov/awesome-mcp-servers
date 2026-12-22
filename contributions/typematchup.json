@@ -1,0 +1,20 @@
+{
+  "name": "TypeMatchup",
+  "description": "Look up a Pokémon’s types, then calculate the type effectiveness of a move against a single or dual type.",
+  "url": "https://github.com/lincyang720/type-chart-calculator",
+  "category": "Gaming",
+  "tags": [
+    "pokemon",
+    "type-matchups",
+    "gaming",
+    "typescript",
+    "streamable-http"
+  ],
+  "license": "MIT",
+  "documentation": "https://github.com/lincyang720/type-chart-calculator/blob/main/app/api/mcp/route.ts",
+  "examples": [
+    "Connect an MCP client over Streamable HTTP to https://www.typematchup.org/api/mcp without an API key.",
+    "Call lookup_pokemon with {\"name\":\"Garchomp\"} to get Dragon and Ground.",
+    "Call calculate_matchup with {\"attacking\":\"ice\",\"defending\":[\"dragon\",\"ground\"]} to get a 4× type multiplier."
+  ]
+}
