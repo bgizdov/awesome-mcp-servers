@@ -1,0 +1,44 @@
+{
+  "name": "Nano Currency MCP Server",
+  "description": "Stdio MCP server that lets an AI agent send Nano (XNO), a feeless cryptocurrency, from one configured account, read account and block information over any Nano node RPC, and create the payment header for a Nano x402 call. Sends are capped per transaction, by default at 0.01 XNO.",
+  "url": "https://github.com/kilkelly/nano-currency-mcp-server",
+  "category": "Finance",
+  "tags": [
+    "nano",
+    "xno",
+    "cryptocurrency",
+    "payments",
+    "x402",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "git clone https://github.com/kilkelly/nano-currency-mcp-server.git && cd nano-currency-mcp-server && npm install",
+      "package": "nano-currency-mcp-server",
+      "type": "git"
+    }
+  ],
+  "author": {
+    "name": "kilkelly",
+    "github": "kilkelly"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/kilkelly/nano-currency-mcp-server#readme",
+  "examples": [
+    "nano_send: send 0.001 XNO to a nano_ address",
+    "nano_account_info: balance, representative and frontier of an account",
+    "x402_payment_signature_exact_scheme_create: build a PAYMENT-SIGNATURE header for a Nano x402 offer"
+  ],
+  "requirements": {
+    "node": "Node.js with npm",
+    "other": "NANO_RPC_URL (a Nano node RPC endpoint); NANO_PRIVATE_KEY only for sending"
+  },
+  "features": [
+    "Send Nano in nano or raw units",
+    "Account and block lookups over node RPC",
+    "x402 exact-scheme payment header for Nano",
+    "Per-transaction send cap (RAW_MAX_SEND_AMOUNT / NANO_MAX_SEND_AMOUNT, default 0.01 XNO)"
+  ],
+  "status": "stable",
+  "last_updated": "2026-02-13"
+}
