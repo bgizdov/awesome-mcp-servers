@@ -1,0 +1,50 @@
+{
+  "name": "MartLLM",
+  "description": "Official MartLLM MCP server for pricing and running 490+ AI models (Claude, GPT, Gemini, Seedance, Kling, Veo and more) from one prepaid API key: list models, quote a request, make and edit images, make videos, and read your balance. Hosted Streamable HTTP with OAuth sign-in or an API key; a keyless read-only endpoint serves models and prices.",
+  "url": "https://github.com/AL-Global-Org/martllm",
+  "category": "AI/ML",
+  "tags": [
+    "ai-models",
+    "video",
+    "image-generation",
+    "api-gateway",
+    "pricing",
+    "openai-compatible",
+    "typescript",
+    "oauth"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http martllm https://api.martllm.com/mcp/connect",
+      "type": "remote"
+    },
+    {
+      "command": "npx -y martllm mcp",
+      "package": "martllm",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "MartLLM",
+    "github": "AL-Global-Org",
+    "email": "contact@martllm.com"
+  },
+  "documentation": "https://martllm.com/docs/mcp",
+  "examples": [
+    "Make a short Seedance 2.5 video of a cat surfing: the agent prices it, starts it and waits for the file.",
+    "Quote a Kling 8-second 720p clip before spending, then make it if the price is right.",
+    "Read https://api.martllm.com/mcp/public with no key to list models and prices."
+  ],
+  "requirements": {
+    "other": "Hosted Streamable HTTP: https://api.martllm.com/mcp/connect with OAuth sign-in, or https://api.martllm.com/mcp with Authorization: Bearer mart_... . Keyless read-only: https://api.martllm.com/mcp/public. Calls are paid from prepaid credit; failed requests cost nothing."
+  },
+  "features": [
+    "Tools: list_models, get_model, quote, generate_image, edit_image, start_video, get_job, wait_job, balance",
+    "max_cost refuses a request that could cost more than you allow",
+    "One OpenAI- and Anthropic-compatible key for text, image, video, music and speech models",
+    "Listed in the official MCP Registry as com.martllm/mcp",
+    "OAuth sign-in, so no key to copy in Claude, ChatGPT and Cursor"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-22"
+}
