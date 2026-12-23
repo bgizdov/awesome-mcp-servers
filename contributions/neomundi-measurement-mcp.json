@@ -1,0 +1,27 @@
+{
+  "name": "NeoMundi Measurement MCP",
+  "description": "Measure an AI response from an MCP client and inspect the signals returned by the NeoMundi API, including reasons for missing values. Requires a NeoMundi API key.",
+  "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+  "category": "AI/ML",
+  "tags": [
+    "mcp",
+    "llm",
+    "measurement",
+    "observability",
+    "stdio"
+  ],
+  "license": "MIT",
+  "documentation": "https://github.com/neomundi-io/neomundi-measurement-mcp#try-your-first-measurement",
+  "examples": [
+    "https://github.com/neomundi-io/neomundi-measurement-mcp/blob/main/docs/PLUGIN.md"
+  ],
+  "requirements": {
+    "node": ">=24.0.0",
+    "other": "NeoMundi API key. Open the v0.3.0 .mcpb release asset in an MCPB-compatible client for local use."
+  },
+  "features": [
+    "Submit an existing question and answer for measurement",
+    "Inspect the provenance and status of each signal",
+    "Run locally via stdio or self-host with authenticated Streamable HTTP"
+  ]
+}
