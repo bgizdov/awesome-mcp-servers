@@ -1,0 +1,41 @@
+{
+  "name": "All AI Data API",
+  "description": "Hosted remote MCP server and REST API that lets AI agents generate finished PDF and Word documents, invoices and quotes, fill PDF forms, and run small-business calculators. 3 free trial calls a day, then one-time prepaid credits from $0.99.",
+  "url": "https://allai-api.allaihq.workers.dev/",
+  "category": "Productivity",
+  "tags": [
+    "documents",
+    "pdf",
+    "docx",
+    "invoices",
+    "forms",
+    "calculators",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "https://allai-api.allaihq.workers.dev/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "All AI LLC",
+    "github": "aifusionone"
+  },
+  "license": "MIT (client configuration and documentation repository)",
+  "documentation": "https://github.com/aifusionone/allai-mcp",
+  "examples": [
+    "Claude Code: claude mcp add --transport http allai-api https://allai-api.allaihq.workers.dev/mcp"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; 3 free calls a day with no key, then prepaid credits or an API key"
+  },
+  "features": [
+    "Generate PDF and Word documents such as invoices, quotes and safety reports",
+    "Fill PDF forms from JSON",
+    "Small-business calculators, QR codes and validators",
+    "Listed in the official MCP Registry as com.allaiforms/allai-api"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-23"
+}
