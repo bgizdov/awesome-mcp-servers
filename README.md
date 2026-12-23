@@ -1003,6 +1003,7 @@ Check each server's README for its exact command and settings. Review the code b
 - [**A1-x-Tech/mcp-google-search-console**](https://github.com/A1-x-Tech/mcp-google-search-console) 🏠 - Google Search Console: analyze search performance, inspect URL indexing and manage sitemaps. `http` `ai` `git` `github`
 
 [See all 252 →](categories/marketing.md)
+- [**autotouch-mcp**](https://github.com/Autotouch-AI/autotouch-mcp) ☁️ - Official remote OAuth 2.0 MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`) for [Autotouch AI](https://www.autotouch.ai) B2B sales engagement: AI Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, and 2-way Attio & HubSpot sync. `mcp` `remote` `sales` `outbound` `crm`
 
 ### 📱 Social Media
 
