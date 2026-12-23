@@ -1,0 +1,33 @@
+{
+  "name": "Mooncatcher Wire",
+  "description": "Free live crypto news for AI agents: top stories ranked by market impact, search, topics and a daily AI digest. Remote Streamable HTTP, read-only tools, no API key.",
+  "url": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+  "category": "Finance",
+  "tags": ["crypto", "news", "finance", "remote", "http"],
+  "installation": [
+    {
+      "command": "https://www.mooncatcherwire.com/mcp",
+      "package": "https://www.mooncatcherwire.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Mooncatcher Wire"
+  },
+  "documentation": "https://www.mooncatcherwire.com/agents/",
+  "examples": [
+    "Remote endpoint: https://www.mooncatcherwire.com/mcp",
+    "Get the current board of top crypto stories by market impact",
+    "List stories filtered by ticker, topic or age"
+  ],
+  "requirements": {
+    "other": "HTTPS MCP client; no API key required"
+  },
+  "features": [
+    "Live crypto news ranked by market impact",
+    "Search, topic pages and a daily AI digest",
+    "Remote Streamable HTTP, no local install or API key"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-23"
+}
