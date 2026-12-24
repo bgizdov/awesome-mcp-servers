@@ -1,0 +1,39 @@
+{
+  "name": "ExhibitView Legaltech Intelligence",
+  "description": "Hosted, read-only MCP server for 2026 legaltech funding rounds and acquisitions and upcoming legal and legaltech conferences through 2027, each record with source links. Free, no account or API key.",
+  "url": "https://github.com/exhibitview-net/legaltech-intelligence",
+  "category": "Legal",
+  "tags": ["legal", "legaltech", "funding", "acquisitions", "conferences", "remote"],
+  "installation": [
+    {
+      "command": "https://mcp.exhibitview.net/public/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http exhibitview-legaltech https://mcp.exhibitview.net/public/mcp",
+      "type": "claude-code"
+    }
+  ],
+  "author": {
+    "name": "ExhibitView",
+    "github": "exhibitview-net"
+  },
+  "license": "MIT",
+  "documentation": "https://mcp.exhibitview.net/",
+  "examples": [
+    "Which legaltech deals were announced between 11 and 22 December 2026?",
+    "Which legal tech conferences take place in the United States in Q1 2027?"
+  ],
+  "requirements": {
+    "other": "Any MCP client that supports Streamable HTTP; no account or API key"
+  },
+  "features": [
+    "Search legaltech funding rounds and acquisitions by company, buyer, investor, category, round or date",
+    "Company funding and acquisition history",
+    "Counts and disclosed totals per currency",
+    "Search legal and legaltech conferences by date, place, topic or format",
+    "Source links on every record; data under CC BY 4.0"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-24"
+}
