@@ -1,0 +1,40 @@
+{
+  "name": "SwapRoute MCP",
+  "description": "Non-custodial swap MCP server and CLI for AI agents on EVM chains, Solana, TON and Sui. Returns live quotes and unsigned transactions that the user's own wallet signs; SwapRoute never holds funds or keys. Disclosed 0.25% swap fee.",
+  "url": "https://github.com/BotShelfVampire/swaproute-mcp",
+  "category": "Finance",
+  "tags": [
+    "crypto",
+    "defi",
+    "swap",
+    "dex",
+    "cross-chain",
+    "solana",
+    "sui",
+    "ton",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "npx -p github:BotShelfVampire/swaproute-mcp swaproute-mcp",
+      "package": "github:BotShelfVampire/swaproute-mcp",
+      "type": "github"
+    }
+  ],
+  "license": "MIT",
+  "documentation": "https://botshelfvampire.com/agents/",
+  "examples": [
+    "npx -p github:BotShelfVampire/swaproute-mcp swaproute quote --chain ethereum --from USDC --to WETH --amount 1000"
+  ],
+  "requirements": {
+    "node": ">=20"
+  },
+  "features": [
+    "Live same-chain and cross-chain swap quotes",
+    "Unsigned transactions only; the user's wallet signs",
+    "EVM, Solana, TON and Sui",
+    "Disclosed 0.25% swap fee, per-route breakdown at https://botshelfvampire.com/fees/"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-23"
+}
