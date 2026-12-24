@@ -22,7 +22,7 @@
     }
   ],
   "license": "MIT",
-  "documentation": "https://botshelfvampire.github.io/agents/",
+  "documentation": "https://botshelfvampire.com/agents/",
   "examples": [
     "npx -p github:BotShelfVampire/swaproute-mcp swaproute quote --chain ethereum --from USDC --to WETH --amount 1000"
   ],
@@ -33,7 +33,7 @@
     "Live same-chain and cross-chain swap quotes",
     "Unsigned transactions only; the user's wallet signs",
     "EVM, Solana, TON and Sui",
-    "Disclosed 0.25% swap fee, per-route breakdown at https://botshelfvampire.github.io/fees/"
+    "Disclosed 0.25% swap fee, per-route breakdown at https://botshelfvampire.com/fees/"
   ],
   "status": "stable",
   "last_updated": "2026-12-23"
