@@ -1,0 +1,42 @@
+{
+  "name": "MartLLM",
+  "description": "Marketplace of paid image, video, music and speech models behind one API and MCP surface. A quote call returns the hard maximum cost of the next request and generation runs inside that ceiling, so a media step is priced before it spends.",
+  "url": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+  "category": "Media",
+  "tags": [
+    "image-generation",
+    "video-generation",
+    "text-to-speech",
+    "music",
+    "model-prices"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http martllm https://api.martllm.com/mcp/public",
+      "package": "https://api.martllm.com/mcp/public",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "MartLLM",
+    "github": "AL-Global-Org"
+  },
+  "license": "MIT",
+  "documentation": "https://martllm.com/docs/mcp",
+  "examples": [
+    "quote a generation, read max_cost_usd, then call the generate tool with that value as max_cost",
+    "list_models with type=video to see the 561 video models and their prices"
+  ],
+  "requirements": {
+    "other": "A MartLLM account. The public endpoint needs no key for browse and quote; generation needs sign-in or a Bearer key. Paid, prepaid credits, no free tier."
+  },
+  "features": [
+    "Keyless price catalog: 1,443 models with per-call costs",
+    "Bounded spend: quote returns the hard ceiling, generation stays inside it",
+    "63 tools for image, video, speech and music",
+    "OpenAI- and Anthropic-compatible endpoints",
+    "Prevendored Claude Code, Cowork and Claude app plugin"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-25"
+}
