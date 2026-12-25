@@ -1,0 +1,34 @@
+{
+  "name": "Warmr",
+  "description": "Hosted remote MCP server for planning and scheduling posts on Instagram, TikTok, LinkedIn and YouTube, reading account statistics and replying to Instagram comments. Add one URL and sign in with OAuth.",
+  "url": "https://github.com/krug-mikhail/warmr-mcp",
+  "category": "Social Media",
+  "tags": ["social-media", "scheduling", "instagram", "tiktok", "remote"],
+  "installation": [
+    {
+      "command": "https://warmr.pt-pro.ch/app/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Warmr by PT-PRO",
+    "github": "krug-mikhail"
+  },
+  "documentation": "https://warmr.pt-pro.ch/en/ai-assistant",
+  "examples": [
+    "Claude Code: claude mcp add --transport http warmr https://warmr.pt-pro.ch/app/mcp",
+    "\"What is planned on my accounts for the next 7 days?\""
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support and OAuth; Warmr account (the free plan includes the server and 12 posts a month per network)"
+  },
+  "features": [
+    "Drafts for images, carousels, Reels, stories, videos and text posts",
+    "Scheduling needs a second call that repeats the exact post, account and time",
+    "Calendar, media library and statistics (Instagram, TikTok, YouTube)",
+    "Instagram comments: list those waiting for an answer and reply",
+    "Listed in the official MCP Registry as ch.pt-pro/warmr"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-26"
+}
