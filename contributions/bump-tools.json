@@ -1,0 +1,42 @@
+{
+  "name": "Bump Tools",
+  "description": "Remote Streamable HTTP MCP server (https://tools.bump.fm/api/mcp, 36 deterministic non-AI tools) and 8 Agent Skills for independent musicians: audio mastering, EBU R128 LUFS metering, Track Report, Cover Art Studio, Stem Prep, split sheets, DistroKid/TuneCore/CD Baby royalty CSV auditing, Spotify playlist bot forensics, MixTranslate acoustics, ZeroWUP STFT repair, DJ library migration, and guitar rig physics.",
+  "url": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+  "category": "Media",
+  "tags": [
+    "music",
+    "audio",
+    "mastering",
+    "lufs",
+    "dsp",
+    "royalties",
+    "dj",
+    "guitar",
+    "midi",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http bump-tools https://tools.bump.fm/api/mcp",
+      "package": "fm.bump.tools/bump-tools",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "Bump.fm",
+    "github": "BumpIntoPresent"
+  },
+  "license": "MIT",
+  "documentation": "https://tools.bump.fm/mcp",
+  "examples": [
+    "Run bump_track_report on a WAV master to check LUFS, true peak, clipping, Fake-FLAC cutoff, BPM, key, and best 15s hook",
+    "Audit a DistroKid or TuneCore royalty CSV statement with bump_royalty_ledger to flag $0 payouts and reconcile collaborator splits",
+    "Validate a guitar pedalboard power draw and multi-scale string tension with bump_rig_physics"
+  ],
+  "features": [
+    "36 deterministic non-AI audio DSP, mastering, metering, royalty, DJ, and guitar hardware tools over Streamable HTTP MCP",
+    "Official MCP Registry verified (fm.bump.tools/bump-tools, v3.1.0) with OAuth 2.1 discovery and free Bump.fm Artist Account access",
+    "8 modular Agent Skills installable via npx skills add BumpIntoPresent/bump-tools-mcp",
+    "100% parity with 36 free browser-local studio tools at https://tools.bump.fm"
+  ]
+}
