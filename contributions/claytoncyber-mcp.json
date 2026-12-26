@@ -1,0 +1,45 @@
+{
+  "name": "Clayton Cybersecurity MCP",
+  "description": "Zero-auth remote Streamable HTTP MCP server for static DevSecOps, SecOps, AI/MCP safety, passive DNS/email/BGP/RPKI OSINT, and U.S./Florida compliance auditing. Free endpoints with focused vertical scopes (/mcp/secops, /mcp/devsecops, /mcp/osint, /mcp/privacy).",
+  "url": "https://github.com/claytoncybersecurity/claytoncyber-mcp",
+  "category": "Security",
+  "tags": [
+    "security",
+    "devsecops",
+    "secops",
+    "osint",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http claytoncyber https://claytoncyber.com/mcp/secops",
+      "type": "remote"
+    },
+    {
+      "command": "https://claytoncyber.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Clayton Cybersecurity",
+    "github": "claytoncybersecurity"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/claytoncybersecurity/claytoncyber-mcp",
+  "examples": [
+    "Claude Code (SecOps): claude mcp add --transport http claytoncyber-secops https://claytoncyber.com/mcp/secops",
+    "Claude Code (DevSecOps): claude mcp add --transport http claytoncyber-devsecops https://claytoncyber.com/mcp/devsecops",
+    "Claude Code (OSINT): claude mcp add --transport http claytoncyber-osint https://claytoncyber.com/mcp/osint"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; zero API keys or signup required"
+  },
+  "features": [
+    "Static DevSecOps & SecOps config auditors (IAM, Kubernetes, Terraform, Docker, GitOps, IdP, WAF, OPA, Falco, Vault, KMS)",
+    "AI & MCP security auditors (prompt injection, SKILL.md poisoning, MCP OAuth/CIMD, A2A Agent Card)",
+    "Passive keyless OSINT & email/DNS auditing (SPF/DMARC/DNSSEC via 1.1.1.1 DoH, RIPEstat BGP/RPKI, CISA KEV)",
+    "Dedicated 100%-on-topic vertical endpoints: /mcp/secops, /mcp/devsecops, /mcp/osint, /mcp/privacy"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-26"
+}
