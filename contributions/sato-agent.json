@@ -1,0 +1,21 @@
+{
+  "name": "Sato Agent",
+  "description": "Turns an MCP agent into an onchain agent for token swaps, bridging and x402 payments within owner-set limits.",
+  "url": "https://github.com/satohubai/sato-agent",
+  "category": "Finance",
+  "tags": [
+    "finance",
+    "x402",
+    "onchain",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "npx -y sato-agent@0.7.2 mcp",
+      "package": "sato-agent",
+      "type": "npm"
+    }
+  ],
+  "license": "MIT",
+  "documentation": "https://github.com/satohubai/sato-agent/blob/v0.7.2/docs/mcp.md"
+}
