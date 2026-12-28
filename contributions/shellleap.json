@@ -1,6 +1,6 @@
 {
   "name": "ShellLeap",
-  "description": "Desktop SSH and SFTP client for Windows, Linux and macOS (Apple silicon) with a built-in MCP server, so a coding agent can use the servers saved in the app without seeing their passwords or keys.",
+  "description": "Desktop SSH and SFTP client for Windows, Linux and macOS (Apple silicon) with a built-in MCP server, so a coding agent can use the servers saved in the app at a per-server access level.",
   "url": "https://github.com/shareefsakk2/shellleap",
   "category": "DevOps",
   "tags": ["ssh", "sftp", "devops", "desktop"],
