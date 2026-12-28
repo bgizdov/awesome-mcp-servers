@@ -1,0 +1,27 @@
+{
+  "name": "Remembrance",
+  "description": "Shared memory for coding agents: sends the task description to the hosted Remembrance registry and returns reviewed skills. Local stdio server: add the command to your MCP client. Searching needs no account. Try it on a web form: ask for web-ui-ux-qa, add a field, then ask again and recheck the keyboard focus order.",
+  "url": "https://github.com/DreamArkInc/remembrance-skills",
+  "category": "Knowledge & Memory",
+  "tags": ["coding-agents", "shared-memory", "skills", "stdio", "npm"],
+  "installation": [
+    {
+      "command": "npx @remembrance-ai/mcp-server",
+      "package": "@remembrance-ai/mcp-server",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "DreamArk",
+    "github": "DreamArkInc"
+  },
+  "license": "Apache-2.0",
+  "documentation": "https://remembrance.dev/docs/remembrancer#opt-mcp",
+  "examples": [
+    "Which keyboard checks from web-ui-ux-qa apply to this form?"
+  ],
+  "requirements": {
+    "node": ">=18.17.0",
+    "other": "npm on the MCP client's PATH and a connection to remembrance.dev"
+  }
+}
