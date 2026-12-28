@@ -1,0 +1,20 @@
+{
+  "name": "QuoteMem",
+  "description": "Search conversation memories with their exact source quotes and inspect earlier versions through a local service.",
+  "url": "https://github.com/QuoteMem/QuoteMem",
+  "category": "Knowledge & Memory",
+  "tags": ["agent-memory", "knowledge", "stdio"],
+  "installation": [
+    {
+      "command": "npm install -g quotemem",
+      "package": "quotemem",
+      "type": "npm"
+    }
+  ],
+  "license": "MIT",
+  "documentation": "https://github.com/QuoteMem/QuoteMem/blob/main/docs/agents.md",
+  "requirements": {
+    "node": ">=20.3.0",
+    "other": "Run quotemem setup with a chat model API key before starting quotemem mcp."
+  }
+}
