@@ -1,0 +1,44 @@
+{
+  "name": "Expired Domains MCP (Karma.Domains)",
+  "description": "Hosted remote Streamable HTTP MCP server for researching expired, auction, backorder and buy-now domains: filtered search across daily listings with SEO metrics, Wayback Machine history and archive age, backlink and anchor text data, and Moz spam score checks.",
+  "url": "https://github.com/karma-domains/expired-domains-mcp",
+  "category": "Marketing",
+  "tags": [
+    "expired-domains",
+    "domains",
+    "seo",
+    "wayback",
+    "backlinks",
+    "spam-score",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http karma-domains https://mcp.karma.domains/mcp",
+      "package": "domains.karma/mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "Karma.Domains",
+    "github": "karma-domains"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/karma-domains/expired-domains-mcp#readme",
+  "examples": [
+    "Search expired and auction domains with backlink and spam filters",
+    "Check the Wayback history, archive age and Moz spam score of a domain before bidding"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; Karma.Domains API key or OAuth sign-in"
+  },
+  "features": [
+    "Filtered search of expired, auction, backorder and buy-now domain listings with SEO metrics",
+    "Wayback Machine history and archive age for a domain",
+    "Backlink and anchor text data",
+    "Moz spam score and live domain checkers (WHOIS, DNS, expiry, traffic)"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-05"
+}
