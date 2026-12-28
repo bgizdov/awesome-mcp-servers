@@ -1,0 +1,31 @@
+{
+  "name": "APIMaster MCP",
+  "description": "Generate images and video clips from an MCP client and retrieve results by task ID. Generation uses APIMaster account balance.",
+  "url": "https://github.com/apimaster-ai/apimaster-mcp",
+  "category": "Media",
+  "tags": [
+    "image-generation",
+    "video",
+    "storyboards",
+    "oauth"
+  ],
+  "author": {
+    "name": "APIMaster",
+    "github": "apimaster-ai"
+  },
+  "license": "MIT",
+  "documentation": "https://apimaster.ai/mcp/setup",
+  "examples": [
+    "List the image models available to my account.",
+    "Check the status of an existing video task by ID."
+  ],
+  "requirements": {
+    "other": "APIMaster account with OAuth for the hosted connection, or Node.js 22.12+ and a key for the local connector."
+  },
+  "features": [
+    "Model discovery",
+    "Image and video generation",
+    "Asynchronous job lookup"
+  ],
+  "last_updated": "2026-12-28"
+}
