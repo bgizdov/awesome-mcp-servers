@@ -1,0 +1,43 @@
+{
+  "name": "NY Latin Dance Directory MCP",
+  "description": "Zero-auth remote Streamable HTTP MCP server (4 read-only tools) for live salsa and bachata socials, classes and workshops across New York City and Long Island, with borough filters, weekend picks and times in 12-hour US Eastern Time.",
+  "url": "https://github.com/TommyTurboTech/ny-latin-dance-mcp",
+  "category": "Art & Culture",
+  "tags": [
+    "dance",
+    "salsa",
+    "bachata",
+    "events",
+    "new-york",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http ny-latin-dance https://dance-directory.com/mcp",
+      "package": "com.dance-directory/nyc-latin-dance-mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "AuraLogic Inc.",
+    "github": "TommyTurboTech"
+  },
+  "license": "MIT",
+  "documentation": "https://dance-directory.com/mcp/",
+  "examples": [
+    "Find bachata socials in Brooklyn tonight",
+    "List salsa events this weekend across all five boroughs and Long Island"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Tonight and weekend salsa and bachata socials",
+    "Keyword search by venue, DJ, instructor or neighborhood",
+    "Per-borough upcoming schedules",
+    "Listed on the Official MCP Registry as com.dance-directory/nyc-latin-dance-mcp"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-28"
+}
