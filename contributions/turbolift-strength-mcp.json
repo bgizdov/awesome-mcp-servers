@@ -1,0 +1,43 @@
+{
+  "name": "Turbolift Strength Standards MCP",
+  "description": "Zero-auth remote Streamable HTTP MCP server (4 read-only tools) for deterministic barbell math: estimated one-rep max with working-set percentages, plate loading, and squat, bench, deadlift and overhead press strength levels by body weight from OpenPowerlifting data.",
+  "url": "https://github.com/TommyTurboTech/turbolift-mcp",
+  "category": "Sports",
+  "tags": [
+    "strength-training",
+    "powerlifting",
+    "barbell",
+    "one-rep-max",
+    "fitness",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http turbolift-strength https://getturbolift.com/mcp",
+      "package": "com.getturbolift/strength-standards-mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "AuraLogic Inc.",
+    "github": "TommyTurboTech"
+  },
+  "license": "MIT",
+  "documentation": "https://getturbolift.com/mcp/",
+  "examples": [
+    "Estimate a one-rep max from 225 lb for 5 reps and list 70 to 90 percent working weights",
+    "Show which plates to load per side for 315 lb on a 45 lb bar"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Epley and Brzycki one-rep max estimates with a working-set percentage table",
+    "Per-side barbell plate loading in lb or kg",
+    "Strength level lookups by lift, sex and body weight",
+    "Open dataset companion: https://github.com/TommyTurboTech/turbolift-open-data"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-28"
+}
