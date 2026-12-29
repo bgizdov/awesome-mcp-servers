@@ -1,0 +1,43 @@
+{
+  "name": "RunsBy.ai MCP",
+  "description": "Zero-auth remote Streamable HTTP MCP server (7 read-only tools) for an open ledger of tracked AI businesses: verified and founder-reported MRR kept separate, revenue benchmarks by category and pricing model, and A0 to A5 autonomy level grades with public evidence links.",
+  "url": "https://github.com/TommyTurboTech/runsby-open-data",
+  "category": "Data & Analytics",
+  "tags": [
+    "ai-businesses",
+    "revenue",
+    "mrr",
+    "benchmarks",
+    "open-data",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http runsby https://www.runsby.ai/mcp",
+      "package": "ai.runsby.www/runsby-mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "AuraLogic Inc.",
+    "github": "TommyTurboTech"
+  },
+  "license": "MIT (code), CC BY 4.0 (data)",
+  "documentation": "https://www.runsby.ai/mcp/",
+  "examples": [
+    "Find solo-founder AI businesses with verified revenue in the developer tools category",
+    "Compare three AI businesses side by side on revenue verification tier, pricing model and autonomy level"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Search and filter tracked AI businesses by category, MRR range, model provider and autonomy level",
+    "Live aggregate revenue benchmarks by category, pricing model and solo vs. team",
+    "A0 to A5 autonomy level grades with evidence links and expiry dates",
+    "Listed on the Official MCP Registry as ai.runsby.www/runsby-mcp"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-28"
+}
