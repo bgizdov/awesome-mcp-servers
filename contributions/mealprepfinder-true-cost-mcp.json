@@ -1,0 +1,43 @@
+{
+  "name": "MealPrepFinder True Cost MCP",
+  "description": "Zero-auth remote Streamable HTTP MCP server (6 read-only tools) for US meal delivery pricing: all-in True Cost per meal including shipping, service comparisons, the True Cost Index segment medians, a cook vs. buy calculator, and meal planning app prices.",
+  "url": "https://github.com/TommyTurboTech/mealprepfinder-open-data",
+  "category": "E-Commerce",
+  "tags": [
+    "meal-delivery",
+    "pricing",
+    "price-index",
+    "food",
+    "open-data",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http mealprepfinder https://mealprepfinder.com/mcp",
+      "package": "com.mealprepfinder/true-cost-mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "AuraLogic Inc.",
+    "github": "TommyTurboTech"
+  },
+  "license": "MIT (code), CC BY 4.0 (data)",
+  "documentation": "https://mealprepfinder.com/mcp/",
+  "examples": [
+    "Compare the all-in cost per meal of two prepared meal services including shipping",
+    "Estimate monthly savings of cooking at home vs. buying 10 delivered meals a week"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Verified all-in True Cost per meal with source URL and checked date",
+    "Side-by-side comparison of 2 to 5 meal services",
+    "True Cost Index segment medians with CC BY 4.0 CSV and JSON links",
+    "Listed on the Official MCP Registry as com.mealprepfinder/true-cost-mcp"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-28"
+}
