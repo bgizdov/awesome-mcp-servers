@@ -1,0 +1,41 @@
+{
+  "name": "Outscraper MCP",
+  "description": "Searches business listings, extracts Google Maps places and reviews, and enriches company data through a hosted MCP endpoint or a local Node bridge.",
+  "url": "https://github.com/outscraper/outscraper-mcp-server",
+  "category": "Search",
+  "tags": [
+    "business-data",
+    "google-maps",
+    "scraping",
+    "enrichment",
+    "remote"
+  ],
+  "installation": [
+    {
+      "command": "npx -y outscraper-mcp",
+      "package": "outscraper-mcp",
+      "type": "npm"
+    },
+    {
+      "command": "https://api.outscraper.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Outscraper",
+    "github": "outscraper"
+  },
+  "license": "MIT",
+  "documentation": "https://mcp.outscraper.com/",
+  "requirements": {
+    "node": ">=20",
+    "other": "Outscraper account. The hosted endpoint uses OAuth; the local bridge needs OUTSCRAPER_API_KEY. Some services are paid per use."
+  },
+  "features": [
+    "Free masked previews of business catalog records",
+    "Google Maps places and reviews extraction",
+    "Company data enrichment",
+    "Pricing and balance lookup before paid work"
+  ],
+  "last_updated": "2026-12-29"
+}
