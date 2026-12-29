@@ -1,0 +1,41 @@
+{
+  "name": "SocialScrape",
+  "description": "MCP server for social media data. Reads profiles, posts, comments, search results, ad libraries and transcripts from 29 platforms, including TikTok, Instagram, YouTube, X and Reddit, and returns them in one JSON format.",
+  "url": "https://github.com/SocialScraper/socialscrape-mcp",
+  "category": "Social Media",
+  "tags": [
+    "tiktok",
+    "instagram",
+    "reddit",
+    "social-media",
+    "remote",
+    "oauth"
+  ],
+  "installation": [
+    {
+      "command": "uvx socialscrape-mcp",
+      "package": "socialscrape-mcp",
+      "type": "pip"
+    },
+    {
+      "command": "https://api.socialscrape.dev/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "SocialScrape",
+    "github": "SocialScraper"
+  },
+  "license": "MIT",
+  "documentation": "https://socialscrape.dev/docs/mcp",
+  "requirements": {
+    "other": "A SocialScrape API key for the local server, or OAuth sign-in for the remote one. 100 free credits at sign-up, then paid."
+  },
+  "features": [
+    "The same fields for a post or profile on every platform",
+    "Failed calls and cached repeats are not charged",
+    "Website: https://socialscrape.dev"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-29"
+}
