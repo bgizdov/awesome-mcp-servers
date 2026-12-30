@@ -1,0 +1,41 @@
+{
+  "name": "AI K-Stock Data (aikstockdata)",
+  "description": "Remote MCP server for Korean stock data: T+1 settled closing prices for KOSPI, KOSDAQ and KONEX listings, DART disclosure receipt times with the market session, post-filing price paths and earnings. Free, keyless, no sign-up. Not real-time; ETFs are not covered.",
+  "url": "https://github.com/na77tech-creator/aikstockdata",
+  "category": "Finance",
+  "tags": ["finance", "stocks", "korea", "kospi", "kosdaq", "dart", "remote", "http", "no-auth"],
+  "installation": [
+    {
+      "command": "https://mcp.aikstockdata.com/mcp",
+      "type": "remote"
+    },
+    {
+      "command": "claude mcp add --transport http aikstockdata https://mcp.aikstockdata.com/mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "SB Co., Ltd. (Seoul)",
+    "github": "na77tech-creator"
+  },
+  "license": "MIT (code) / aiksd-public-1.1 (data, non-commercial with attribution)",
+  "documentation": "https://aikstockdata.com/en/mcp",
+  "examples": [
+    "Daily settled closes for Samsung Electronics (005930) and other KOSPI, KOSDAQ and KONEX listings",
+    "DART disclosure receipt time and whether it came during or after the market session",
+    "Earnings including provisional figures"
+  ],
+  "requirements": {
+    "other": "No account or API key. Any MCP client that supports Streamable HTTP; registered in the official MCP Registry as com.aikstockdata/mcp"
+  },
+  "features": [
+    "12 read-only tools over Streamable HTTP",
+    "KOSPI, KOSDAQ and KONEX T+1 confirmed closes (ETFs not supported)",
+    "DART filing receipt times with market session and post-filing price path",
+    "Earnings including provisional figures",
+    "Market summaries and rankings",
+    "Free, no sign-up, no API key, no quota"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-30"
+}
