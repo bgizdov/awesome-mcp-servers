@@ -1,0 +1,41 @@
+{
+  "name": "CheapCarRent Search",
+  "description": "Read-only remote MCP server for searching live car rental offers from local rental companies, with list_locations and search_cars. No API key required.",
+  "url": "https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp",
+  "category": "Travel & Logistics",
+  "tags": [
+    "travel",
+    "car-rental",
+    "search",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "https://cheapcarent.com/mcp",
+      "package": "cheapcarent-mcp",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "CheapCarRent",
+    "github": "aleksandrjefimov4-crypto"
+  },
+  "license": "MIT",
+  "documentation": "https://cheapcarent.com/developers",
+  "examples": [
+    "Ask an MCP client to list pickup locations in Portugal with list_locations",
+    "Ask an MCP client to search rental cars at Lisbon airport for given dates with search_cars"
+  ],
+  "requirements": {
+    "other": "Any MCP client that supports remote Streamable HTTP servers. No API key."
+  },
+  "features": [
+    "list_locations returns the cities and airports the search accepts",
+    "search_cars returns live availability and prices with an offer URL",
+    "Hosted Streamable HTTP endpoint at https://cheapcarent.com/mcp",
+    "Read-only: no booking, payment or personal data"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-28"
+}
