@@ -1,0 +1,41 @@
+{
+  "name": "The Jobs API",
+  "description": "Search job postings by title, city and remote status. Choose a city with autocomplete and check active posting counts by country.",
+  "url": "https://github.com/thejobsapi/mcp-server",
+  "category": "Search",
+  "tags": [
+    "jobs",
+    "employment",
+    "search",
+    "careers"
+  ],
+  "installation": [
+    {
+      "command": "npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+      "package": "https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz",
+      "type": "npm"
+    }
+  ],
+  "author": {
+    "name": "The Jobs API",
+    "github": "thejobsapi",
+    "email": "contact@thejobsapi.com"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/thejobsapi/mcp-server#readme",
+  "examples": [
+    "Suggest cities in Canada starting with Toron.",
+    "Show five remote roles from the US sample with application links."
+  ],
+  "requirements": {
+    "node": ">=20.0.0",
+    "other": "Optional THEJOBSAPI_KEY for account searches, job details and statistics."
+  },
+  "features": [
+    "Daily sample of 500 US postings without a key",
+    "Job search with cursor pagination",
+    "City and region autocomplete"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-30"
+}
