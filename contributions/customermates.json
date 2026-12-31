@@ -1,0 +1,39 @@
+{
+  "name": "Customermates",
+  "description": "Source-available CRM with a built-in remote MCP server. AI clients find, create and update contacts, companies, deals and custom lists, with the permissions of the signed-in user.",
+  "url": "https://github.com/customermates/customermates",
+  "category": "Marketing",
+  "tags": [
+    "crm",
+    "sales",
+    "contacts",
+    "remote",
+    "oauth"
+  ],
+  "installation": [
+    {
+      "command": "https://customermates.com/api/v1/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Customermates",
+    "github": "customermates"
+  },
+  "license": "Sustainable Use License",
+  "documentation": "https://customermates.com/en/docs/mcp",
+  "examples": [
+    "Hosted endpoint: https://customermates.com/api/v1/mcp",
+    "Setup guides for Claude and ChatGPT: https://customermates.com/en/docs/connect-custom-connector"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; Customermates account via OAuth sign-in or an API key (MCP is included in every plan, also the free one), or your own self-hosted installation."
+  },
+  "features": [
+    "Find, create and update records in contacts, companies, deals and custom lists",
+    "Every call runs with the role and permissions of the signed-in user",
+    "Self-hosted installations have the MCP server too, with fewer tools than the cloud"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-30"
+}
