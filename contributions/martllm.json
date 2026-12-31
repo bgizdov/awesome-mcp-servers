@@ -1,6 +1,6 @@
 {
   "name": "MartLLM",
-  "description": "Official MartLLM MCP server for pricing and running 490+ AI models (Claude, GPT, Gemini, Seedance, Kling, Veo and more) from one prepaid API key: list models, quote a request, make and edit images, make videos, and read your balance. Hosted Streamable HTTP with OAuth sign-in or an API key; a keyless read-only endpoint serves models and prices.",
+  "description": "Official MartLLM MCP server for pricing and running AI models (GPT, Gemini, Seedance, Kling, Veo and more) from one prepaid API key: list models, quote a request, make and edit images, make videos, and read your balance. Hosted Streamable HTTP with OAuth sign-in or an API key; a keyless read-only endpoint serves models and prices.",
   "url": "https://github.com/AL-Global-Org/martllm",
   "category": "AI/ML",
   "tags": [
