@@ -1,0 +1,24 @@
+{
+  "name": "Agenterm",
+  "description": "Let an existing AI agent inspect logs and run terminal commands on another computer after its user approves access.",
+  "url": "https://github.com/Heming9/agenterm",
+  "category": "Developer Tools",
+  "tags": [
+    "mcp",
+    "remote-terminal",
+    "troubleshooting",
+    "streamable-http",
+    "self-hosted"
+  ],
+  "license": "Apache-2.0",
+  "documentation": "https://github.com/Heming9/agenterm/blob/main/docs/usage.md",
+  "examples": [
+    "Compare runtime versions on two development machines before diagnosing a failed build.",
+    "Read the first startup error in a teammate’s service log during a temporary session."
+  ],
+  "features": [
+    "One command downloads and starts the Rust CLI on Windows, macOS or Linux.",
+    "The target user approves access before connecting, sees commands and output, and can disconnect at any time.",
+    "Hosted or self-hosted Streamable HTTP MCP server."
+  ]
+}
