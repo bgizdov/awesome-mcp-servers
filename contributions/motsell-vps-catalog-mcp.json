@@ -1,0 +1,40 @@
+{
+  "name": "MOTSELL VPS Catalog MCP",
+  "description": "Local MIT Go stdio MCP server (go-sdk v1.7.0) exposing one read-only tool, find_vps_plans, to filter MOTSELL public catalog.json VPS plans by minimum CPU, RAM, disk, or plan code and term (1/3/6/12 months) with no API key or location filter.",
+  "url": "https://github.com/motsell/vps-catalog-mcp",
+  "category": "Cloud Platforms",
+  "tags": [
+    "vps",
+    "hosting",
+    "cloud",
+    "catalog",
+    "go"
+  ],
+  "installation": [
+    {
+      "command": "go build -o motsell-vps-catalog .",
+      "package": "github.com/motsell/vps-catalog-mcp",
+      "type": "go"
+    }
+  ],
+  "author": {
+    "name": "MOTSELL",
+    "github": "motsell",
+    "email": "support@motsell.com"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/motsell/vps-catalog-mcp#readme",
+  "examples": [
+    "{\"locale\":\"en\",\"term_months\":3,\"min_ram_gb\":8,\"min_disk_gb\":80}"
+  ],
+  "requirements": {
+    "other": "Go >=1.26.11 and outbound HTTPS GET access to https://motsell.com/catalog.json"
+  },
+  "features": [
+    "find_vps_plans tool: filters public MOTSELL catalog.json offers by min_cpu, min_ram_gb, min_disk_gb, or plan_code",
+    "Returns 1, 3, 6, or 12-month total prices in integer USD cents with en or ru checkout links",
+    "Local stdio transport with no API key, no account, no redirects, and no telemetry"
+  ],
+  "status": "stable",
+  "last_updated": "2026-12-31"
+}
