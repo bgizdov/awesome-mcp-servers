@@ -18,7 +18,7 @@
     "name": "SB Co., Ltd. (Seoul)",
     "github": "na77tech-creator"
   },
-  "license": "MIT (code) / aiksd-public-1.1 (data, non-commercial with attribution)",
+  "license": "MIT (code) / aiksd-public-1.2 (data, non-commercial with attribution)",
   "documentation": "https://aikstockdata.com/en/mcp",
   "examples": [
     "Daily settled closes for Samsung Electronics (005930) and other KOSPI, KOSDAQ and KONEX listings",
@@ -37,5 +37,5 @@
     "Free, no sign-up, no API key, no quota"
   ],
   "status": "stable",
-  "last_updated": "2026-12-30"
+  "last_updated": "2027-01-01"
 }
