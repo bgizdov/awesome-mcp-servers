@@ -1,0 +1,42 @@
+{
+  "name": "Shelf Travel",
+  "description": "Read-only hosted MCP server for day-by-day trip plans in Korea and 21 other countries, with estimated costs and travel times, duty-free rules for 17 countries, booking links and itinerary links; no account or API key.",
+  "url": "https://github.com/CYSCYS14/seoulshelf-mcp",
+  "category": "Travel & Logistics",
+  "tags": [
+    "travel",
+    "itinerary",
+    "duty-free",
+    "korea",
+    "remote",
+    "streamable-http"
+  ],
+  "installation": [
+    {
+      "command": "claude mcp add --transport http shelf-travel https://tripshelf.pages.dev/mcp/all",
+      "type": "http"
+    }
+  ],
+  "author": {
+    "name": "CYSCYS14",
+    "github": "CYSCYS14"
+  },
+  "license": "MIT",
+  "documentation": "https://tripshelf.pages.dev/connect/",
+  "examples": [
+    "claude mcp add --transport http shelf-travel https://tripshelf.pages.dev/mcp/all",
+    "seoulshelf_search_courses {\"place\":\"seoul\",\"days\":3,\"lang\":\"en\"} returns a 3-day Seoul plan with estimated costs"
+  ],
+  "requirements": {
+    "other": "Remote MCP client with Streamable HTTP support; no account or API key"
+  },
+  "features": [
+    "Day-by-day trip plans in Korea and 21 other countries with estimated costs and travel times",
+    "Duty-free and customs rules for 17 countries and regions (get_duty_free_rules)",
+    "Booking and official links for each stop (get_booking_links; affiliate links are flagged with affiliate: true)",
+    "Shareable itinerary links (build_itinerary_link)",
+    "Seven read-only tools on one Streamable HTTP endpoint, in 9 languages"
+  ],
+  "status": "stable",
+  "last_updated": "2027-01-01"
+}
