@@ -1,0 +1,39 @@
+{
+  "name": "iShine B2B MCP",
+  "description": "Remote MCP server for B2B sourcing of home-use IPL hair-removal and LED light-therapy devices: 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to the vendor with explicit buyer consent, and 2 tools that need a key issued by the vendor.",
+  "url": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+  "category": "E-Commerce",
+  "tags": [
+    "b2b",
+    "sourcing",
+    "catalog",
+    "http",
+    "mcp"
+  ],
+  "installation": [
+    {
+      "command": "https://mcp.iplmanufacturer.com/mcp",
+      "type": "remote"
+    }
+  ],
+  "author": {
+    "name": "Shenzhen iShine Technology Co., Ltd.",
+    "github": "WHONOTDESIGNIT"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp#readme",
+  "examples": [
+    "Claude Code: claude mcp add ishine-b2b-catalog --transport http https://mcp.iplmanufacturer.com/mcp"
+  ],
+  "requirements": {
+    "other": "No key for the 10 read-only catalogue tools. The 2 submission tools send the buyer's website, contact and email to the vendor, so the buyer must consent first. The custom-project and mockup tools need a key issued by the vendor; the published price list is suggested retail, factory EXW quotes need the key."
+  },
+  "features": [
+    "10 keyless read-only tools: product catalogue, MOQ, certifications, order terms, return policy, company profile, qualification workflow",
+    "2 keyless submission tools (pricing application, agent feedback) that forward buyer website, contact and email to the vendor and need explicit buyer consent",
+    "2 tools that need a vendor-issued key (custom project brief, mockup revision); factory EXW quotes need that key, the published prices are suggested retail",
+    "Streamable HTTP endpoint plus a published, machine-readable supplier profile at https://iplmanufacturer.com/supplier.json"
+  ],
+  "status": "stable",
+  "last_updated": "2027-01-01"
+}
