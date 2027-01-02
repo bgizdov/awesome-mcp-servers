@@ -1,0 +1,45 @@
+{
+  "name": "Public Data Desk",
+  "description": "Local MCP server for official US public data. Free tools search SAM.gov contract opportunities, Grants.gov grants, USAspending awards, and the CMS NPI Registry for healthcare providers. Optional paid tools run Public Data Desk Apify actors with the user's own Apify account.",
+  "url": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp",
+  "category": "Data & Analytics",
+  "tags": [
+    "public-data",
+    "government-data",
+    "open-data",
+    "healthcare",
+    "contracts",
+    "grants",
+    "stdio"
+  ],
+  "installation": [
+    {
+      "command": "git clone https://github.com/Git2TheChoppa/public-data-desk-examples.git",
+      "type": "git"
+    }
+  ],
+  "author": {
+    "name": "Public Data Desk",
+    "github": "Git2TheChoppa"
+  },
+  "license": "MIT",
+  "documentation": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp#readme",
+  "examples": [
+    "Find dentists in Austin, Texas.",
+    "Show open federal grants about education.",
+    "Find small-business construction contracts in Texas posted in the last 30 days."
+  ],
+  "requirements": {
+    "node": ">=18.0.0",
+    "other": "Runs locally over stdio. Free tools need no account. Optional paid tools need the user's own APIFY_TOKEN."
+  },
+  "features": [
+    "search_federal_contracts_grants: search SAM.gov, Grants.gov, and USAspending by keyword, agency, NAICS, state, or set-aside",
+    "search_healthcare_providers: search the CMS NPI Registry by state, city, ZIP, specialty, name, or NPI",
+    "list_paid_data_tools: list hosted tools, prices, and required inputs",
+    "run_paid_data_tool: run a hosted tool after the user approves the charge",
+    "get_data_run: retrieve results from an existing hosted run"
+  ],
+  "status": "stable",
+  "last_updated": "2027-01-02"
+}
